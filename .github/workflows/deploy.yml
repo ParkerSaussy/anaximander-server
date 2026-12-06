@@ -18,43 +18,17 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment: production
-    env:
-      EC2_HOST: ${{ vars.EC2_HOST }}
-      EC2_USER: ${{ vars.EC2_USER }}
-      EC2_SSH_PRIVATE_KEY: ${{ secrets.EC2_SSH_PRIVATE_KEY }}
-      EC2_KNOWN_HOSTS: ${{ secrets.EC2_KNOWN_HOSTS }}
+
     steps:
-      # Use the exact revision associated with this workflow run.
-      - uses: actions/checkout@v4
-
-      # Install the deployment key and the independently verified server host key.
-      - name: Configure SSH
-        run: |
-          set -eu
-          # Fail early if the destination or SSH credentials are missing or unsafe.
-          test -n "$EC2_HOST" && test -n "$EC2_USER"
-          test -n "$EC2_SSH_PRIVATE_KEY" && test -n "$EC2_KNOWN_HOSTS"
-          case "$EC2_HOST" in *[!a-zA-Z0-9.-]*|'') echo "Invalid EC2_HOST" >&2; exit 1;; esac
-          case "$EC2_USER" in *[!a-zA-Z0-9_-]*|-*|'') echo "Invalid EC2_USER" >&2; exit 1;; esac
-          # Pin the host key instead of trusting an unverified key at connection time.
-          mkdir -p "$HOME/.ssh"
-          chmod 700 "$HOME/.ssh"
-          printf '%s\n' "$EC2_SSH_PRIVATE_KEY" > "$HOME/.ssh/ec2_deploy_key"
-          printf '%s\n' "$EC2_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
-          chmod 600 "$HOME/.ssh/ec2_deploy_key" "$HOME/.ssh/known_hosts"
-
-      # Upload into a new release directory, then run its deployment script.
-      - name: Upload and deploy
-        run: |
-          set -eu
-          # Each run gets a distinct release directory, including reruns.
-          release="${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
-          target="${EC2_USER}@${EC2_HOST}"
-          export SSH_OPTIONS="-i $HOME/.ssh/ec2_deploy_key -o BatchMode=yes -o StrictHostKeyChecking=yes"
-          ssh $SSH_OPTIONS "$target" "mkdir -p ~/anaximander-server/releases/$release"
-          # Do not upload local dependencies or environment files.
-          rsync -az --exclude=/.git/ --exclude=/node_modules/ --exclude=/.env --exclude=/secrets/ \
-            -e "ssh $SSH_OPTIONS" ./ "$target:anaximander-server/releases/$release/"
-          # Install dependencies, activate the release, and restart/check PM2 remotely.
-          ssh $SSH_OPTIONS "$target" "bash ~/anaximander-server/releases/$release/.github/scripts/deploy.sh $release"
+      - name: Deploy via SSH
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USERNAME }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          script: |
+            set -e
+            cd ~/app
+            git pull --ff-only origin main
+            npm ci --omit=dev
+            pm2 reload ecosystem.config.js --update-env

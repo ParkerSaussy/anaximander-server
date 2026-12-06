@@ -6,5 +6,11 @@ module.exports = {
     script: './index.js',
     // Load the instance-local configuration before the application starts.
     node_args: `--env-file=${process.env.HOME}/anaximander-server/.env`,
+    interpreter: "/home/ubuntu/.nvm/versions/node/v24.18.0/bin/node",
+    kill_timeout: 30000,
+    // These variables are injected automatically when you start/restart
+    env: {
+      IS_ENVIRONMENT: "aws-ec2"
+    }
   }],
 };

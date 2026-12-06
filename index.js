@@ -1,18 +1,35 @@
+"use strict";
+
 const express = require('express');
+const { initializeAWSSecrets } = require('./lib/awsInit');
+const Database = require('./lib/database/DB');
 
-const app = express();
-const port = process.env.PORT || 3000;
+async function initializeApp() {
+    await initializeAWSSecrets();
 
-app.use(express.json());
+    const connectionString = process.env.DATABASE_URL;
+    const db = new Database(connectionString, { mode: "server" });
 
-app.get('/', (req, res) => {
-  res.send('Anaximander server is running');
-});
+    const app = express();
+    const port = process.env.PORT || 3000;
 
-app.get('/health', (req, res) => {
-  res.json({ status: 'ok' });
-});
+    app.use(express.json());
 
-app.listen(port, () => {
-  console.log(`Server listening on port ${port}`);
+    app.get('/', (req, res) => {
+      res.send('Anaximander server is running');
+    });
+
+    app.get('/health', (req, res) => {
+      res.json({ status: 'ok' });
+    });
+
+    app.listen(port, () => {
+      console.log(`Server listening on port ${port}`);
+    });
+}
+
+// Separate function to initialize the app and handle errors - this ensures a synchronous flow in setup
+initializeApp().catch((err) => {
+    console.error('Failed to initialize app:', err);
+    process.exit(1);
 });

@@ -2,7 +2,7 @@
 
 const express = require('express');
 const { initializeAWSSecrets } = require('./lib/awsInit');
-const connectionString = require('lib/database/connectionString');
+const connectionString = require('./lib/database/connectionString');
 const Database = require('./lib/database/DB');
 
 async function initializeApp() {

@@ -2,13 +2,13 @@
 
 const express = require('express');
 const { initializeAWSSecrets } = require('./lib/awsInit');
+const connectionString = require('lib/connectionString');
 const Database = require('./lib/database/DB');
 
 async function initializeApp() {
     await initializeAWSSecrets();
 
-    const connectionString = process.env.DATABASE_URL;
-    const db = new Database(connectionString, { mode: "server" });
+    const db = new Database(connectionString(), { mode: "server" });
 
     const app = express();
     const port = process.env.PORT || 3000;

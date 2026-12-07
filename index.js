@@ -9,6 +9,7 @@ async function initializeApp() {
     await initializeAWSSecrets();
 
     const db = new Database(connectionString(), { mode: "server" });
+    await db.ready;
 
     const app = express();
     const port = process.env.PORT || 3000;

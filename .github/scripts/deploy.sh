@@ -19,11 +19,17 @@ command -v pm2 >/dev/null
 command -v curl >/dev/null
 
 # Check the database setting without printing its potentially sensitive value.
-node --env-file="$env_file" -e 'if (!process.env.DATABASE_URL) { console.error("DATABASE_URL is required in the environment file"); process.exit(1); }'
+node --env-file="$env_file" -e 'for (const key of ["DB_USER", "DB_KEY", "DB_HOST", "DB_PORT", "DB_NAME"]) { if (!process.env[key]) { console.error(`${key} is required in the environment file`); process.exit(1); } }'
 cd "$release_dir"
 
 # Install the exact production dependencies recorded in the lockfile.
 npm ci --omit=dev
+
+# Make instance-local configuration available to the migration's dotenv loader.
+ln -s "$env_file" "$release_dir/.env"
+
+# Complete the additive migration before switching the running release.
+npm run migrate
 
 # Point PM2 at the new release without overwriting an existing real directory.
 if [ -e "$base/current" ] && [ ! -L "$base/current" ]; then

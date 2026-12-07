@@ -28,7 +28,7 @@ jobs:
           key: ${{ secrets.EC2_SSH_KEY }}
           script: |
             set -e
-            cd ~/app
+            cd ~/anaximander-server
             git pull --ff-only origin main
             npm ci --omit=dev
             pm2 reload ecosystem.config.js --update-env

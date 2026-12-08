@@ -10,6 +10,9 @@ async function initializeApp() {
 
     const db = new Database(connectionString(), { mode: "server" });
     await db.ready;
+    if (db.state.ready == true) {
+        console.log('Database is ready');
+    }
 
     const app = express();
     const port = process.env.PORT || 3000;

@@ -11,7 +11,7 @@ async function initializeApp() {
     const db = new Database(connectionString(), { mode: "server" });
     await db.ready;
     if (db.state.ready == true) {
-        console.log('Database is ready');
+        console.log('✅ Database connection successful');
     }
 
     const app = express();
@@ -28,12 +28,12 @@ async function initializeApp() {
     });
 
     app.listen(port, () => {
-      console.log(`Server listening on port ${port}`);
+      console.log(`✅ Server listening on port ${port}`);
     });
 }
 
 // Separate function to initialize the app and handle errors - this ensures a synchronous flow in setup
 initializeApp().catch((err) => {
-    console.error('Failed to initialize app:', err);
+    console.error('❌ Failed to initialize app:', err);
     process.exit(1);
 });

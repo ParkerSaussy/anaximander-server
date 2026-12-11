@@ -1,0 +1,179 @@
+# Anaximander server
+
+This repository is the backend for **Anaximander**, an application for exploring
+historical political geography and comparing borders across time. The sister
+repository, [anaximander-client](https://github.com/ParkerSaussy/anaximander-client),
+contains the React/Vite and MapLibre interface, including historical overlays,
+city markers, and boundary drawing.
+
+The backend is in an early stage. It defines a PostgreSQL data model and a
+small Express server; it does **not** yet expose historical-data CRUD endpoints.
+The client currently uses bundled data and exports drawn boundaries to files,
+rather than persisting them through this server. S3 and EC2 SDK clients are
+installed, but are not yet integrated into the app's routes.
+
+## Stack and layout
+
+- Node.js, Express, and the built-in `fetch` API.
+- PostgreSQL with Sequelize and `pg`.
+- AWS Secrets Manager for EC2 runtime configuration; PM2 for process management.
+- GitHub Actions for deployment over SSH to an EC2 checkout.
+
+| Path | Purpose |
+| --- | --- |
+| [index.js](./index.js) | Loads configuration, checks the database, and starts Express. |
+| [lib/awsInit.js](./lib/awsInit.js) | Loads local environment settings or an AWS secret. |
+| [lib/database/DB.js](./lib/database/DB.js) | Registers associations, checks schema readiness, and performs migrations. |
+| [lib/database/tables/](./lib/database/tables/) | Sequelize model factories and their index. |
+| [lib/database/connectionString.js](./lib/database/connectionString.js) | Builds the PostgreSQL connection URL. |
+| [lib/utils.js](./lib/utils.js) | Outbound HTTP request helper. |
+| [scripts/migrate.js](./scripts/migrate.js) | Explicit migration entry point. |
+| [.github/workflows/deploy.yml](./.github/workflows/deploy.yml) | Current EC2 deployment workflow. |
+| [test/](./test/) | Node test runner tests, including an optional PostgreSQL integration test. |
+
+## Getting started
+
+Requirements: Node.js 20.19 or newer, npm, and an accessible PostgreSQL
+database with TLS enabled. The current Sequelize configuration requests TLS,
+forces IPv4, and disables certificate verification; `DB_SSLMODE=disable` alone
+should not be assumed to turn off the explicit TLS setting. The default TLS
+configuration does **not** verify the server's certificate.
+
+1. Install the dependencies:
+
+   ```sh
+   npm ci
+   ```
+
+2. Create a `.env` file in the repository root with your own database settings:
+
+   ```dotenv
+   DB_HOST=localhost
+   DB_PORT=5432
+   DB_NAME=anaximander
+   DB_USER=your_database_user
+   DB_KEY=your_database_password
+   PORT=3000
+   ```
+
+   Provision the database and user separately, with permissions to connect and
+   create or alter the required tables. Do not commit credentials or `.env`.
+   In local mode the app loads this file with dotenv; existing environment
+   variables take precedence.
+
+3. Apply the schema, then start the server:
+
+   ```sh
+   npm run migrate
+   npm start
+   ```
+
+   Startup authenticates to PostgreSQL and checks for modeled tables and
+   columns before opening the HTTP port. It does not migrate automatically.
+
+4. Verify the server:
+
+   ```sh
+   curl http://localhost:3000/health
+   ```
+
+   Use the configured `PORT` if it differs from `3000`.
+
+## Configuration
+
+| Variable | Purpose |
+| --- | --- |
+| `DB_HOST`, `DB_PORT` | PostgreSQL host and port. |
+| `DB_NAME`, `DB_USER`, `DB_KEY` | Database name, username, and password. |
+| `DB_SSLMODE` | Optional URL `sslmode`; defaults to `no-verify`. Sequelize also sets explicit TLS options, as noted above. |
+| `PORT` | HTTP port; defaults to `3000`. |
+| `IS_ENVIRONMENT` | Set to `aws-ec2` to load Secrets Manager instead of `.env`. |
+| `SECRETS_REGION` | AWS Secrets Manager region; defaults to `us-west-1`. |
+
+In EC2 mode the app fetches the JSON `SecretString` named
+`anaximander-server` and assigns its keys to `process.env`, overwriting
+matching existing values. The EC2 identity needs permission to retrieve that
+secret and access to Secrets Manager. PM2 sets `IS_ENVIRONMENT=aws-ec2`;
+EC2 itself does not automatically set this application-specific variable.
+When running a migration manually, set the same mode if it must use the same
+secret as the server. Never print the secret or a complete connection URL in
+logs or issue reports.
+
+## HTTP interface
+
+| Method | Path | Response |
+| --- | --- | --- |
+| GET | `/` | `Anaximander server is running` |
+| GET | `/health` | `{"status":"ok"}` |
+
+`/health` confirms that the HTTP server responds. It is not a continuous
+database health check; the database is checked when the app starts. JSON
+request parsing is enabled, but there are no data API routes or authentication
+handlers yet.
+
+## Database and migrations
+
+The schema models `Node`, `NodeInstance`, `NodeType`, `Layer`, `LayerType`,
+`Context`, and `ContextType`. Nodes include geographic coordinates; layers
+can store GeoJSON coordinates in JSONB and can have a parent layer. A
+`LayerNodeInstance` join table connects layers and node instances
+many-to-many. Associations and exact fields are defined in
+[DB.js](./lib/database/DB.js) and [tables/](./lib/database/tables/).
+
+Run `npm run migrate` explicitly before starting a release that needs schema
+changes. Migration uses a PostgreSQL transaction and advisory lock, creating
+missing tables and adding missing columns with Sequelize
+`alter: { drop: false }`. It does not remove existing columns or automatically
+change existing types, constraints, or defaults. Renames create a new field
+without copying the old value. New non-null columns on populated tables need a
+compatible default or a separate nullable-add and backfill migration; failures
+roll back. Take and verify backups before schema changes, and review database
+permissions and generated changes.
+
+## Deployment and operations
+
+The [GitHub Actions workflow](./.github/workflows/deploy.yml) runs on pushes to
+`main` or manual dispatch. It connects over SSH to EC2, changes to
+`~/anaximander-server`, runs `git pull --ff-only origin main`,
+`npm ci --omit=dev`, and `pm2 reload ecosystem.config.cjs --update-env`.
+The instance therefore needs an existing checkout, access to the Git remote,
+Node/npm, PM2, and an already configured PM2 application.
+
+The workflow expects GitHub Actions **secrets** `EC2_HOST`, `EC2_USERNAME`,
+and `EC2_SSH_KEY`. It does not invoke the separate
+[deploy.sh](./.github/scripts/deploy.sh), run migrations, check `/health`,
+or verify a checked-out revision other than the latest `origin/main`.
+Run required migrations separately using the correct production configuration
+before reloading a release. See [deployment and maintenance](./docs/DEPLOYMENT.md)
+for setup, startup, troubleshooting, and the distinction between the two
+deployment paths.
+
+## Tests
+
+The `npm test` script is currently a placeholder that exits with an error.
+Run individual tests with Node's test runner, for example:
+
+```sh
+node --test test/awsInit.test.js test/connectionString.test.js
+```
+
+Other tests are in [test/](./test/); some expectations may need updating as
+models and deployment change. The optional `test/database.test.js` runs only
+when `TEST_DATABASE_URL` is set and creates and drops tables. Use only a
+disposable TLS-enabled local PostgreSQL database named
+`anaximander_migration_test`; never point it at development or production data.
+See [deployment and maintenance](./docs/DEPLOYMENT.md) for its invocation and
+known limitations.
+
+## Maintaining the project
+
+- Register new model factories in [tables/index.js](./lib/database/tables/index.js)
+  and define their associations in [DB.js](./lib/database/DB.js). Review schema
+  compatibility and run migrations before deploying code that needs new fields.
+- Add and test routes deliberately; the bundled client does not yet consume
+  these models. Coordinate response formats and integration with the client.
+- Keep credentials in the appropriate local or AWS secret store, review
+  dependency updates and `npm audit`, and never commit `.env` or private keys.
+- Record provenance, licensing, and attribution for historical data before
+  adding or redistributing it. The client repository documents its current
+  sources and the GPLv3 licensing of its historical boundary dataset.

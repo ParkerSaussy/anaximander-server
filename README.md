@@ -118,7 +118,9 @@ The schema models `Node`, `NodeInstance`, `NodeType`, `Layer`, `LayerInstance`,
 geographic coordinates; layers can store GeoJSON coordinates in JSONB.
 The `LayerInstance_NodeInstance` join table connects layer instances and node
 instances many-to-many. Associations and exact fields are defined in
-[DB.js](./lib/database/DB.js) and [tables/](./lib/database/tables/).
+[DB.js](./lib/database/DB.js) and [tables/](./lib/database/tables/); see the
+[database table map](./docs/DB_MAP.md) for field types, constraints, and
+relationships.
 
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating

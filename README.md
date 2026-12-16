@@ -22,6 +22,7 @@ installed, but are not yet integrated into the app's routes.
 | Path | Purpose |
 | --- | --- |
 | [index.js](./index.js) | Loads configuration, checks the database, and starts Express. |
+| [app.js](./app.js) | Defines the Express application and HTTP routes. |
 | [lib/awsInit.js](./lib/awsInit.js) | Loads local environment settings or an AWS secret. |
 | [lib/database/DB.js](./lib/database/DB.js) | Registers associations, checks schema readiness, and performs migrations. |
 | [lib/database/tables/](./lib/database/tables/) | Sequelize model factories and their index. |
@@ -105,11 +106,33 @@ logs or issue reports.
 | --- | --- | --- |
 | GET | `/` | `Anaximander server is running` |
 | GET | `/health` | `{"status":"ok"}` |
+| GET | `/api/test` | `{"status":"ok","message":"Hello from Anaximander server"}` |
 
 `/health` confirms that the HTTP server responds. It is not a continuous
 database health check; the database is checked when the app starts. JSON
 request parsing is enabled, but there are no data API routes or authentication
 handlers yet.
+
+### Test a frontend request
+
+Start the server as described above, then run this in the frontend's browser
+console (replace the base URL with your accessible backend URL if needed):
+
+```js
+fetch('http://localhost:3000/api/test')
+  .then((response) => {
+    if (!response.ok) throw new Error(`Request failed: ${response.status}`);
+    return response.json();
+  })
+  .then(console.log)
+  .catch(console.error);
+```
+
+The test route is public and permits cross-origin, credential-free GET requests
+from any origin; this CORS policy does not apply to other routes. It returns
+static JSON and does not query the database, although server startup still
+requires the database. For a deployed frontend, use an HTTPS backend URL if
+the frontend uses HTTPS; browsers block mixed-content HTTP requests.
 
 ## Database and migrations
 

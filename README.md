@@ -113,11 +113,11 @@ handlers yet.
 
 ## Database and migrations
 
-The schema models `Node`, `NodeInstance`, `NodeType`, `Layer`, `LayerType`,
-`Context`, and `ContextType`. Nodes include geographic coordinates; layers
-can store GeoJSON coordinates in JSONB and can have a parent layer. A
-`LayerNodeInstance` join table connects layers and node instances
-many-to-many. Associations and exact fields are defined in
+The schema models `Node`, `NodeInstance`, `NodeType`, `Layer`, `LayerInstance`,
+`LayerType`, `View`, `ViewType`, `Context`, and `ContextType`. Nodes include
+geographic coordinates; layers can store GeoJSON coordinates in JSONB.
+The `LayerInstance_NodeInstance` join table connects layer instances and node
+instances many-to-many. Associations and exact fields are defined in
 [DB.js](./lib/database/DB.js) and [tables/](./lib/database/tables/).
 
 Run `npm run migrate` explicitly before starting a release that needs schema

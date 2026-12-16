@@ -11,7 +11,8 @@ test('table registry defines models on the supplied Sequelize instance', async (
     const models = defineTables(first);
     const otherModels = defineTables(second);
     assert.deepEqual(Object.keys(models).sort(), [
-      'Layer', 'LayerNodeInstance', 'LayerType', 'Node', 'NodeInstance', 'NodeType',
+      'Context', 'ContextType', 'Layer', 'LayerInstance', 'LayerInstanceNodeInstance',
+      'LayerType', 'Node', 'NodeInstance', 'NodeType', 'View', 'ViewType',
     ]);
     for (const name of Object.keys(models)) {
       assert.equal(models[name].sequelize, first);
@@ -30,21 +31,23 @@ test('registers model associations before database initialization', async (t) =>
   try {
     await db.ready;
     assert.equal(db.models.NodeInstance.associations.Node.target, db.models.Node);
-    assert.equal(db.models.NodeInstance.associations.NodeType.target, db.models.NodeType);
     assert.equal(db.models.Node.associations.NodeType.target, db.models.NodeType);
-    const layers = db.models.NodeInstance.associations.Layers;
-    const instances = db.models.Layer.associations.NodeInstances;
-    assert.equal(layers.target, db.models.Layer);
+    const layers = db.models.NodeInstance.associations.LayerInstances;
+    const instances = db.models.LayerInstance.associations.NodeInstances;
+    assert.equal(layers.target, db.models.LayerInstance);
     assert.equal(instances.target, db.models.NodeInstance);
-    assert.equal(layers.through.model, db.models.LayerNodeInstance);
-    assert.equal(instances.through.model, db.models.LayerNodeInstance);
+    assert.equal(layers.through.model, db.models.LayerInstanceNodeInstance);
+    assert.equal(instances.through.model, db.models.LayerInstanceNodeInstance);
+    assert.equal(db.models.LayerInstanceNodeInstance.getTableName(), 'LayerInstance_NodeInstance');
     assert.equal(layers.foreignKey, 'node_instance_id');
-    assert.equal(layers.otherKey, 'layer_id');
-    assert.equal(instances.foreignKey, 'layer_id');
+    assert.equal(layers.otherKey, 'layer_instance_id');
+    assert.equal(instances.foreignKey, 'layer_instance_id');
     assert.equal(instances.otherKey, 'node_instance_id');
-    const attributes = db.models.LayerNodeInstance.getAttributes();
-    assert.equal(attributes.layer_id.primaryKey, true);
+    const attributes = db.models.LayerInstanceNodeInstance.getAttributes();
+    assert.equal(attributes.layer_instance_id.primaryKey, true);
     assert.equal(attributes.node_instance_id.primaryKey, true);
+    assert.equal(db.models.Layer.associations.NodeInstances, undefined);
+    assert.equal(db.sequelize.models.LayerNodeInstance, undefined);
   } finally {
     await db.close();
   }

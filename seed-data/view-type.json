@@ -1,0 +1,8 @@
+[
+    {
+        "id": 1,
+        "name": "War or Conflict",
+        "slug": "war-or-conflict",
+        "description": "A view type representing the snapshot in time of a war or conflict."
+    }
+]

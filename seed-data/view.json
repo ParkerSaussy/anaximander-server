@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Ōnin War - Outbreak",
+        "slug": "onin-war-outbreak",
+        "description_long": "The outbreak of the Ōnin War, marking the beginning of a 10-year period of intense conflict centering around Kyoto, leading to the eventual dissolution of the Ashikaga shogunate.",
+        "timeframe": "1467 AD",
+        "index": 1,
+        "view_type_id": 1,
+        "context_id": 1
+    }
+]

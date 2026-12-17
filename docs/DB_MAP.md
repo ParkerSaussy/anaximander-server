@@ -119,7 +119,7 @@ optionally `Node`; many-to-many with `LayerInstance` via
 
 ### `Layer`
 
-A layer definition, including optional GeoJSON coordinates. **Links to:**
+A layer definition, including optional GeoJSON data. **Links to:**
 optionally `LayerType`; parent of `LayerInstance`.
 
 | Field | Type | Req | Description |
@@ -130,7 +130,7 @@ optionally `LayerType`; parent of `LayerInstance`.
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
 | `detail_url` | varchar | No | Detail URL. |
-| `coordinates` | jsonb | No | Intended for GeoJSON coordinates; structure is not validated by the model. |
+| `geojson` | jsonb | No | Intended for GeoJSON data; structure is not validated by the model. |
 | `layer_type_id` | uuid FK → `LayerType.id` | No | Layer classification. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
@@ -162,6 +162,7 @@ An instance of a layer associated with a view. Both associations are optional.
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
 | `detail_url` | varchar | No | Detail URL. |
+| `geojson` | jsonb | No | GeoJSON data; structure is not validated by the model. |
 | `layer_id` | uuid FK → `Layer.id` | No | Base layer. |
 | `view_id` | uuid FK → `View.id` | No | Associated view. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
@@ -213,7 +214,7 @@ A context classification. **Links to:** parent of `Context`.
 
 ### `View`
 
-A named view with an optional year and era convention. **Links to:** optionally
+A named view with an optional timeframe and era convention. **Links to:** optionally
 `Context` and `ViewType`; parent of `LayerInstance`.
 
 | Field | Type | Req | Description |
@@ -221,8 +222,9 @@ A named view with an optional year and era convention. **Links to:** optionally
 | `id` | uuid PK | Yes | View identifier. |
 | `name` | varchar | Yes | View name. |
 | `slug` | varchar | Yes | View slug. |
-| `year` | integer | No | Year associated with the view. |
+| `timeframe` | varchar | No | Timeframe associated with the view, as free text. |
 | `convention` | enum (`CE`, `BCE`, `BC`, `AD`) | No | Era convention. |
+| `index` | integer | No | Optional view index value; not a database index. |
 | `view_type_id` | uuid FK → `ViewType.id` | No | View classification. |
 | `context_id` | uuid FK → `Context.id` | No | Associated context. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |

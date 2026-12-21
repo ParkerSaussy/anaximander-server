@@ -32,8 +32,10 @@ installed, but are not yet integrated into the app's routes.
 | [lib/database/DB.js](./lib/database/DB.js) | Registers associations, checks schema readiness, and performs migrations. |
 | [lib/database/tables/](./lib/database/tables/) | Sequelize model factories and their index. |
 | [lib/database/connectionString.js](./lib/database/connectionString.js) | Builds the PostgreSQL connection URL. |
+| [lib/database/seed.js](./lib/database/seed.js) | Imports and verifies seed records and their relationships. |
 | [lib/utils.js](./lib/utils.js) | Outbound HTTP request helper. |
 | [scripts/migrate.js](./scripts/migrate.js) | Explicit migration entry point. |
+| [scripts/seed.js](./scripts/seed.js) | Explicit seed and verification entry point. |
 | [.github/workflows/deploy.yml](./.github/workflows/deploy.yml) | Current EC2 deployment workflow. |
 | [test/](./test/) | Node test runner tests, including an optional PostgreSQL integration test. |
 
@@ -164,9 +166,16 @@ instances many-to-many. Associations and exact fields are defined in
 [database table map](./docs/DB_MAP.md) for field types, constraints, and
 relationships.
 
-The JSON files in [seed-data/](./seed-data/) are reference data, not an
-automatic database import. Their numeric IDs follow the existing seed-file
-convention and must be mapped to UUIDs when loaded into the modeled tables.
+The JSON files in [seed-data/](./seed-data/) are not imported automatically.
+After migrating, import them into the database specified **in `.env`** with
+`npm run seed`; use `npm run seed -- --verify` to check the stored records
+without inserting anything. The importer maps numeric seed references to
+database UUIDs, validates relationships, and runs in one transaction. Repeating
+it reuses matching records; duplicate slugs or conflicting existing seed fields
+cause an error and rollback rather than overwriting data. Records not mentioned
+in the seeds are left untouched. The seed command reads `.env` directly, not
+AWS Secrets Manager or conflicting process environment values.
+
 Node coordinates marked approximate identify an area rather than a surveyed
 site. Some nodes are later than 1467 or have uncertain dates; descriptions
 flag these cases, but the schema does not automatically filter nodes by date.

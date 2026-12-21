@@ -30,7 +30,7 @@ test('test endpoint can be read by a browser on another origin', async (t) => {
   assert.equal(await root.text(), 'Anaximander server is running');
 });
 
-test('contexts endpoint returns context fields and only associated view IDs', async (t) => {
+test('contexts endpoint returns context fields and associated view summaries', async (t) => {
   const timestamp = '2024-01-02T03:04:05.000Z';
   const makeContext = (values) => ({ get: () => values });
   let options;
@@ -42,7 +42,10 @@ test('contexts endpoint returns context fields and only associated view IDs', as
           id: 'context-1', name: 'Japan', slug: 'japan', time_range: '1467',
           description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
           createdAt: timestamp, updatedAt: timestamp, context_type_id: 'private-association',
-          Views: [{ id: 'view-1', name: 'Not returned' }, { id: 'view-2', layers: [] }],
+          Views: [
+            { id: 'view-1', name: 'First', index: 0, slug: 'not-returned' },
+            { id: 'view-2', name: 'Second', index: null, layers: [] },
+          ],
         }),
         makeContext({
           id: 'context-2', name: 'Empty', slug: 'empty', time_range: null,
@@ -66,7 +69,8 @@ test('contexts endpoint returns context fields and only associated view IDs', as
       {
         id: 'context-1', name: 'Japan', slug: 'japan', time_range: '1467',
         description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
-        createdAt: timestamp, updatedAt: timestamp, views: [{ id: 'view-1' }, { id: 'view-2' }],
+        createdAt: timestamp, updatedAt: timestamp,
+        views: [{ id: 'view-1', name: 'First', index: 0 }, { id: 'view-2', name: 'Second', index: null }],
       },
       {
         id: 'context-2', name: 'Empty', slug: 'empty', time_range: null,
@@ -75,7 +79,7 @@ test('contexts endpoint returns context fields and only associated view IDs', as
       },
     ],
   });
-  assert.deepEqual(options.include, [{ association: 'Views', attributes: ['id'], required: false }]);
+  assert.deepEqual(options.include, [{ association: 'Views', attributes: ['id', 'name', 'index'], required: false }]);
   assert.ok(!options.attributes.includes('context_type_id'));
 
   contextModel.findAll = async () => [];

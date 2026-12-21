@@ -115,14 +115,14 @@ logs or issue reports.
 | GET | `/` | `Anaximander server is running` |
 | GET | `/health` | `{"status":"ok"}` |
 | GET | `/api/test` | `{"status":"ok","message":"Hello from Anaximander server"}` |
-| GET | `/api/contexts` | `{"contexts":[...]}`, with each context's view IDs |
+| GET | `/api/contexts` | `{"contexts":[...]}`, with each view's ID, name, and index |
 | GET | `/api/contexts/:contextId/views/:viewId/instances` | Layer and node instances associated with the view |
 
 `/health` confirms that the HTTP server responds. It is not a continuous
 database health check; the database is checked when the app starts. JSON
 request parsing is enabled, but there are no authentication handlers yet.
-Context discovery includes contexts without views and returns only IDs for the
-associated views; it does not include context-type or other association data.
+Context discovery includes contexts without views and returns only the ID, name,
+and index for each associated view; it does not include other association data.
 View instance discovery returns layer instances and their linked node instances,
 not base nodes or layers. Nodes without a layer-instance link are not included.
 See the [endpoint map](./docs/ENDPOINT_MAP.md) for the response fields.

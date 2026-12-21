@@ -146,6 +146,18 @@ instances many-to-many. Associations and exact fields are defined in
 [database table map](./docs/DB_MAP.md) for field types, constraints, and
 relationships.
 
+The JSON files in [seed-data/](./seed-data/) are reference data, not an
+automatic database import. Their numeric IDs follow the existing seed-file
+convention and must be mapped to UUIDs when loaded into the modeled tables.
+Node coordinates marked approximate identify an area rather than a surveyed
+site. Some nodes are later than 1467 or have uncertain dates; descriptions
+flag these cases, but the schema does not automatically filter nodes by date.
+The existing node types do not include a palace, so the two unfortified palace
+residences are unclassified rather than labeled as settlements or castles.
+Tōjō, Orizu, Tateishi, and Taiheiji castles, Uchida in Sanuki, and the unnamed
+Hosokawa and Isshiki residences in Kyōto are omitted pending reliable site
+identification. Ayabe's identification is uncertain and noted in its record.
+
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating
 missing tables and adding missing columns with Sequelize

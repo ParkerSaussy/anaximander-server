@@ -1,0 +1,182 @@
+[
+    {
+        "layer_instance_id": 1,
+        "node_instance_id": 1
+    },
+    {
+        "layer_instance_id": 1,
+        "node_instance_id": 2
+    },
+    {
+        "layer_instance_id": 1,
+        "node_instance_id": 49
+    },
+    {
+        "layer_instance_id": 1,
+        "node_instance_id": 50
+    },
+    {
+        "layer_instance_id": 3,
+        "node_instance_id": 59
+    },
+    {
+        "layer_instance_id": 4,
+        "node_instance_id": 56
+    },
+    {
+        "layer_instance_id": 4,
+        "node_instance_id": 57
+    },
+    {
+        "layer_instance_id": 5,
+        "node_instance_id": 8
+    },
+    {
+        "layer_instance_id": 5,
+        "node_instance_id": 10
+    },
+    {
+        "layer_instance_id": 5,
+        "node_instance_id": 11
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 3
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 4
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 7
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 36
+    },
+    {
+        "layer_instance_id": 7,
+        "node_instance_id": 43
+    },
+    {
+        "layer_instance_id": 8,
+        "node_instance_id": 15
+    },
+    {
+        "layer_instance_id": 9,
+        "node_instance_id": 63
+    },
+    {
+        "layer_instance_id": 10,
+        "node_instance_id": 34
+    },
+    {
+        "layer_instance_id": 11,
+        "node_instance_id": 17
+    },
+    {
+        "layer_instance_id": 16,
+        "node_instance_id": 44
+    },
+    {
+        "layer_instance_id": 16,
+        "node_instance_id": 68
+    },
+    {
+        "layer_instance_id": 17,
+        "node_instance_id": 60
+    },
+    {
+        "layer_instance_id": 17,
+        "node_instance_id": 61
+    },
+    {
+        "layer_instance_id": 18,
+        "node_instance_id": 30
+    },
+    {
+        "layer_instance_id": 19,
+        "node_instance_id": 55
+    },
+    {
+        "layer_instance_id": 21,
+        "node_instance_id": 12
+    },
+    {
+        "layer_instance_id": 21,
+        "node_instance_id": 13
+    },
+    {
+        "layer_instance_id": 21,
+        "node_instance_id": 14
+    },
+    {
+        "layer_instance_id": 22,
+        "node_instance_id": 64
+    },
+    {
+        "layer_instance_id": 22,
+        "node_instance_id": 67
+    },
+    {
+        "layer_instance_id": 23,
+        "node_instance_id": 62
+    },
+    {
+        "layer_instance_id": 24,
+        "node_instance_id": 39
+    },
+    {
+        "layer_instance_id": 24,
+        "node_instance_id": 42
+    },
+    {
+        "layer_instance_id": 25,
+        "node_instance_id": 20
+    },
+    {
+        "layer_instance_id": 25,
+        "node_instance_id": 21
+    },
+    {
+        "layer_instance_id": 26,
+        "node_instance_id": 45
+    },
+    {
+        "layer_instance_id": 26,
+        "node_instance_id": 46
+    },
+    {
+        "layer_instance_id": 26,
+        "node_instance_id": 51
+    },
+    {
+        "layer_instance_id": 26,
+        "node_instance_id": 52
+    },
+    {
+        "layer_instance_id": 26,
+        "node_instance_id": 53
+    },
+    {
+        "layer_instance_id": 26,
+        "node_instance_id": 54
+    },
+    {
+        "layer_instance_id": 28,
+        "node_instance_id": 23
+    },
+    {
+        "layer_instance_id": 28,
+        "node_instance_id": 24
+    },
+    {
+        "layer_instance_id": 28,
+        "node_instance_id": 25
+    },
+    {
+        "layer_instance_id": 28,
+        "node_instance_id": 26
+    }
+]

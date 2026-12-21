@@ -160,6 +160,12 @@ backfill them. Icon delivery and map rendering are not yet implemented.
 Tōjō, Orizu, Tateishi, and Taiheiji castles, Uchida in Sanuki, and the unnamed
 Hosokawa and Isshiki residences in Kyōto are omitted pending reliable site
 identification. Ayabe's identification is uncertain and noted in its record.
+The [layer–node join seeds](./seed-data/layer-instance-node-instance.json)
+associate node instances with clan layer instances for the 1467 view. They
+include some nominal provincial or deputy relationships, not just direct
+control; the Ashikaga links include rival Koga and Horikoshi branches. Later
+sites and associations whose 1467 status is disputed or unverified are left
+unlinked. These numeric references also require UUID mapping on import.
 
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating

@@ -310,7 +310,7 @@
         "name": "Hakata",
         "slug": "hakata",
         "alternate_spellings": [],
-        "description_long": "Control of this valuable Chikuzen port was contested by regional powers including the Ōuchi and Shōni."
+        "description_long": "The Ōuchi held Chikuzen's shugo office in 1467; their link represents nominal provincial authority, not exclusive control of this contested port."
     },
     {
         "id": 34,
@@ -638,5 +638,505 @@
         "slug": "ayabe-castle-hizen",
         "alternate_spellings": [],
         "description_long": "The Shibukawa held this Ayabe Castle as a Hizen center and were rivals of the Shōni. The source list may instead refer to nearby Shōniyama Castle, which also used the Ayabe name."
+    },
+    {
+        "id": 70,
+        "node_id": 70,
+        "name": "Minato Castle",
+        "slug": "minato-castle-dewa",
+        "alternate_spellings": [
+            "Tsuchizaki Castle",
+            "Minato-jō"
+        ],
+        "description_long": "The Minato Andō had a base in the Tsuchizaki area, but the castle site and its occupation in 1467 are not securely established."
+    },
+    {
+        "id": 71,
+        "node_id": 71,
+        "name": "Hiyama Castle",
+        "slug": "hiyama-castle-dewa",
+        "alternate_spellings": [
+            "Hiyama-jō",
+            "Kiriyama Castle (Dewa)"
+        ],
+        "description_long": "The Hiyama branch of the Andō established a base here after moving into the area in the mid-15th century; its surviving complex includes later work."
+    },
+    {
+        "id": 72,
+        "node_id": 72,
+        "name": "Ōdate fortification (Hiyama)",
+        "slug": "odate-fortification-hiyama",
+        "alternate_spellings": [
+            "Ōdate ruins",
+            "Odate ruins (Hiyama)"
+        ],
+        "description_long": "Associated with the Hiyama defensive complex; the date of the fort and its use in 1467 are unverified."
+    },
+    {
+        "id": 73,
+        "node_id": 73,
+        "name": "Chausudate fortification (Hiyama)",
+        "slug": "chausudate-fortification-hiyama",
+        "alternate_spellings": [
+            "Chausu fortification",
+            "Chausudate ruins"
+        ],
+        "description_long": "The Chausudate remains form part of the Hiyama historic-site group, but their occupation in 1467 is unverified."
+    },
+    {
+        "id": 74,
+        "node_id": 74,
+        "name": "Tosaminato",
+        "slug": "tosaminato",
+        "alternate_spellings": [
+            "Tosa Minato",
+            "Jūsan Minato",
+            "十三湊"
+        ],
+        "description_long": "The port was contested as Andō power in Tsugaru declined; its political control in 1467 is uncertain."
+    },
+    {
+        "id": 75,
+        "node_id": 75,
+        "name": "Yamagata Castle",
+        "slug": "yamagata-castle",
+        "alternate_spellings": [
+            "Yamagata-jō",
+            "Kajō"
+        ],
+        "description_long": "A seat of the Mogami, the Dewa branch descended from Shiba Kaneyori."
+    },
+    {
+        "id": 76,
+        "node_id": 76,
+        "name": "Tendō Castle",
+        "slug": "tendo-castle",
+        "alternate_spellings": [
+            "Tendo Castle",
+            "Maizuru Castle (Tendō)"
+        ],
+        "description_long": "A stronghold of the Tendō cadet line, represented by the Mogami clan layer."
+    },
+    {
+        "id": 77,
+        "node_id": 77,
+        "name": "Kaminoyama Castle",
+        "slug": "kaminoyama-castle",
+        "alternate_spellings": [
+            "Tsukioka Castle (Dewa)"
+        ],
+        "description_long": "The later Kaminoyama Castle cannot be treated as a Mogami stronghold in 1467."
+    },
+    {
+        "id": 78,
+        "node_id": 78,
+        "name": "Namioka Castle",
+        "slug": "namioka-castle",
+        "alternate_spellings": [
+            "Namioka Gosho",
+            "Namioka-jō"
+        ],
+        "description_long": "The Namioka association is clear, but the precise construction date relative to 1467 remains uncertain."
+    },
+    {
+        "id": 79,
+        "node_id": 79,
+        "name": "Ne Castle",
+        "slug": "ne-castle",
+        "alternate_spellings": [
+            "Nejō",
+            "Nejo",
+            "Ne-jō"
+        ],
+        "description_long": "A stronghold of the Hachinohe branch of the Nanbu; the branch is represented by the Nanbu clan layer."
+    },
+    {
+        "id": 80,
+        "node_id": 80,
+        "name": "Noheji",
+        "slug": "noheji-mutsu",
+        "alternate_spellings": [
+            "Noheji port"
+        ],
+        "description_long": "The port was associated with Nanbu territory, but its precise control and development in 1467 are unverified."
+    },
+    {
+        "id": 81,
+        "node_id": 81,
+        "name": "Takatori Castle",
+        "slug": "takatori-castle-yamato",
+        "alternate_spellings": [
+            "Takatori-jō"
+        ],
+        "description_long": "Accounts differ about the early castle and the date of Ochi occupation; an Ochi link in 1467 is not established."
+    },
+    {
+        "id": 82,
+        "node_id": 82,
+        "name": "Kaibukiyama Castle",
+        "slug": "kaibukiyama-castle-yamato",
+        "alternate_spellings": [
+            "Kaibuki Castle",
+            "Kaibukiyama-jō"
+        ],
+        "description_long": "An Ochi base in Yamato, distinct from the higher and later-developed Takatori Castle."
+    },
+    {
+        "id": 83,
+        "node_id": 83,
+        "name": "Shirahama Castle",
+        "slug": "shirahama-castle-awa",
+        "alternate_spellings": [
+            "Shirahama-jō (Awa)"
+        ],
+        "description_long": "The story of an early Satomi landing and the site’s exact identity and 1467 occupation require verification."
+    },
+    {
+        "id": 84,
+        "node_id": 84,
+        "name": "Inamura Castle",
+        "slug": "inamura-castle-awa",
+        "alternate_spellings": [
+            "Inamura-jō"
+        ],
+        "description_long": "The surviving tradition places its construction after 1467, so it is not assigned to the Satomi 1467 layer."
+    },
+    {
+        "id": 85,
+        "node_id": 85,
+        "name": "Okamoto Castle",
+        "slug": "okamoto-castle-awa",
+        "alternate_spellings": [
+            "Okamoto-jō (Awa)"
+        ],
+        "description_long": "Its Satomi connection is clearest in the 16th century; occupation and control in 1467 are unverified."
+    },
+    {
+        "id": 86,
+        "node_id": 86,
+        "name": "Utsunomiya Castle",
+        "slug": "utsunomiya-castle",
+        "alternate_spellings": [
+            "Utsunomiya-jō"
+        ],
+        "description_long": "The castle was a principal seat of the Utsunomiya family."
+    },
+    {
+        "id": 87,
+        "node_id": 87,
+        "name": "Tobiyama Castle",
+        "slug": "tobiyama-castle",
+        "alternate_spellings": [
+            "Tobiyama-jō"
+        ],
+        "description_long": "The Haga were prominent retainers of the Utsunomiya; the link represents that subordinate relationship."
+    },
+    {
+        "id": 88,
+        "node_id": 88,
+        "name": "Mukaihaguroyama Castle",
+        "slug": "mukaihaguroyama-castle",
+        "alternate_spellings": [
+            "Iwasaki Castle (Aizu)",
+            "Mukai Haguroyama Castle"
+        ],
+        "description_long": "Although an Ashina fortress, it was built nearly a century after the 1467 view."
+    },
+    {
+        "id": 89,
+        "node_id": 89,
+        "name": "Mochibune Castle",
+        "slug": "mochibune-castle",
+        "alternate_spellings": [
+            "Mochifune Castle",
+            "Mochibune-jō"
+        ],
+        "description_long": "The documented traditional construction period is later than 1467."
+    },
+    {
+        "id": 90,
+        "node_id": 90,
+        "name": "Shizuhatayama Castle",
+        "slug": "shizuhatayama-castle",
+        "alternate_spellings": [
+            "Shizuhata Castle",
+            "Shizuhatayama-jō"
+        ],
+        "description_long": "A defensive site associated with the Imagawa shugo residence at Sunpu."
+    },
+    {
+        "id": 91,
+        "node_id": 91,
+        "name": "Tango-Fuchū",
+        "slug": "tango-fuchu",
+        "alternate_spellings": [
+            "Tango Fuchu",
+            "Fuchū (Tango)"
+        ],
+        "description_long": "Tango was an Isshiki shugo province; the link represents nominal provincial authority rather than direct evidence of control over each household."
+    },
+    {
+        "id": 92,
+        "node_id": 92,
+        "name": "Takebeyama Castle",
+        "slug": "takebeyama-castle-tango",
+        "alternate_spellings": [
+            "Yata Castle",
+            "Hatta Castle",
+            "Takebeyama-jō"
+        ],
+        "description_long": "The Isshiki held the Hatta residence and its Takebeyama defensive castle. The later Tanabe Castle on the plain was a different construction."
+    },
+    {
+        "id": 93,
+        "node_id": 93,
+        "name": "Isshiki",
+        "slug": "isshiki-mikawa",
+        "alternate_spellings": [
+            "Isshiki (Mikawa)"
+        ],
+        "description_long": "An ancestral-place association does not establish Isshiki political control there in 1467."
+    },
+    {
+        "id": 94,
+        "node_id": 94,
+        "name": "Kumanoshō Castle",
+        "slug": "kumanosho-castle-higo",
+        "alternate_spellings": [
+            "Kumanoshō",
+            "Kumanoshō-jō",
+            "隈庄城"
+        ],
+        "description_long": "The castle was contested by regional families and was at times held by the Sagara in the 15th century; its controller in 1467 is unverified."
+    },
+    {
+        "id": 95,
+        "node_id": 95,
+        "name": "Kumamoto",
+        "slug": "kumamoto-higo",
+        "alternate_spellings": [
+            "Kumamoto area",
+            "Kumamoto (Higo)"
+        ],
+        "description_long": "The Kikuchi and other regional powers contested Higo; control of this specific locality in 1467 is unverified."
+    },
+    {
+        "id": 96,
+        "node_id": 96,
+        "name": "Kazahaya",
+        "slug": "kazahaya-iyo",
+        "alternate_spellings": [
+            "Hōjō",
+            "Hojo (Iyo)"
+        ],
+        "description_long": "The area is associated with the Kōno, but the precise settlement and its control in 1467 need verification."
+    },
+    {
+        "id": 97,
+        "node_id": 97,
+        "name": "Kashiwabara Yakata",
+        "slug": "kashiwabara-yakata-omi",
+        "alternate_spellings": [
+            "Kashibara residence",
+            "Kashiwabara residence"
+        ],
+        "description_long": "The Kyōgoku used Kashiwabara before moving to Jōheiji in 1505; the occupation of this specific residence in 1467 needs verification."
+    },
+    {
+        "id": 98,
+        "node_id": 98,
+        "name": "Jōheiji Yakata",
+        "slug": "joheiji-yakata-omi",
+        "alternate_spellings": [
+            "Kamihiraji",
+            "Jōheiji-kan",
+            "Kyōgoku residence at Jōheiji"
+        ],
+        "description_long": "The Jōheiji residence is later than 1467 and is distinct from the earlier Kashiwabara residence."
+    },
+    {
+        "id": 99,
+        "node_id": 99,
+        "name": "Ōuchi-shi Yakata",
+        "slug": "ouchi-shi-yakata",
+        "alternate_spellings": [
+            "Ōuchi clan residence",
+            "Ouchi-shi Yakata"
+        ],
+        "description_long": "An Ōuchi residence in their western capital at the time of the Ōnin War."
+    },
+    {
+        "id": 100,
+        "node_id": 100,
+        "name": "Tsukiyama Residence",
+        "slug": "tsukiyama-residence-suo",
+        "alternate_spellings": [
+            "Tsukiyama Yakata",
+            "Tsukiyama Goten"
+        ],
+        "description_long": "A secondary Ōuchi residence in Yamaguchi; its precise extent and phases need further verification."
+    },
+    {
+        "id": 101,
+        "node_id": 101,
+        "name": "Akamagaseki",
+        "slug": "akamagaseki",
+        "alternate_spellings": [
+            "Akama-ga-seki",
+            "Shimonoseki"
+        ],
+        "description_long": "A port in the Ōuchi sphere in Nagato; the link denotes regional authority rather than exclusive control of maritime commerce."
+    },
+    {
+        "id": 102,
+        "node_id": 102,
+        "name": "Moji Castle",
+        "slug": "moji-castle",
+        "alternate_spellings": [
+            "Moji-jō"
+        ],
+        "description_long": "The castle is recorded in Ōuchi conflicts in the 15th century; the layer represents their regional association."
+    },
+    {
+        "id": 103,
+        "node_id": 103,
+        "name": "Mito Castle",
+        "slug": "mito-castle",
+        "alternate_spellings": [
+            "Baba Castle",
+            "Mito-jō"
+        ],
+        "description_long": "The Edo were Satake rivals as well as occasional dependants; Satake possession in 1467 is not established."
+    },
+    {
+        "id": 104,
+        "node_id": 104,
+        "name": "Dazaifu",
+        "slug": "dazaifu-chikuzen",
+        "alternate_spellings": [
+            "Dazaifu government site",
+            "Dazaifu (Chikuzen)"
+        ],
+        "description_long": "Shōni and Ōuchi interests repeatedly clashed in the Dazaifu region; the particular 1467 controller is unverified."
+    },
+    {
+        "id": 105,
+        "node_id": 105,
+        "name": "Tateyama Castle",
+        "slug": "tateyama-castle-yonezawa",
+        "alternate_spellings": [
+            "Tateyama-jō (Yonezawa)",
+            "Tateyama Castle (Dewa)"
+        ],
+        "description_long": "Its chronology and Date occupation at the time of the 1467 view require verification."
+    },
+    {
+        "id": 106,
+        "node_id": 106,
+        "name": "Matsuo Castle",
+        "slug": "matsuo-castle-shinano",
+        "alternate_spellings": [
+            "Matsuo-jō (Ina)"
+        ],
+        "description_long": "The Matsuo Ogasawara are represented by the wider Ogasawara clan layer."
+    },
+    {
+        "id": 107,
+        "node_id": 107,
+        "name": "Suzuoka Castle",
+        "slug": "suzuoka-castle-shinano",
+        "alternate_spellings": [
+            "Suzuoka-jō"
+        ],
+        "description_long": "The rival Suzuoka line is included under the broad Ogasawara clan layer, not treated as identical to the Matsuo branch."
+    },
+    {
+        "id": 108,
+        "node_id": 108,
+        "name": "Usuki",
+        "slug": "usuki-bungo",
+        "alternate_spellings": [
+            "Usuki port"
+        ],
+        "description_long": "Bungo was an Ōtomo power base; the link represents the clan’s broader provincial sphere."
+    },
+    {
+        "id": 109,
+        "node_id": 109,
+        "name": "Izumi Castle",
+        "slug": "izumi-castle-satsuma",
+        "alternate_spellings": [
+            "Izumi-jō (Satsuma)"
+        ],
+        "description_long": "The exact identification, construction date and connection to the Shimazu in 1467 need verification."
+    },
+    {
+        "id": 110,
+        "node_id": 110,
+        "name": "Miyakonojō Castle",
+        "slug": "miyakonojo-castle-hyuga",
+        "alternate_spellings": [
+            "Miyakonojō",
+            "Miyakonojō-jō",
+            "都之城"
+        ],
+        "description_long": "The Kitagō were a Shimazu cadet branch; the castle is associated with the broader Shimazu layer."
+    },
+    {
+        "id": 111,
+        "node_id": 111,
+        "name": "Isawa Yakata",
+        "slug": "isawa-yakata-kai",
+        "alternate_spellings": [
+            "Kawada Yakata",
+            "Isawa residence",
+            "Kawada residence"
+        ],
+        "description_long": "Isawa Yakata and Kawada Yakata are names for the same residence. Whether this particular residence existed in 1467 is unverified."
+    },
+    {
+        "id": 112,
+        "node_id": 112,
+        "name": "Tarui",
+        "slug": "tarui-mino",
+        "alternate_spellings": [
+            "Tarui (Mino)"
+        ],
+        "description_long": "Mino was a Toki shugo province; the link denotes nominal regional authority, not a claim of exclusive local possession."
+    },
+    {
+        "id": 113,
+        "node_id": 113,
+        "name": "Ōkuwa Castle",
+        "slug": "okuwa-castle-mino",
+        "alternate_spellings": [
+            "Okuwa Castle",
+            "Ōkuwa-jō"
+        ],
+        "description_long": "Its later role as a Toki headquarters should not be assumed for 1467."
+    },
+    {
+        "id": 114,
+        "node_id": 114,
+        "name": "Imagawa Yakata",
+        "slug": "imagawa-yakata-suruga",
+        "alternate_spellings": [
+            "Imagawa-kan",
+            "Imagawa residence",
+            "Sunpu shugo residence"
+        ],
+        "description_long": "The Imagawa governed Suruga from a Sunpu residence before its destruction in the 16th century."
+    },
+    {
+        "id": 115,
+        "node_id": 115,
+        "name": "Ōtomo Yakata",
+        "slug": "otomo-yakata-bungo",
+        "alternate_spellings": [
+            "Ōtomo clan residence",
+            "Otomo Yakata",
+            "Funai residence"
+        ],
+        "description_long": "The Ōtomo governed from their Funai residence in the period of the Ōnin War."
     }
 ]

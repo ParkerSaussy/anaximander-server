@@ -185,6 +185,25 @@ control; the Ashikaga links include rival Koga and Horikoshi branches. Later
 sites and associations whose 1467 status is disputed or unverified are left
 unlinked. These numeric references also require UUID mapping on import.
 
+For [data2.txt](./data2.txt), Takebeyama, Yata, and Hatta are treated as names
+for one castle; Isawa Yakata and Kawada Yakata likewise identify one
+residence. Kumanoshō Castle and the Kumamoto settlement are distinct. Some
+markers use a shared regional coordinate where individual sites are not
+verified; their descriptions say so. The site identifications and chronology
+can be checked against the [Hiyama historic-site listing](https://kunishitei.bunka.go.jp/heritage/detail/401/273),
+[Takebeyama Castle](https://ja.wikipedia.org/wiki/建部山城),
+[Kumanoshō Castle](https://ja.wikipedia.org/wiki/隈庄城),
+[Kyōgoku clan sites](https://en.wikipedia.org/wiki/Ky%C5%8Dgoku_clan_ruins),
+and [Isawa Yakata](https://ja.wikipedia.org/wiki/石和館).
+
+New sites from that list without a 1467 link are Minato, Ōdate and Chausudate
+(Hiyama), Tosaminato, Kaminoyama, Namioka, Noheji, Takatori, Shirahama,
+Inamura, Okamoto, Mukaihaguroyama, Mochibune, Isshiki (Mikawa), Kumanoshō,
+Kumamoto, Kazahaya, Kashiwabara, Jōheiji, Mito, Dazaifu, Tateyama (Yonezawa),
+Izumi, Isawa Yakata, and Ōkuwa. Existing Sannohe, Nochiseyama, Uchi,
+Katsuyama (Nagato), Ayabe (Hizen), and Inabayama also remain unlinked. Some are
+known to be later; the others lack a sufficiently certain 1467 association.
+
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating
 missing tables and adding missing columns with Sequelize

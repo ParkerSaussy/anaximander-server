@@ -105,3 +105,80 @@ test('1467 clan links exclude later sites and retain documented clan association
         assert.ok(!layerNodes.some((link) => link.node_instance_id === nodeBySlug[slug]), slug);
     }
 });
+
+test('data2 sites are represented, with distinct places and shared names resolved', () => {
+    const nodeBySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
+    const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance]));
+    const siteSlugs = [
+        'minato-castle-dewa', 'hiyama-castle-dewa', 'odate-fortification-hiyama',
+        'chausudate-fortification-hiyama', 'tosaminato', 'yamagata-castle', 'tendo-castle',
+        'kaminoyama-castle', 'namioka-castle', 'sannohe-castle', 'ne-castle', 'noheji-mutsu',
+        'takatori-castle-yamato', 'kaibukiyama-castle-yamato', 'shirahama-castle-awa',
+        'inamura-castle-awa', 'okamoto-castle-awa', 'utsunomiya-castle', 'tobiyama-castle',
+        'kurokawa-castle', 'mukaihaguroyama-castle', 'sunpu', 'imagawa-yakata-suruga',
+        'mochibune-castle', 'shizuhatayama-castle', 'tango-fuchu', 'takebeyama-castle-tango',
+        'isshiki-mikawa', 'waifu-castle', 'kumanosho-castle-higo', 'kumamoto-higo',
+        'yuzuki-castle', 'kazahaya-iyo', 'kashiwabara-yakata-omi', 'joheiji-yakata-omi',
+        'gassantoda-castle', 'ouchi-shi-yakata', 'tsukiyama-residence-suo',
+        'katsuyama-castle-nagato', 'akamagaseki', 'hakata', 'moji-castle',
+        'ota-castle-hitachi', 'mito-castle', 'katsuo-castle-hizen', 'ayabe-castle-hizen',
+        'dazaifu-chikuzen', 'yanagawa-castle-mutsu', 'kori-nishiyama-castle',
+        'tateyama-castle-yonezawa', 'igawa-yakata', 'hayashi-castle-shinano',
+        'matsuo-castle-shinano', 'suzuoka-castle-shinano', 'funai-bungo',
+        'otomo-yakata-bungo', 'takasaki-castle-bungo', 'usuki-bungo',
+        'shimizu-castle-satsuma', 'uchi-castle-satsuma', 'izumi-castle-satsuma',
+        'miyakonojo-castle-hyuga', 'isawa-kai', 'isawa-yakata-kai', 'nochiseyama-castle',
+        'kanayama-castle-aki', 'kawarade-castle', 'sagiyama-castle', 'inabayama-castle',
+        'tarui-mino', 'okuwa-castle-mino',
+    ];
+    for (const slug of siteSlugs) {
+        assert.ok(nodeBySlug[slug], `missing node ${slug}`);
+        assert.equal(instanceBySlug[slug]?.node_id, nodeBySlug[slug].id, slug);
+    }
+
+    assert.ok(instanceBySlug['takebeyama-castle-tango'].alternate_spellings.includes('Hatta Castle'));
+    assert.ok(instanceBySlug['isawa-yakata-kai'].alternate_spellings.includes('Kawada Yakata'));
+    assert.notEqual(nodeBySlug['kumanosho-castle-higo'].lat, nodeBySlug['kumamoto-higo'].lat);
+    assert.notEqual(nodeBySlug['tango-fuchu'].lat, nodeBySlug.miyazu.lat);
+    const typeBySlug = Object.fromEntries(types.map((type) => [type.slug, type.id]));
+    for (const [slug, type] of [
+        ['tosaminato', 'town-city-settlement'],
+        ['kumanosho-castle-higo', 'fortification'],
+        ['namioka-castle', 'fortification'],
+        ['imagawa-yakata-suruga', 'palace'],
+        ['otomo-yakata-bungo', 'palace'],
+    ]) {
+        assert.equal(nodeBySlug[slug].node_type_id, typeBySlug[type], slug);
+    }
+});
+
+test('data2 links use 1467 clan associations rather than later or uncertain ones', () => {
+    const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance.id]));
+    const layerBySlug = Object.fromEntries(layerInstances.map((layer) => [layer.slug, layer.id]));
+    const linked = (clan, site) => layerNodes.some((link) =>
+        link.layer_instance_id === layerBySlug[clan] && link.node_instance_id === instanceBySlug[site]);
+    for (const [clan, site] of [
+        ['ando-clan', 'hiyama-castle-dewa'],
+        ['mogami-clan', 'yamagata-castle'],
+        ['nanbu-clan', 'ne-castle'],
+        ['ochi-clan', 'kaibukiyama-castle-yamato'],
+        ['utsunomiya-clan', 'tobiyama-castle'],
+        ['imagawa-clan', 'imagawa-yakata-suruga'],
+        ['isshiki-clan', 'takebeyama-castle-tango'],
+        ['ouchi-clan', 'hakata'],
+        ['ogasawara-clan', 'suzuoka-castle-shinano'],
+        ['otomo-clan', 'otomo-yakata-bungo'],
+        ['shimazu-clan', 'miyakonojo-castle-hyuga'],
+        ['toki-clan', 'tarui-mino'],
+    ]) {
+        assert.ok(linked(clan, site), `${clan}: ${site}`);
+    }
+    for (const slug of [
+        'kaminoyama-castle', 'namioka-castle', 'inamura-castle-awa',
+        'mukaihaguroyama-castle', 'mochibune-castle', 'joheiji-yakata-omi',
+        'isawa-yakata-kai', 'mito-castle', 'ayabe-castle-hizen',
+    ]) {
+        assert.ok(instanceBySlug[slug], `missing site ${slug}`);
+        assert.ok(!layerNodes.some((link) => link.node_instance_id === instanceBySlug[slug]), slug);
+    }
+});

@@ -22,7 +22,12 @@ installed, but are not yet integrated into the app's routes.
 | Path | Purpose |
 | --- | --- |
 | [index.js](./index.js) | Loads configuration, checks the database, and starts Express. |
-| [app.js](./app.js) | Defines the Express application and HTTP routes. |
+| [app.js](./app.js) | Creates the Express application and registers middleware and endpoints. |
+| [server/core/](./server/core/) | Creates endpoint definitions and attaches them to Express. |
+| [server/endpoints/](./server/endpoints/) | Defines and collects HTTP endpoints. |
+| [server/middlewares/](./server/middlewares/) | Collects global Express middleware. |
+| [server/services/](./server/services/) | Shared functionality used by endpoint handlers. |
+| [server/db.js](./server/db.js) | Provides access to the initialized database for future handlers. |
 | [lib/awsInit.js](./lib/awsInit.js) | Loads local environment settings or an AWS secret. |
 | [lib/database/DB.js](./lib/database/DB.js) | Registers associations, checks schema readiness, and performs migrations. |
 | [lib/database/tables/](./lib/database/tables/) | Sequelize model factories and their index. |
@@ -112,6 +117,19 @@ logs or issue reports.
 database health check; the database is checked when the app starts. JSON
 request parsing is enabled, but there are no data API routes or authentication
 handlers yet.
+
+### Adding an endpoint
+
+Define endpoints in [server/endpoints/](./server/endpoints/) with
+`createEndpoint` from [server/core/](./server/core/), and add them to
+[server/endpoints/index.js](./server/endpoints/index.js). The helper accepts
+`createEndpoint(method, route, ...middlewares, handler)` or an options object
+with `method`, `route`, an array of `middlewares`, and a handler named
+`process`. Registration is explicit: the app mounts the exported definitions
+after global middleware. Paths are not automatically prefixed, and no
+authentication or additional CORS policy is implied. Shared operations belong
+in [server/services/](./server/services/); database-backed handlers can use
+`getDatabase()` from [server/db.js](./server/db.js) after startup.
 
 ### Test a frontend request
 

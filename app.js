@@ -1,22 +1,13 @@
 "use strict";
 
 const express = require('express');
+const { registerEndpoints } = require('./server/core');
+const middlewares = require('./server/middlewares');
+const endpoints = require('./server/endpoints');
 
 const app = express();
 
-app.use(express.json());
-
-app.get('/', (req, res) => {
-    res.send('Anaximander server is running');
-});
-
-app.get('/health', (req, res) => {
-    res.json({ status: 'ok' });
-});
-
-app.get('/api/test', (req, res) => {
-    res.set('Access-Control-Allow-Origin', '*');
-    res.json({ status: 'ok', message: 'Hello from Anaximander server' });
-});
+app.use(...middlewares);
+registerEndpoints(app, endpoints);
 
 module.exports = app;

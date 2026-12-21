@@ -1,0 +1,5 @@
+'use strict';
+
+const system = require('./system');
+
+module.exports = [...system];

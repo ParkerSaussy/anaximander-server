@@ -1,8 +1,9 @@
 # Anaximander — API Endpoint Map
 
 This map is a companion to [DB_MAP.md](./DB_MAP.md). The implemented routes
-below reflect [app.js](../app.js); the remaining sections are a framework for
-designing and documenting future endpoints, not an API contract.
+below reflect [server/endpoints/](../server/endpoints/); the remaining sections
+are a framework for designing and documenting future endpoints, not an API
+contract.
 
 ## Conventions
 

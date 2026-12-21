@@ -39,6 +39,7 @@ Relevant models: `Context`, `ContextType`, `View`, `ViewType`.
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
 | GET | `/api/contexts` | Public | — → `{ "contexts": [context, ...] }` | Each context contains `id`, `name`, `slug`, `time_range`, `description_long`, `center_lat`, `center_lng`, `zoom`, `createdAt`, `updatedAt`, and `views: [{ "id": "uuid" }]`. Contexts with no views have an empty `views` array. No other association data is returned. Database failures return `500` with `{ "error": "Failed to load contexts" }`. |
+| GET | `/api/contexts/:contextId/views/:viewId/instances` | Public | — → `{ "layer_instances": [layerInstance, ...], "node_instances": [nodeInstance, ...] }` | Both IDs must be UUIDs. Returns all instance fields; each layer instance also has `node_instance_ids` identifying its linked node instances. Nodes shared by layers appear only once in `node_instances`; layers without nodes remain included. A view without layers returns two empty arrays. Nodes without a layer-instance link to this view cannot be included; base nodes and layers are not returned. Invalid UUIDs return `400`; a missing view or one belonging to a different context returns `404`; database failures return `500`. Errors use `{ "error": "..." }`. |
 | TBD | TBD | TBD | TBD | Define remaining context and view discovery, details, and any editing operations. |
 
 ---
@@ -74,7 +75,7 @@ Relevant model: `LayerInstance_NodeInstance`, the many-to-many join table.
 
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
-| TBD | TBD | TBD | TBD | Decide how associations are retrieved and, if needed, managed. |
+| GET | `/api/contexts/:contextId/views/:viewId/instances` | Public | — → layer instances with `node_instance_ids` and deduplicated node instances | Associations are scoped to the requested view. |
 
 ---
 
@@ -110,5 +111,5 @@ separately from HTTP endpoints.
 - Authentication, authorization, and public versus restricted operations.
 - Error responses, pagination, filtering, and sorting conventions.
 - Read-only versus editing capabilities and import/export scope.
-- How views select nodes and layers for a time frame; the current schema does
-  not automatically filter nodes by date.
+- How to represent view-specific nodes without a layer association; the current
+  schema does not automatically filter nodes by date.

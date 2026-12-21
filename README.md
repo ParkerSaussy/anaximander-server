@@ -7,7 +7,7 @@ contains the React/Vite and MapLibre interface, including historical overlays,
 city markers, and boundary drawing.
 
 The backend is in an early stage. It defines a PostgreSQL data model and a
-small Express server with read-only context discovery; it does **not** yet
+small Express server with read-only context discovery and view instances; it does **not** yet
 provide historical-data editing endpoints.
 The client currently uses bundled data and exports drawn boundaries to files,
 rather than persisting them through this server. S3 and EC2 SDK clients are
@@ -116,12 +116,15 @@ logs or issue reports.
 | GET | `/health` | `{"status":"ok"}` |
 | GET | `/api/test` | `{"status":"ok","message":"Hello from Anaximander server"}` |
 | GET | `/api/contexts` | `{"contexts":[...]}`, with each context's view IDs |
+| GET | `/api/contexts/:contextId/views/:viewId/instances` | Layer and node instances associated with the view |
 
 `/health` confirms that the HTTP server responds. It is not a continuous
 database health check; the database is checked when the app starts. JSON
 request parsing is enabled, but there are no authentication handlers yet.
 Context discovery includes contexts without views and returns only IDs for the
 associated views; it does not include context-type or other association data.
+View instance discovery returns layer instances and their linked node instances,
+not base nodes or layers. Nodes without a layer-instance link are not included.
 See the [endpoint map](./docs/ENDPOINT_MAP.md) for the response fields.
 
 ### Adding an endpoint

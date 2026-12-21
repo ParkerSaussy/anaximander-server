@@ -34,6 +34,8 @@ test('registers model associations before database initialization', async (t) =>
     assert.equal(db.models.Node.associations.NodeType.target, db.models.NodeType);
     assert.equal(db.models.Context.associations.Views.target, db.models.View);
     assert.equal(db.models.Context.associations.Views.foreignKey, 'context_id');
+    assert.equal(db.models.View.associations.LayerInstances.target, db.models.LayerInstance);
+    assert.equal(db.models.View.associations.LayerInstances.foreignKey, 'view_id');
     const layers = db.models.NodeInstance.associations.LayerInstances;
     const instances = db.models.LayerInstance.associations.NodeInstances;
     assert.equal(layers.target, db.models.LayerInstance);

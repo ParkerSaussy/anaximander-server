@@ -90,3 +90,73 @@ test('contexts endpoint returns context fields and only associated view IDs', as
   assert.equal(log.mock.calls.length, 1);
   assert.equal(log.mock.calls[0].arguments[1], failure);
 });
+
+test('view instances are scoped to a context and retain layer-node links', async (t) => {
+  const contextId = '00000000-0000-0000-0000-000000000001';
+  const viewId = '00000000-0000-0000-0000-000000000002';
+  const otherContextId = '00000000-0000-0000-0000-000000000003';
+  const nodeA = { id: 'node-a', name: 'A', node_id: 'base-a' };
+  const nodeB = { id: 'node-b', name: 'B', node_id: 'base-b' };
+  let queries = [];
+  let layers = [
+    { id: 'layer-a', view_id: viewId, NodeInstances: [nodeA, nodeB] },
+    { id: 'layer-b', view_id: viewId, NodeInstances: [nodeA] },
+    { id: 'layer-empty', view_id: viewId, NodeInstances: [] },
+  ];
+  const viewModel = {
+    findOne: async (query) => {
+      queries.push(query);
+      if (query.where.id !== viewId || query.where.context_id !== contextId) return null;
+      return { get: () => ({ LayerInstances: layers }) };
+    },
+  };
+  setDatabase({ models: { View: viewModel } });
+  const server = app.listen(0, '127.0.0.1');
+  t.after(() => new Promise((resolve, reject) => server.close((err) => err ? reject(err) : resolve())));
+  await new Promise((resolve) => server.once('listening', resolve));
+  const base = `http://127.0.0.1:${server.address().port}/api/contexts`;
+  const url = `${base}/${contextId}/views/${viewId}/instances`;
+
+  const response = await fetch(url);
+  assert.equal(response.status, 200);
+  assert.deepEqual(await response.json(), {
+    layer_instances: [
+      { id: 'layer-a', view_id: viewId, node_instance_ids: ['node-a', 'node-b'] },
+      { id: 'layer-b', view_id: viewId, node_instance_ids: ['node-a'] },
+      { id: 'layer-empty', view_id: viewId, node_instance_ids: [] },
+    ],
+    node_instances: [nodeA, nodeB],
+  });
+  assert.deepEqual(queries[0], {
+    attributes: ['id'],
+    where: { id: viewId, context_id: contextId },
+    include: [{
+      association: 'LayerInstances',
+      required: false,
+      include: [{ association: 'NodeInstances', required: false, through: { attributes: [] } }],
+    }],
+  });
+
+  layers = [];
+  assert.deepEqual(await (await fetch(url)).json(), { layer_instances: [], node_instances: [] });
+  const notFound = await fetch(`${base}/${otherContextId}/views/${viewId}/instances`);
+  assert.equal(notFound.status, 404);
+  assert.deepEqual(await notFound.json(), { error: 'View not found in context' });
+
+  const count = queries.length;
+  for (const invalidUrl of [`${base}/invalid/views/${viewId}/instances`, `${base}/${contextId}/views/invalid/instances`]) {
+    const invalid = await fetch(invalidUrl);
+    assert.equal(invalid.status, 400);
+    assert.deepEqual(await invalid.json(), { error: 'Context and view IDs must be UUIDs' });
+  }
+  assert.equal(queries.length, count);
+
+  const failure = new Error('database connection failure');
+  viewModel.findOne = async () => { throw failure; };
+  const log = t.mock.method(console, 'error', () => {});
+  const errorResponse = await fetch(url);
+  assert.equal(errorResponse.status, 500);
+  assert.deepEqual(await errorResponse.json(), { error: 'Failed to load view instances' });
+  assert.equal(log.mock.calls.length, 1);
+  assert.equal(log.mock.calls[0].arguments[1], failure);
+});

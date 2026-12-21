@@ -6,7 +6,8 @@ particular database. The source of truth is
 [`lib/database/tables/`](../lib/database/tables/) and
 [`lib/database/DB.js`](../lib/database/DB.js). The models support the
 Anaximander application's historical-map concepts; the server exposes
-read-only context discovery but does not yet connect the client to these tables.
+read-only context discovery and view-instance retrieval but does not yet connect
+the client to these tables.
 
 ## Conventions
 

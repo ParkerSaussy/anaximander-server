@@ -38,7 +38,8 @@ Relevant models: `Context`, `ContextType`, `View`, `ViewType`.
 
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
-| TBD | TBD | TBD | TBD | Define context and view discovery, details, and any editing operations. |
+| GET | `/api/contexts` | Public | — → `{ "contexts": [context, ...] }` | Each context contains `id`, `name`, `slug`, `time_range`, `description_long`, `center_lat`, `center_lng`, `zoom`, `createdAt`, `updatedAt`, and `views: [{ "id": "uuid" }]`. Contexts with no views have an empty `views` array. No other association data is returned. Database failures return `500` with `{ "error": "Failed to load contexts" }`. |
+| TBD | TBD | TBD | TBD | Define remaining context and view discovery, details, and any editing operations. |
 
 ---
 

@@ -5,8 +5,8 @@ models and associations**, not a guarantee of what has been migrated into any
 particular database. The source of truth is
 [`lib/database/tables/`](../lib/database/tables/) and
 [`lib/database/DB.js`](../lib/database/DB.js). The models support the
-Anaximander application's historical-map concepts; the server does not yet
-provide data API endpoints or connect the client to these tables.
+Anaximander application's historical-map concepts; the server exposes
+read-only context discovery but does not yet connect the client to these tables.
 
 ## Conventions
 

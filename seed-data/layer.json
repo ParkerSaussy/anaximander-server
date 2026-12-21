@@ -3,168 +3,196 @@
         "id": 1,
         "name": "Ashikaga Clan",
         "slug": "ashikaga-clan",
-        "description": "A powerful daimyo clan during the Sengoku period in Japan."
+        "description": "A powerful daimyo clan during the Sengoku period in Japan.",
+        "layer_type_id": 1
     },
     {
         "id": 2,
         "name": "Andō Clan",
         "slug": "ando-clan",
-        "description": "An Abe-descended clan that once served as 'Presiding Governors of Ezo'; after losing Tsugaru to the Nanbu, its Hinoyama and Minato lines ruled Dewa Province's Akita region and later became the Akita clan."
+        "description": "An Abe-descended clan that once served as 'Presiding Governors of Ezo'; after losing Tsugaru to the Nanbu, its Hinoyama and Minato lines ruled Dewa Province's Akita region and later became the Akita clan.",
+        "layer_type_id": 1
     },
     {
         "id": 3,
         "name": "Ashina Clan",
         "slug": "ashina-clan",
-        "description": "An Aizu-based branch of the Taira-descended Miura clan, founded when ancestor Sawara Yoshitsura received Aizu after the 1189 Ōshū campaign; ruled as Aizu's shugo until Date Masamune defeated them in 1589."
+        "description": "An Aizu-based branch of the Taira-descended Miura clan, founded when ancestor Sawara Yoshitsura received Aizu after the 1189 Ōshū campaign; ruled as Aizu's shugo until Date Masamune defeated them in 1589.",
+        "layer_type_id": 1
     },
     {
         "id": 4,
         "name": "Date Clan",
         "slug": "date-clan",
-        "description": "Founded by Isa Tomomune after Minamoto no Yoritomo granted him Mutsu Province's Date District in 1189; in 1483 Date Narimune traveled to Kyoto to present gold, swords, and horses to the shogun."
+        "description": "Founded by Isa Tomomune after Minamoto no Yoritomo granted him Mutsu Province's Date District in 1189; in 1483 Date Narimune traveled to Kyoto to present gold, swords, and horses to the shogun.",
+        "layer_type_id": 1
     },
     {
         "id": 5,
         "name": "Hatakeyama Clan",
         "slug": "hatakeyama-clan",
-        "description": "An Ashikaga cadet branch that supplied shogunal deputies (kanrei) and held shugo posts in Kii, Kawachi, and Etchū provinces; a succession dispute between Yoshinari and Masanaga helped ignite the Ōnin War."
+        "description": "An Ashikaga cadet branch that supplied shogunal deputies (kanrei) and held shugo posts in Kii, Kawachi, and Etchū provinces; a succession dispute between Yoshinari and Masanaga helped ignite the Ōnin War.",
+        "layer_type_id": 1
     },
     {
         "id": 6,
         "name": "Hosokawa Clan",
         "slug": "hosokawa-clan",
-        "description": "A Kyoto power descended from the Ashikaga, led by kanrei Hosokawa Katsumoto, who held shugo posts across Settsu, Tanba, Sanuki, and Tosa and commanded the Eastern Army during the Ōnin War."
+        "description": "A Kyoto power descended from the Ashikaga, led by kanrei Hosokawa Katsumoto, who held shugo posts across Settsu, Tanba, Sanuki, and Tosa and commanded the Eastern Army during the Ōnin War.",
+        "layer_type_id": 1
     },
     {
         "id": 7,
         "name": "Imagawa Clan",
         "slug": "imagawa-clan",
-        "description": "An Ashikaga branch named for Imagawa in Mikawa Province and shugo of Suruga and Tōtōmi, so prestigious that a saying ranked it as a backup line for shogunal succession after the Kira clan."
+        "description": "An Ashikaga branch named for Imagawa in Mikawa Province and shugo of Suruga and Tōtōmi, so prestigious that a saying ranked it as a backup line for shogunal succession after the Kira clan.",
+        "layer_type_id": 1
     },
     {
         "id": 8,
         "name": "Isshiki Clan",
         "slug": "isshiki-clan",
-        "description": "An Ashikaga branch founded by Isshiki Kōshin and named for Isshiki in Mikawa Province; one of only four clans entitled to head the shogunate's military police office, and shugo of Tango from 1336."
+        "description": "An Ashikaga branch founded by Isshiki Kōshin and named for Isshiki in Mikawa Province; one of only four clans entitled to head the shogunate's military police office, and shugo of Tango from 1336.",
+        "layer_type_id": 1
     },
     {
         "id": 9,
         "name": "Kikuchi Clan",
         "slug": "kikuchi-clan",
-        "description": "A Higo Province family of claimed Fujiwara descent, renowned for loyalist military service: Kikuchi Takefusa helped repel the Mongol invasions, and the clan later supported Emperor Go-Daigo's Kenmu Restoration."
+        "description": "A Higo Province family of claimed Fujiwara descent, renowned for loyalist military service: Kikuchi Takefusa helped repel the Mongol invasions, and the clan later supported Emperor Go-Daigo's Kenmu Restoration.",
+        "layer_type_id": 1
     },
     {
         "id": 10,
         "name": "Kōno Clan",
         "slug": "kono-clan",
-        "description": "Lords of Iyo Province based at Yuzuki Castle who commanded a notable naval force; during the Ōnin War, head Kōno Norimichi fought a cadet rival amid wider Hosokawa–Ōuchi rivalry to secure the Iyo shugo post."
+        "description": "Lords of Iyo Province based at Yuzuki Castle who commanded a notable naval force; during the Ōnin War, head Kōno Norimichi fought a cadet rival amid wider Hosokawa–Ōuchi rivalry to secure the Iyo shugo post.",
+        "layer_type_id": 1
     },
     {
         "id": 11,
         "name": "Kyōgoku Clan",
         "slug": "kyogoku-clan",
-        "description": "A branch of the Uda Genji Sasaki clan named for Kyoto's Kyōgoku quarter, holding shugo posts in Ōmi, Hida, Izumo, and Oki provinces before the Ōnin War; later became Edo-period daimyō at Matsue and Marugame."
+        "description": "A branch of the Uda Genji Sasaki clan named for Kyoto's Kyōgoku quarter, holding shugo posts in Ōmi, Hida, Izumo, and Oki provinces before the Ōnin War; later became Edo-period daimyō at Matsue and Marugame.",
+        "layer_type_id": 1
     },
     {
         "id": 12,
         "name": "Mogami Clan",
         "slug": "mogami-clan",
-        "description": "A branch of the Shiba clan founded when Shiba Kaneyori entered the Yamagata basin in 1356 to fight the Southern Court and built Yamagata Castle; later ruled Dewa Province as daimyō under Mogami Yoshiaki."
+        "description": "A branch of the Shiba clan founded when Shiba Kaneyori entered the Yamagata basin in 1356 to fight the Southern Court and built Yamagata Castle; later ruled Dewa Province as daimyō under Mogami Yoshiaki.",
+        "layer_type_id": 1
     },
     {
         "id": 13,
         "name": "Namioka Clan",
         "slug": "namioka-clan",
-        "description": "Lords of Namioka Castle in Tsugaru styled the 'Namioka Gosho,' traditionally tracing descent from the Kitabatake court nobles and rare among provincial families in holding court rank, until Ōura Tamenobu seized their castle."
+        "description": "Lords of Namioka Castle in Tsugaru styled the 'Namioka Gosho,' traditionally tracing descent from the Kitabatake court nobles and rare among provincial families in holding court rank, until Ōura Tamenobu seized their castle.",
+        "layer_type_id": 1
     },
     {
         "id": 14,
         "name": "Nanbu Clan",
         "slug": "nanbu-clan",
-        "description": "A Seiwa Genji family from Kai Province granted land in northeastern Mutsu after Yoritomo's 1189 conquest; grew wealthy from horse ranching and drove the rival Andō clan out of Tsugaru during the 1400s."
+        "description": "A Seiwa Genji family from Kai Province granted land in northeastern Mutsu after Yoritomo's 1189 conquest; grew wealthy from horse ranching and drove the rival Andō clan out of Tsugaru during the 1400s.",
+        "layer_type_id": 1
     },
     {
         "id": 15,
         "name": "Ochi Clan",
         "slug": "ochi-clan",
-        "description": "Leaders of Yamato Province's Takaichi District claiming descent from Minamoto no Yorichika; during the Ōnin War they backed Hatakeyama Yoshinari, expelled the rival Tsutsui clan, and reached the height of their regional power."
+        "description": "Leaders of Yamato Province's Takaichi District claiming descent from Minamoto no Yorichika; during the Ōnin War they backed Hatakeyama Yoshinari, expelled the rival Tsutsui clan, and reached the height of their regional power.",
+        "layer_type_id": 1
     },
     {
         "id": 16,
         "name": "Ogasawara Clan",
         "slug": "ogasawara-clan",
-        "description": "Shinano Province shugo descended from the Seiwa Genji through Takeda Yoshikiyo, founders of the Ogasawara-ryū schools of etiquette and archery, with related branches also holding Awa, Bizen, Mikawa, and Tōtōmi provinces."
+        "description": "Shinano Province shugo descended from the Seiwa Genji through Takeda Yoshikiyo, founders of the Ogasawara-ryū schools of etiquette and archery, with related branches also holding Awa, Bizen, Mikawa, and Tōtōmi provinces.",
+        "layer_type_id": 1
     },
     {
         "id": 17,
         "name": "Ōtomo Clan",
         "slug": "otomo-clan",
-        "description": "A Kyūshū family claiming Seiwa Genji descent, hereditary shugo of Bungo and Buzen provinces since Ōtomo Yoshinao and later of Chikugo as well, expanding to control six provinces under Ōtomo Yoshishige."
+        "description": "A Kyūshū family claiming Seiwa Genji descent, hereditary shugo of Bungo and Buzen provinces since Ōtomo Yoshinao and later of Chikugo as well, expanding to control six provinces under Ōtomo Yoshishige.",
+        "layer_type_id": 1
     },
     {
         "id": 18,
         "name": "Ōuchi Clan",
         "slug": "ouchi-clan",
-        "description": "A Suō Province house claiming descent from a Paekche prince, ruling six provinces from Yamaguchi and growing wealthy through trade with Ming China and Joseon Korea, before the Mōri clan eclipsed them in the 1550s."
+        "description": "A Suō Province house claiming descent from a Paekche prince, ruling six provinces from Yamaguchi and growing wealthy through trade with Ming China and Joseon Korea, before the Mōri clan eclipsed them in the 1550s.",
+        "layer_type_id": 1
     },
     {
         "id": 19,
         "name": "Satake Clan",
         "slug": "satake-clan",
-        "description": "Hitachi Province shugo claiming descent from Minamoto no Yoshimitsu, subdued by Minamoto no Yoritomo in 1180 before becoming his vassals; relocated after the 1600 Battle of Sekigahara to Dewa as daimyō of Kubota."
+        "description": "Hitachi Province shugo claiming descent from Minamoto no Yoshimitsu, subdued by Minamoto no Yoritomo in 1180 before becoming his vassals; relocated after the 1600 Battle of Sekigahara to Dewa as daimyō of Kubota.",
+        "layer_type_id": 1
     },
     {
         "id": 20,
         "name": "Satomi Clan",
         "slug": "satomi-clan",
-        "description": "A Nitta-descended Seiwa Genji family that conquered Awa Province after landing at Shirahama under Satomi Yoshizane, reportedly dispatched by the Kantō kubō, later becoming a naval power along the Kantō coast."
+        "description": "A Nitta-descended Seiwa Genji family that conquered Awa Province after landing at Shirahama under Satomi Yoshizane, reportedly dispatched by the Kantō kubō, later becoming a naval power along the Kantō coast.",
+        "layer_type_id": 1
     },
     {
         "id": 21,
         "name": "Shiba Clan",
         "slug": "shiba-clan",
-        "description": "An Ashikaga cadet branch that supplied shogunal deputies (kanrei) and governed Echizen and Owari provinces; an internal succession dispute fed into the Ōnin War, and Echizen fell to retainer Asakura Toshikage soon after."
+        "description": "An Ashikaga cadet branch that supplied shogunal deputies (kanrei) and governed Echizen and Owari provinces; an internal succession dispute fed into the Ōnin War, and Echizen fell to retainer Asakura Toshikage soon after.",
+        "layer_type_id": 1
     },
     {
         "id": 22,
         "name": "Shimazu Clan",
         "slug": "shimazu-clan",
-        "description": "Seiwa Genji claimants founded by Shimazu Tadahisa, traditionally said to be a son of Minamoto no Yoritomo and shugo of Satsuma from 1186, also holding Ōsumi and Hyūga provinces before later invading the Ryūkyū Kingdom."
+        "description": "Seiwa Genji claimants founded by Shimazu Tadahisa, traditionally said to be a son of Minamoto no Yoritomo and shugo of Satsuma from 1186, also holding Ōsumi and Hyūga provinces before later invading the Ryūkyū Kingdom.",
+        "layer_type_id": 1
     },
     {
         "id": 23,
         "name": "Shōni Clan",
         "slug": "shoni-clan",
-        "description": "A Fujiwara-descended Mutō family named for a Dazaifu title, which directed Japan's defense against the Mongol invasions of 1274 and 1281 before repeated defeats by the Ōuchi clan led to its destruction by the Ryūzōji."
+        "description": "A Fujiwara-descended Mutō family named for a Dazaifu title, which directed Japan's defense against the Mongol invasions of 1274 and 1281 before repeated defeats by the Ōuchi clan led to its destruction by the Ryūzōji.",
+        "layer_type_id": 1
     },
     {
         "id": 24,
         "name": "Takeda Clan",
         "slug": "takeda-clan",
-        "description": "A Seiwa Genji family founded by Takeda Yoshikiyo in Kai Province; its Wakasa branch under Takeda Nobukata joined the Eastern Army and invaded Tango during the Ōnin War, while its Aki branch sided with the Western Army."
+        "description": "A Seiwa Genji family founded by Takeda Yoshikiyo in Kai Province; its Wakasa branch under Takeda Nobukata joined the Eastern Army and invaded Tango during the Ōnin War, while its Aki branch sided with the Western Army.",
+        "layer_type_id": 1
     },
     {
         "id": 25,
         "name": "Toki Clan",
         "slug": "toki-clan",
-        "description": "Mino Province shugo descended from Minamoto no Yorimitsu; head Toki Shigeyori sided with the Yamana clan in the Ōnin War, and the family was later ousted from Mino by retainer Saitō Dōsan in 1542."
+        "description": "Mino Province shugo descended from Minamoto no Yorimitsu; head Toki Shigeyori sided with the Yamana clan in the Ōnin War, and the family was later ousted from Mino by retainer Saitō Dōsan in 1542.",
+        "layer_type_id": 1
     },
     {
         "id": 26,
         "name": "Uesugi Clan",
         "slug": "uesugi-clan",
-        "description": "Fujiwara-descended hereditary Kantō kanrei split into three branches (Yamanouchi, Ōgigayatsu, and Inukake) that dominated the Kantō region after expelling Ashikaga Shigeuji from Kamakura; its best-known later heir was Uesugi Kenshin."
+        "description": "Fujiwara-descended hereditary Kantō kanrei split into three branches (Yamanouchi, Ōgigayatsu, and Inukake) that dominated the Kantō region after expelling Ashikaga Shigeuji from Kamakura; its best-known later heir was Uesugi Kenshin.",
+        "layer_type_id": 1
     },
     {
         "id": 27,
         "name": "Utsunomiya Clan",
         "slug": "utsunomiya-clan",
-        "description": "Lords of Shimotsuke Province for twenty-two generations and hereditary heads of the Utsunomiya Futarasan Shrine; fifth head Utsunomiya Yoritsuna's circle in Kyoto with poet Fujiwara no Teika is credited with originating the Ogura Hyakunin Isshu."
+        "description": "Lords of Shimotsuke Province for twenty-two generations and hereditary heads of the Utsunomiya Futarasan Shrine; fifth head Utsunomiya Yoritsuna's circle in Kyoto with poet Fujiwara no Teika is credited with originating the Ogura Hyakunin Isshu.",
+        "layer_type_id": 1
     },
     {
         "id": 28,
         "name": "Yamana Clan",
         "slug": "yamana-clan",
-        "description": "A Seiwa Genji family from Kōzuke Province that once held eleven provinces, was sharply reduced after the 1391 Meitoku Rebellion, then rebuilt its holdings under Yamana Sōzen, who led the Western Army against the Hosokawa."
+        "description": "A Seiwa Genji family from Kōzuke Province that once held eleven provinces, was sharply reduced after the 1391 Meitoku Rebellion, then rebuilt its holdings under Yamana Sōzen, who led the Western Army against the Hosokawa.",
+        "layer_type_id": 1
     }
 ]

@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "name": "Town/City/Settlement",
+        "slug": "town-city-settlement",
+        "description": "A populated area such as a town, city, or settlement."
+    },
+    {
+        "id": 2,
+        "name": "Capital",
+        "slug": "capital",
+        "description": "The primary city or town of a country, region, or political entity, typically where the government is located."
+    },
+    {
+        "id": 3,
+        "name": "Fortification",
+        "slug": "fortification",
+        "description": "A defensive structure built to protect a place from attack."
+    },
+    {
+        "id": 4,
+        "name": "Battle",
+        "slug": "battle",
+        "description": "A combat between armed forces."
+    }
+]

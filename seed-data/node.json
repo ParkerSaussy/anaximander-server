@@ -19,7 +19,7 @@
         "description_long": "The Muromachi Palace, the Kyōto residence and governing seat of the Ashikaga shoguns. Its site is approximate; the palace was destroyed during the Ōnin War.",
         "founded": "1378 CE",
         "size": 1,
-        "node_type_id": null
+        "node_type_id": 5
     },
     {
         "id": 3,
@@ -547,7 +547,7 @@
         "description_long": "The Izu residence associated with Ashikaga Masatomo, the Horikoshi kubō. The coordinates mark the traditionally identified site.",
         "founded": "15th century",
         "size": 1,
-        "node_type_id": null
+        "node_type_id": 5
     },
     {
         "id": 51,

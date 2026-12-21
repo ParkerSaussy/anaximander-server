@@ -31,14 +31,15 @@ test('node seeds have valid references, locations, and unique identifiers', () =
     }
 });
 
-test('settlements, castles, and unclassified palaces use appropriate node types', () => {
+test('settlements, castles, and palaces use appropriate node types', () => {
     const typeBySlug = Object.fromEntries(types.map((type) => [type.slug, type.id]));
+    assert.ok(typeBySlug.palace);
     for (const [slug, typeId] of [
         ['kyoto', typeBySlug.capital],
         ['sakai', typeBySlug['town-city-settlement']],
         ['kurokawa-castle', typeBySlug.fortification],
-        ['hana-no-gosho', null],
-        ['horikoshi-gosho', null],
+        ['hana-no-gosho', typeBySlug.palace],
+        ['horikoshi-gosho', typeBySlug.palace],
     ]) {
         assert.equal(nodes.find((node) => node.slug === slug).node_type_id, typeId, slug);
     }

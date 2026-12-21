@@ -22,5 +22,11 @@
         "name": "Battle",
         "slug": "battle",
         "description": "A combat between armed forces."
+    },
+    {
+        "id": 5,
+        "name": "Palace",
+        "slug": "palace",
+        "description": "A palace or residence serving as the seat of a ruler or government."
     }
 ]

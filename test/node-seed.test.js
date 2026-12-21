@@ -1,9 +1,20 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
 
 const nodes = require('../seed-data/node.json');
 const instances = require('../seed-data/node-instance.json');
 const types = require('../seed-data/node-type.json');
+
+test('node types reference distinct icons in the installed Lucide set', () => {
+    const iconDirectory = path.join(path.dirname(require.resolve('lucide-static/package.json')), 'icons');
+    assert.equal(new Set(types.map((type) => type.icon_name)).size, types.length);
+    for (const type of types) {
+        assert.match(type.icon_name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, type.slug);
+        assert.ok(fs.existsSync(path.join(iconDirectory, `${type.icon_name}.svg`)), type.slug);
+    }
+});
 
 test('node seeds have valid references, locations, and unique identifiers', () => {
     const nodeIds = new Set(nodes.map((node) => node.id));

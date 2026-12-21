@@ -52,3 +52,20 @@ test('registers model associations before database initialization', async (t) =>
     await db.close();
   }
 });
+
+test('node types accept an optional icon name', async () => {
+  const sequelize = new Sequelize('postgres://localhost/test', { logging: false });
+  try {
+    const { NodeType } = defineTables(sequelize);
+    const icon = NodeType.getAttributes().icon_name;
+    assert.equal(icon.allowNull, true);
+    assert.equal(icon.type.key, 'STRING');
+    const type = NodeType.build({ name: 'Fortification', slug: 'fortification', icon_name: 'castle' });
+    await type.validate();
+    assert.equal(type.icon_name, 'castle');
+    type.icon_name = null;
+    await type.validate();
+  } finally {
+    await sequelize.close();
+  }
+});

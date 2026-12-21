@@ -91,6 +91,7 @@ A node classification. **Links to:** parent of `Node`.
 | `slug` | varchar | Yes | Type slug. |
 | `name` | varchar | Yes | Type name. |
 | `description` | varchar | No | Type description. |
+| `icon_name` | varchar | No | Lucide icon name, such as `castle`; existing rows may be null. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
 

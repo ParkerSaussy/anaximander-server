@@ -3,30 +3,35 @@
         "id": 1,
         "name": "Town/City/Settlement",
         "slug": "town-city-settlement",
-        "description": "A populated area such as a town, city, or settlement."
+        "description": "A populated area such as a town, city, or settlement.",
+        "icon_name": "building-2"
     },
     {
         "id": 2,
         "name": "Capital",
         "slug": "capital",
-        "description": "The primary city or town of a country, region, or political entity, typically where the government is located."
+        "description": "The primary city or town of a country, region, or political entity, typically where the government is located.",
+        "icon_name": "crown"
     },
     {
         "id": 3,
         "name": "Fortification",
         "slug": "fortification",
-        "description": "A defensive structure built to protect a place from attack."
+        "description": "A defensive structure built to protect a place from attack.",
+        "icon_name": "castle"
     },
     {
         "id": 4,
         "name": "Battle",
         "slug": "battle",
-        "description": "A combat between armed forces."
+        "description": "A combat between armed forces.",
+        "icon_name": "swords"
     },
     {
         "id": 5,
         "name": "Palace",
         "slug": "palace",
-        "description": "A palace or residence serving as the seat of a ruler or government."
+        "description": "A palace or residence serving as the seat of a ruler or government.",
+        "icon_name": "landmark"
     }
 ]

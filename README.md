@@ -153,6 +153,10 @@ Node coordinates marked approximate identify an area rather than a surveyed
 site. Some nodes are later than 1467 or have uncertain dates; descriptions
 flag these cases, but the schema does not automatically filter nodes by date.
 Palace residences are classified separately from settlements and fortifications.
+Node types can specify an `icon_name` from the installed
+[Lucide](https://lucide.dev/icons/) icon set; the seed data supplies one for
+each type. The field is nullable for existing records, and migration does not
+backfill them. Icon delivery and map rendering are not yet implemented.
 Tōjō, Orizu, Tateishi, and Taiheiji castles, Uchida in Sanuki, and the unnamed
 Hosokawa and Isshiki residences in Kyōto are omitted pending reliable site
 identification. Ayabe's identification is uncertain and noted in its record.

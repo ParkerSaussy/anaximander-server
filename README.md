@@ -196,6 +196,10 @@ source and license are unidentified; review their rights before redistribution.
 Node coordinates marked approximate identify an area rather than a surveyed
 site. Some nodes are later than 1467 or have uncertain dates; descriptions
 flag these cases, but the schema does not automatically filter nodes by date.
+The Sengoku context uses 1467–1615 as its scope, though historians use
+different endpoints. Its overview draws on
+[Britannica's Sengoku history](https://www.britannica.com/place/Japan/The-Onin-War-1467-77)
+and the [National Park Service's overview](https://www.nps.gov/gett/learn/historyculture/sengoku-jidai.htm).
 Palace residences are classified separately from settlements and fortifications.
 Node types can specify an `icon_name` from the installed
 [Lucide](https://lucide.dev/icons/) icon set; the seed data supplies one for

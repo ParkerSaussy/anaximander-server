@@ -199,7 +199,8 @@ Palace residences are classified separately from settlements and fortifications.
 Node types can specify an `icon_name` from the installed
 [Lucide](https://lucide.dev/icons/) icon set; the seed data supplies one for
 each type. The field is nullable for existing records, and migration does not
-backfill them. Icon delivery and map rendering are not yet implemented.
+backfill them. The view-instances endpoint includes the node type and icon name
+so clients can render the associated Lucide icon.
 Tōjō, Orizu, Tateishi, and Taiheiji castles, Uchida in Sanuki, and the unnamed
 Hosokawa and Isshiki residences in Kyōto are omitted pending reliable site
 identification. Ayabe's identification is uncertain and noted in its record.
@@ -208,7 +209,29 @@ associate node instances with clan layer instances for the 1467 view. They
 include some nominal provincial or deputy relationships, not just direct
 control; the Ashikaga links include rival Koga and Horikoshi branches. Later
 sites and associations whose 1467 status is disputed or unverified are left
-unlinked. These numeric references also require UUID mapping on import.
+unlinked, apart from the geographically grouped battles described below. These
+numeric references also require UUID mapping on import.
+
+The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
+links use the approximate 1467 polygon containing each marker, **not**
+necessarily a participant or the clan controlling the battlefield. In
+particular, the Kannonji sieges fall within the seeded Isshiki polygon; this
+is a geographic grouping, not a claim that Isshiki fought there. Several
+locations use a temple, castle, or wider district as an approximation;
+separate events at the same castle share coordinates and may overlap on a map.
+The 1467 view is not date-filtered, so it also returns these later battles.
+Marker sizes reflect relative historical significance rather than known troop
+counts. Event years, locations, and participants can be checked against
+[Kyōto City's overview](https://www2.city.kyoto.lg.jp/somu/rekishi/fm/nenpyou/htmlsheet/toshi14.html),
+[Goryō](https://ja.wikipedia.org/wiki/御霊合戦),
+[Kamigyō](https://ja.wikipedia.org/wiki/上京の戦い),
+[Higashi-Iwakura](https://ja.wikipedia.org/wiki/東岩倉の戦い),
+[Shōkoku-ji](https://ja.wikipedia.org/wiki/相国寺の戦い),
+[Kannonji Castle](https://ja.wikipedia.org/wiki/観音寺城),
+[Nishioka](https://ja.wikipedia.org/wiki/西岡の戦い),
+[Wakae Castle](https://ja.wikipedia.org/wiki/若江城の戦い_%28室町時代%29),
+[Kizu Castle](https://ja.wikipedia.org/wiki/木津城_%28山城国%29), and
+[Dakeyama Castle](https://ja.wikipedia.org/wiki/嶽山城).
 
 For [data2.txt](./data2.txt), Takebeyama, Yata, and Hatta are treated as names
 for one castle; Isawa Yakata and Kawada Yakata likewise identify one

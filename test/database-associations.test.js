@@ -71,7 +71,9 @@ test('view instance query resolves nested base layer and node associations', asy
       const layerIncludes = options.include[0].include;
       assert.equal(layerIncludes.find((item) => item.as === 'Layer').model, db.models.Layer);
       const nodes = layerIncludes.find((item) => item.as === 'NodeInstances');
-      assert.equal(nodes.include.find((item) => item.as === 'Node').model, db.models.Node);
+      const baseNode = nodes.include.find((item) => item.as === 'Node');
+      assert.equal(baseNode.model, db.models.Node);
+      assert.equal(baseNode.include.find((item) => item.as === 'NodeType').model, db.models.NodeType);
       return null;
     });
     assert.equal(await getViewInstances('context', 'view'), null);

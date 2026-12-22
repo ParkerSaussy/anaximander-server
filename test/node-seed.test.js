@@ -182,3 +182,51 @@ test('data2 links use 1467 clan associations rather than later or uncertain ones
         assert.ok(!layerNodes.some((link) => link.node_instance_id === instanceBySlug[slug]), slug);
     }
 });
+
+test('Ōnin War battles are dated and linked to their geographic layer', () => {
+    const nodeBySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
+    const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance]));
+    const layerBySlug = Object.fromEntries(layerInstances.map((layer) => [layer.slug, layer.id]));
+    const battleType = types.find((type) => type.slug === 'battle').id;
+    const battles = [
+        ['battle-of-goryo-1467', 1467, 'ashikaga-clan'],
+        ['battle-of-kamigyo-1467', 1467, 'ashikaga-clan'],
+        ['battle-of-higashi-iwakura-1467', 1467, 'ashikaga-clan'],
+        ['battle-of-shokokuji-1467', 1467, 'ashikaga-clan'],
+        ['first-siege-of-kannonji-castle-1468', 1468, 'isshiki-clan'],
+        ['capture-of-funaokayama-castle-1468', 1468, 'ashikaga-clan'],
+        ['horinji-bridge-campaign-1468', 1468, 'ashikaga-clan'],
+        ['second-siege-of-kannonji-castle-1468', 1468, 'isshiki-clan'],
+        ['attack-on-shiba-yakushido-1469', 1469, 'ashikaga-clan'],
+        ['battle-of-nishioka-1469', 1469, 'ashikaga-clan'],
+        ['siege-of-wakae-castle-1470', 1470, 'ashikaga-clan'],
+        ['fighting-around-kizu-1470', 1470, 'hatakeyama-clan'],
+        ['capture-of-dakeyama-castle-1471', 1471, 'hatakeyama-clan'],
+        ['capture-of-dakeyama-castle-1477', 1477, 'hatakeyama-clan'],
+        ['battle-of-wakae-castle-1477', 1477, 'ashikaga-clan'],
+        ['attack-on-kizu-castle-1477', 1477, 'hatakeyama-clan'],
+    ];
+
+    for (const [slug, year, clan] of battles) {
+        const node = nodeBySlug[slug];
+        const instance = instanceBySlug[slug];
+        assert.ok(node && instance, `missing battle ${slug}`);
+        assert.equal(node.node_type_id, battleType, slug);
+        assert.equal(instance.node_id, node.id, slug);
+        assert.match(node.description_long, new RegExp(String(year)), slug);
+        assert.match(instance.description_long, new RegExp(String(year)), slug);
+        assert.match(instance.description_long, /geographic/, slug);
+        if (year > 1467) {
+            assert.match(instance.description_long, /1467 view is not filtered/, slug);
+        }
+        assert.deepEqual(
+            layerNodes.filter((link) => link.node_instance_id === instance.id)
+                .map((link) => link.layer_instance_id),
+            [layerBySlug[clan]],
+            slug
+        );
+    }
+
+    assert.ok(nodeBySlug['battle-of-shokokuji-1467'].size >
+        nodeBySlug['horinji-bridge-campaign-1468'].size);
+});

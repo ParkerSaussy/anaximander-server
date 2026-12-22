@@ -77,7 +77,7 @@ Relevant model: `LayerInstance_NodeInstance`, the many-to-many join table.
 
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
-| GET | `/api/contexts/:contextId/views/:viewId/instances` | Public | — → layer instances with `node_instance_ids` and deduplicated node instances | Associations are scoped to the requested view. |
+| GET | `/api/contexts/:contextId/views/:viewId/instances` | Public | — → layer instances with `node_instance_ids` and deduplicated node instances | Associations are scoped to the requested view; each base node includes its nullable `node_type`, including `icon_name`. |
 
 ---
 

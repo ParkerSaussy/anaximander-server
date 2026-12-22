@@ -16,7 +16,11 @@ async function getViewInstances(contextId, viewId) {
                     association: 'NodeInstances',
                     required: false,
                     through: { attributes: [] },
-                    include: [{ association: 'Node', required: false }],
+                    include: [{
+                        association: 'Node',
+                        required: false,
+                        include: [{ association: 'NodeType', required: false }],
+                    }],
                 },
             ],
         }],
@@ -27,7 +31,11 @@ async function getViewInstances(contextId, viewId) {
     const nodeInstances = new Map();
     const layerInstances = view.get({ plain: true }).LayerInstances.map(({ NodeInstances, Layer, ...layer }) => {
         for (const { Node, ...node } of NodeInstances) {
-            nodeInstances.set(node.id, { ...node, node: Node });
+            const { NodeType, ...baseNode } = Node || {};
+            nodeInstances.set(node.id, {
+                ...node,
+                node: Node ? { ...baseNode, node_type: NodeType ?? null } : null,
+            });
         }
         return { ...layer, layer: Layer, node_instance_ids: NodeInstances.map((node) => node.id) };
     });

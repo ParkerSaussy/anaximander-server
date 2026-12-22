@@ -1138,5 +1138,175 @@
             "Funai residence"
         ],
         "description_long": "The Ōtomo governed from their Funai residence in the period of the Ōnin War."
+    },
+    {
+        "id": 116,
+        "node_id": 116,
+        "name": "Battle of Goryō (1467)",
+        "slug": "battle-of-goryo-1467",
+        "alternate_spellings": [
+            "Goryo gassen",
+            "Battle of Kami-Goryō Shrine"
+        ],
+        "description_long": "In 1467, the rival Hatakeyama factions fought near Kami-Goryō Shrine, helping trigger the wider war. The Ashikaga link is geographic, not an assertion that the clan fought on either side."
+    },
+    {
+        "id": 117,
+        "node_id": 117,
+        "name": "Battle of Kamigyō (1467)",
+        "slug": "battle-of-kamigyo-1467",
+        "alternate_spellings": [
+            "Battle of Kamigyo",
+            "Battle of Upper Kyōto"
+        ],
+        "description_long": "In 1467, the rival coalitions fought across Kamigyō near the shogunal palace. The Ashikaga link is geographic, not an assignment of the combatants."
+    },
+    {
+        "id": 118,
+        "node_id": 118,
+        "name": "Battle of Higashi-Iwakura (1467)",
+        "slug": "battle-of-higashi-iwakura-1467",
+        "alternate_spellings": [
+            "Battle of Higashi Iwakura",
+            "Fighting near Nanzen-ji"
+        ],
+        "description_long": "In 1467, western forces attacked eastern troops in the hills near Nanzen-ji. The Ashikaga link is geographic, not an assignment of the combatants."
+    },
+    {
+        "id": 119,
+        "node_id": 119,
+        "name": "Battle of Shōkoku-ji (1467)",
+        "slug": "battle-of-shokokuji-1467",
+        "alternate_spellings": [
+            "Battle of Shokokuji",
+            "Battle of Shōkokuji"
+        ],
+        "description_long": "In 1467, the coalitions fought fiercely for Shōkoku-ji near the shogunal palace. The Ashikaga link is geographic, not an assignment of the combatants."
+    },
+    {
+        "id": 120,
+        "node_id": 120,
+        "name": "First Siege of Kannonji Castle (1468)",
+        "slug": "first-siege-of-kannonji-castle-1468",
+        "alternate_spellings": [
+            "First Battle of Kannonji Castle"
+        ],
+        "description_long": "In 1468, Kyōgoku Katsuhide took Kannonji Castle from Rokkaku Takayori's defenders. The Isshiki link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 121,
+        "node_id": 121,
+        "name": "Capture of Funaokayama Castle (1468)",
+        "slug": "capture-of-funaokayama-castle-1468",
+        "alternate_spellings": [
+            "Capture of Funaoka-yama Castle",
+            "Capture of Funaokayama"
+        ],
+        "description_long": "In 1468, Hosokawa Katsumoto's forces seized the western position at Funaokayama. The Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 122,
+        "node_id": 122,
+        "name": "Hōrin-ji Bridge Campaign (1468)",
+        "slug": "horinji-bridge-campaign-1468",
+        "alternate_spellings": [
+            "Hōrinji bridgehead",
+            "Horinji Bridge"
+        ],
+        "description_long": "In 1468, Noda Yasutada moved out to the Hōrin-ji bridgehead as western forces blocked a Hosokawa advance. The Ashikaga link is geographic; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 123,
+        "node_id": 123,
+        "name": "Second Siege of Kannonji Castle (1468)",
+        "slug": "second-siege-of-kannonji-castle-1468",
+        "alternate_spellings": [
+            "Second Battle of Kannonji Castle"
+        ],
+        "description_long": "In 1468, a Rokkaku–Kyōgoku coalition attacked Kannonji Castle again and its defenders withdrew. The Isshiki link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 124,
+        "node_id": 124,
+        "name": "Attack on Shiba Yakushidō (1469)",
+        "slug": "attack-on-shiba-yakushido-1469",
+        "alternate_spellings": [
+            "Shiba Yakushido",
+            "Daikō-ji"
+        ],
+        "description_long": "In 1469, eastern troops attacked Shiba Yakushidō near Yamana Sōzen's headquarters. The Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 125,
+        "node_id": 125,
+        "name": "Battle of Nishioka (1469)",
+        "slug": "battle-of-nishioka-1469",
+        "alternate_spellings": [
+            "Battle of Nishinooka",
+            "Battle of Nishi-no-oka"
+        ],
+        "description_long": "In 1469, Hatakeyama Yoshinari defeated eastern-aligned local warriors in Nishioka. The Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 126,
+        "node_id": 126,
+        "name": "Siege of Wakae Castle (1470)",
+        "slug": "siege-of-wakae-castle-1470",
+        "alternate_spellings": [
+            "Siege of Wakae Castle"
+        ],
+        "description_long": "In 1470, Hatakeyama Yoshinari besieged Wakae Castle unsuccessfully. The Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 127,
+        "node_id": 127,
+        "name": "Fighting around Kizu (1470)",
+        "slug": "fighting-around-kizu-1470",
+        "alternate_spellings": [
+            "Kizu campaign of 1470"
+        ],
+        "description_long": "In 1470, the rival coalitions fought around Kizu during Ōuchi Masahiro's southern Yamashiro campaign. The Hatakeyama link is geographic; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 128,
+        "node_id": 128,
+        "name": "Capture of Dakeyama Castle (1477)",
+        "slug": "capture-of-dakeyama-castle-1477",
+        "alternate_spellings": [
+            "Capture of Dakeyama Castle",
+            "Dakeyama Castle campaign"
+        ],
+        "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle. The Hatakeyama link is geographic and does not by itself establish the castle's control; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 129,
+        "node_id": 129,
+        "name": "Battle of Wakae Castle (1477)",
+        "slug": "battle-of-wakae-castle-1477",
+        "alternate_spellings": [
+            "Capture of Wakae Castle",
+            "Battle of Wakae-jō"
+        ],
+        "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from Masanaga's forces. The Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 130,
+        "node_id": 130,
+        "name": "Attack on Kizu Castle (1477)",
+        "slug": "attack-on-kizu-castle-1477",
+        "alternate_spellings": [
+            "Kizu Castle campaign of 1477"
+        ],
+        "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle, which its defenders burned. The Hatakeyama link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
+    },
+    {
+        "id": 131,
+        "node_id": 131,
+        "name": "Capture of Dakeyama Castle (1471)",
+        "slug": "capture-of-dakeyama-castle-1471",
+        "alternate_spellings": [
+            "Dakeyama Castle campaign of 1471"
+        ],
+        "description_long": "In 1471, eastern forces captured Dakeyama Castle from the western coalition. The Hatakeyama link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date."
     }
 ]

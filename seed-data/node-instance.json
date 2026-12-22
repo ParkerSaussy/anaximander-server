@@ -1318,7 +1318,7 @@
             "Tsuchizaki",
             "Minato (Dewa)"
         ],
-        "description_long": "A port district at the mouth of the Omono River, associated with the Andō and nearby Minato Castle. Coordinates use the modern Tsuchizaki station area as an approximate settlement marker. The Andō Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A port district at the mouth of the Omono River, associated with the Andō and nearby Minato Castle. Coordinates use the modern Tsuchizaki station area as an approximate settlement marker. The Andō family's Minato branch held a stronghold in the Akita area, where river routes met coastal shipping on the Sea of Japan."
     },
     {
         "id": 133,
@@ -1328,7 +1328,7 @@
         "alternate_spellings": [
             "Noshiro"
         ],
-        "description_long": "A settlement and port area near the mouth of the Yoneshiro River in northern Dewa, south of the Hiyama castle region. Coordinates mark the modern city center. The Andō Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement and port area near the mouth of the Yoneshiro River in northern Dewa, south of the Hiyama castle region. Coordinates mark the modern city center. The Yoneshiro River connected the coast with the interior of northern Dewa, and the Andō family's Hiyama stronghold lay upstream in the Noshiro area. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 134,
@@ -1338,7 +1338,7 @@
         "alternate_spellings": [
             "Yamagata (Dewa)"
         ],
-        "description_long": "A basin settlement associated with the Mogami, distinct from the nearby castle. Coordinates mark modern central Yamagata rather than a surveyed medieval town boundary. The Mogami Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A basin settlement associated with the Mogami, distinct from the nearby castle. Coordinates mark modern central Yamagata rather than a surveyed medieval town boundary. The Mogami were a branch of the Shiba family whose power was centered on the Yamagata basin. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 135,
@@ -1348,7 +1348,7 @@
         "alternate_spellings": [
             "Sakata (Dewa)"
         ],
-        "description_long": "A Sea of Japan port at the mouth of the Mogami River in Dewa. Regional authority and local control changed over time; the coordinate is the modern city center. The Mogami Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A Sea of Japan port at the mouth of the Mogami River in Dewa. Regional authority and local control changed over time; the coordinate is the modern city center. The Mogami River provided a route between the port and inland Dewa. Control of the coastal district involved local families as well as larger regional powers."
     },
     {
         "id": 136,
@@ -1358,7 +1358,7 @@
         "alternate_spellings": [
             "Tendo"
         ],
-        "description_long": "A settlement in the Yamagata basin, distinct from Tendō Castle. Coordinates mark the modern town area; its exact 1467 extent is uncertain. The Mogami Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in the Yamagata basin, distinct from Tendō Castle. Coordinates mark the modern town area; its exact 1467 extent is uncertain. The Tendō family were among the local warrior houses of the Yamagata basin, where the Mogami expanded their influence over time. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 137,
@@ -1368,7 +1368,7 @@
         "alternate_spellings": [
             "Namioka (Mutsu)"
         ],
-        "description_long": "A settlement area in the Tsugaru region associated with the Namioka Kitabatake, distinct from Namioka Castle. Coordinates mark the former town center; the date of the castle-town development is uncertain. The Namioka Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in the Tsugaru region associated with the Namioka Kitabatake, distinct from Namioka Castle. Coordinates mark the former town center; the date of the castle-town development is uncertain. The Namioka Kitabatake maintained a fortified residence here; their stronghold fell to Ōura Tamenobu in 1578. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 138,
@@ -1378,7 +1378,7 @@
         "alternate_spellings": [
             "Aburakawa (Mutsu)"
         ],
-        "description_long": "A coastal settlement on Mutsu Bay north of present-day Aomori. Coordinates use the modern Aburakawa station area as a proxy for the wider port district. The Namioka Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement on Mutsu Bay north of present-day Aomori. Coordinates use the modern Aburakawa station area as a proxy for the wider port district. Its position on Mutsu Bay connected the Tsugaru district with sea routes to other parts of northern Japan. Local authority in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 139,
@@ -1388,7 +1388,7 @@
         "alternate_spellings": [
             "Sannohe (Mutsu)"
         ],
-        "description_long": "A settlement in the Mabechi River valley associated with the Nanbu, distinct from Sannohe Castle. Coordinates mark the modern town center; the castle's later development should not be assumed for 1467. The Nanbu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in the Mabechi River valley associated with the Nanbu, distinct from Sannohe Castle. Coordinates mark the modern town center; the castle's later development should not be assumed for 1467. The Nanbu became a leading warrior family in northern Mutsu, although the better-known later castle and castle town should not be assumed to have had their eventual form in 1467."
     },
     {
         "id": 140,
@@ -1398,7 +1398,7 @@
         "alternate_spellings": [
             "Hachinohe (Mutsu)"
         ],
-        "description_long": "A coastal settlement area in northern Mutsu, near the Nanbu site of Ne Castle and the Mabechi River. Coordinates mark modern central Hachinohe. The Nanbu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement area in northern Mutsu, near the Nanbu site of Ne Castle and the Mabechi River. Coordinates mark modern central Hachinohe. Ne Castle, associated with a branch of the Nanbu, stood inland from the Pacific coast and the lower Mabechi River. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 141,
@@ -1408,7 +1408,7 @@
         "alternate_spellings": [
             "Tono"
         ],
-        "description_long": "An inland basin settlement between the Kitakami valley and the Sanriku coast. Coordinates mark the modern Tōno center; Nanbu control in 1467 requires verification. The Nanbu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "An inland basin settlement between the Kitakami valley and the Sanriku coast. Coordinates mark the modern Tōno center; Nanbu control in 1467 requires verification. The Nanbu connection is later: a Nanbu lord was assigned to Tōno in 1627, so the association does not establish Nanbu rule in 1467."
     },
     {
         "id": 142,
@@ -1419,7 +1419,7 @@
             "Tsubosaka",
             "Takatori (Yamato)"
         ],
-        "description_long": "A settlement area in southern Yamato near Tsubosaka-dera and Takatori Castle. The marker uses the modern Takatori town center, not the temple or castle site. The Ochi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in southern Yamato near Tsubosaka-dera and Takatori Castle. The marker uses the modern Takatori town center, not the temple or castle site. Tsubosaka-dera, a Buddhist temple in the hills to the south, drew pilgrims to the area. The Ochi were one of the powerful local warrior families of Yamato. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 143,
@@ -1430,7 +1430,7 @@
             "Yagi (Yamato)",
             "Yamato Yagi"
         ],
-        "description_long": "A Yamato settlement at the meeting of important north–south and east–west routes. Coordinates use the modern Yamato-Yagi station area as a district marker. The Ochi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A Yamato settlement at the meeting of important north–south and east–west routes. Coordinates use the modern Yamato-Yagi station area as a district marker. The Yamato basin's old roads connected settlements and religious centers across the province. The extent of Ochi authority at Yagi in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 144,
@@ -1441,7 +1441,7 @@
             "Imai-chō",
             "Imaichō"
         ],
-        "description_long": "A Yamato settlement recorded before 1467. Its well-known fortified temple town developed later in the 16th century; the marker identifies the historic Imai district. The Ochi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A Yamato settlement recorded before 1467. Its well-known fortified temple town developed later in the 16th century; the marker identifies the historic Imai district. Imai's later growth was closely connected with the Jōdo Shinshū community centered on Shōnen-ji. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 145,
@@ -1451,7 +1451,7 @@
         "alternate_spellings": [
             "Tateyama (Awa)"
         ],
-        "description_long": "A coastal settlement area on Tateyama Bay in Awa. The marker uses the later Tateyama Castle area as a geographic proxy; the castle should not be assumed to have existed in 1467. The Satomi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement area on Tateyama Bay in Awa. The marker uses the later Tateyama Castle area as a geographic proxy; the castle should not be assumed to have existed in 1467. The Satomi were a prominent warrior family in Awa, but their influence changed over time and the later castle is not evidence of their rule here in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 146,
@@ -1462,7 +1462,7 @@
             "Hojo (Awa)",
             "Hōjō, Tateyama"
         ],
-        "description_long": "A coastal district on Tateyama Bay, distinct from Hōjōzu in Etchū. Coordinates identify the modern Hōjō district; its medieval extent is uncertain. The Satomi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal district on Tateyama Bay, distinct from Hōjōzu in Etchū. Coordinates identify the modern Hōjō district; its medieval extent is uncertain. The sheltered bay linked Awa's coastal settlements with maritime routes across and around the Bōsō peninsula. Satomi authority over this particular district in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 147,
@@ -1473,7 +1473,7 @@
             "Katsuyama (Awa)",
             "Awa-Katsuyama"
         ],
-        "description_long": "A coastal settlement on the western Bōsō peninsula in Awa, distinct from castles named Katsuyama. Coordinates use the modern Awa-Katsuyama station area. The Satomi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement on the western Bōsō peninsula in Awa, distinct from castles named Katsuyama. Coordinates use the modern Awa-Katsuyama station area. The western Awa coast faced the approaches to Edo Bay, making maritime connections important to its settlements. Its precise relationship with the Satomi in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 148,
@@ -1483,7 +1483,7 @@
         "alternate_spellings": [
             "Amatsu (Awa)"
         ],
-        "description_long": "A coastal settlement on eastern Awa's Pacific shore, distinct from nearby Kominato. Coordinates use the modern Awa-Amatsu station area. The Satomi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement on eastern Awa's Pacific shore, distinct from nearby Kominato. Coordinates use the modern Awa-Amatsu station area. The eastern Awa coast contained fishing communities and religious sites connected by coastal routes. The extent of Satomi control here in 1467 is uncertain."
     },
     {
         "id": 149,
@@ -1493,7 +1493,7 @@
         "alternate_spellings": [
             "Kominato (Awa)"
         ],
-        "description_long": "A coastal settlement associated with Tanjō-ji on eastern Awa's shore. Coordinates use the temple as a representative landmark, not a surveyed medieval town center. The Satomi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement associated with Tanjō-ji on eastern Awa's shore. Coordinates use the temple as a representative landmark, not a surveyed medieval town center. Tanjō-ji commemorates Nichiren, the Buddhist teacher traditionally said to have been born at Kominato in 1222."
     },
     {
         "id": 150,
@@ -1503,7 +1503,7 @@
         "alternate_spellings": [
             "Utsunomiya (Shimotsuke)"
         ],
-        "description_long": "A settlement around Futarayama Shrine and the Utsunomiya castle area in Shimotsuke. It is distinct from Utsunomiya Castle; coordinates mark the modern central city. The Utsunomiya Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement around Futarayama Shrine and the Utsunomiya castle area in Shimotsuke. It is distinct from Utsunomiya Castle; coordinates mark the modern central city. Futarayama Shrine and the Utsunomiya warrior family were important to the area's religious and political history. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 151,
@@ -1513,7 +1513,7 @@
         "alternate_spellings": [
             "Tochigi (Shimotsuke)"
         ],
-        "description_long": "A settlement on the Uzuma River in an area that includes the ancient Shimotsuke provincial government site. The coordinate marks modern central Tochigi, not the archaeological capital site. The Utsunomiya Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement on the Uzuma River in an area that includes the ancient Shimotsuke provincial government site. The coordinate marks modern central Tochigi, not the archaeological capital site. The provincial government belonged to Japan's ancient administrative system; the modern river town and the archaeological government site are not interchangeable. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 152,
@@ -1524,7 +1524,7 @@
             "Moka",
             "Mooka"
         ],
-        "description_long": "A settlement in eastern Shimotsuke near the Kinugawa river system. Coordinates identify the modern Mōka center; its medieval commercial extent is uncertain. The Utsunomiya Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in eastern Shimotsuke near the Kinugawa river system. Coordinates identify the modern Mōka center; its medieval commercial extent is uncertain. The Mōka district lay in eastern Shimotsuke, where the Utsunomiya were among the major regional warrior families. Its particular political position in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 153,
@@ -1535,7 +1535,7 @@
             "Kurokawa (Aizu)",
             "Aizuwakamatsu"
         ],
-        "description_long": "The Aizu settlement historically called Kurokawa, associated with the Ashina. Coordinates use the Kurokawa Castle area as a proxy; the town and fortification are separate nodes. The Ashina Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "The Aizu settlement historically called Kurokawa, associated with the Ashina. Coordinates use the Kurokawa Castle area as a proxy; the town and fortification are separate nodes. The Ashina made Kurokawa an important center in Aizu. The later name Wakamatsu belongs to the town's subsequent history. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 154,
@@ -1545,7 +1545,7 @@
         "alternate_spellings": [
             "Kitakata (Aizu)"
         ],
-        "description_long": "A northern Aizu basin settlement on routes toward Yonezawa. Coordinates mark the modern Kitakata center rather than a verified medieval market site. The Ashina Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A northern Aizu basin settlement on routes toward Yonezawa. Coordinates mark the modern Kitakata center rather than a verified medieval market site. Routes north from the Aizu basin led toward the Okitama area and Yonezawa, across mountainous country. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 155,
@@ -1556,7 +1556,7 @@
             "Aizu-Tajima",
             "Tajima (Aizu)"
         ],
-        "description_long": "A southern Aizu valley settlement on routes toward Shimotsuke. Coordinates use the modern Aizu-Tajima station area as a regional marker. The Ashina Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A southern Aizu valley settlement on routes toward Shimotsuke. Coordinates use the modern Aizu-Tajima station area as a regional marker. The southern Aizu valley provided a route through the mountains toward Shimotsuke. Ashina influence in Aizu did not necessarily mean direct rule over every valley. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 156,
@@ -1566,7 +1566,7 @@
         "alternate_spellings": [
             "Ejiri (Suruga)"
         ],
-        "description_long": "A settlement and port district in the modern Shimizu area of Suruga. Coordinates use the later Ejiri post-station area; its Edo-period post-town status should not be projected into 1467. The Imagawa Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement and port district in the modern Shimizu area of Suruga. Coordinates use the later Ejiri post-station area; its Edo-period post-town status should not be projected into 1467. Ejiri lay near a sheltered harbor and the coastal route through Suruga. Its later role as an Edo-period post station belongs to a different administrative system."
     },
     {
         "id": 157,
@@ -1577,7 +1577,7 @@
             "Shimizu (Suruga)",
             "Shimizu port"
         ],
-        "description_long": "A port district on Suruga Bay, distinct from nearby Ejiri and Shimizu Castle in Satsuma. Coordinates mark the modern Shimizu harbor area, not an exact medieval shoreline. The Imagawa Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A port district on Suruga Bay, distinct from nearby Ejiri and Shimizu Castle in Satsuma. Coordinates mark the modern Shimizu harbor area, not an exact medieval shoreline. The sheltered harbor at Shimizu lies close to the route and settlements around Ejiri and Sunpu, important areas in the Imagawa sphere."
     },
     {
         "id": 158,
@@ -1587,7 +1587,7 @@
         "alternate_spellings": [
             "Fujieda (Suruga)"
         ],
-        "description_long": "A settlement on the Tōkaidō route in Suruga. Coordinates mark the later Fujieda post-station area; formal Edo-period post-station status is later than 1467. The Imagawa Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement on the Tōkaidō route in Suruga. Coordinates mark the later Fujieda post-station area; formal Edo-period post-station status is later than 1467. Fujieda lies along the old east–west corridor through Suruga, west of Sunpu, the Imagawa's principal center. The formal post-station system came later."
     },
     {
         "id": 159,
@@ -1597,7 +1597,7 @@
         "alternate_spellings": [
             "Shimada (Suruga)"
         ],
-        "description_long": "A settlement near the Ōi River crossing in Suruga. Coordinates mark the later Shimada post-station area; its Edo-period post-town status is later than 1467. The Imagawa Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement near the Ōi River crossing in Suruga. Coordinates mark the later Shimada post-station area; its Edo-period post-town status is later than 1467. The broad Ōi River formed a significant obstacle on the east–west route through Suruga; the organized post town developed later."
     },
     {
         "id": 160,
@@ -1608,7 +1608,7 @@
             "Tanabe (Tango)",
             "Nishi-Maizuru"
         ],
-        "description_long": "A settlement area in eastern Tango near Maizuru Bay. Coordinates use the modern Nishi-Maizuru station area, not a surveyed medieval harbor or the later Tanabe Castle. The Isshiki Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in eastern Tango near Maizuru Bay. Coordinates use the modern Nishi-Maizuru station area, not a surveyed medieval harbor or the later Tanabe Castle. The Isshiki served as military governors of Tango, but the castle-town landscape associated with Tanabe developed later. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 161,
@@ -1618,7 +1618,7 @@
         "alternate_spellings": [
             "Kira (Mikawa)"
         ],
-        "description_long": "A coastal district of Mikawa associated with the Kira area and the Isshiki regional grouping. Coordinates use the former Kira town center, not an identified medieval market site. The Isshiki Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal district of Mikawa associated with the Kira warrior family. Coordinates use the former Kira town center, not an identified medieval market site. Kira was home to a branch of the Ashikaga family, while the related Isshiki family took its name from another place in Mikawa. A family connection does not establish Isshiki rule over Kira in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 162,
@@ -1628,7 +1628,7 @@
         "alternate_spellings": [
             "Nishio (Mikawa)"
         ],
-        "description_long": "A settlement in Mikawa near the Yahagi River, distinct from Kira to the south. Coordinates mark the modern Nishio center; its precise 1467 settlement extent is uncertain. The Isshiki Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in Mikawa near the Yahagi River, distinct from Kira to the south. Coordinates mark the modern Nishio center; its precise 1467 settlement extent is uncertain. Nishio and Kira lay in Mikawa, where Ashikaga-related warrior houses including the Kira and Isshiki had connections; local control of Nishio in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 163,
@@ -1639,7 +1639,7 @@
             "Waifu (Kikuchi)",
             "Kikuchi"
         ],
-        "description_long": "A settlement associated with the Kikuchi in Higo, distinct from Waifu Castle. Coordinates mark modern central Kikuchi, not a surveyed medieval town boundary. The Kikuchi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement associated with the Kikuchi in Higo, distinct from Waifu Castle. Coordinates mark modern central Kikuchi, not a surveyed medieval town boundary. Waifu was associated with the Kikuchi warrior family, whose influence extended across parts of Higo and whose power later declined amid Kyūshū's wars. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 164,
@@ -1650,7 +1650,7 @@
             "Takase (Higo)",
             "Takase, Tamana"
         ],
-        "description_long": "A settlement and river-port district on the lower Kikuchi River in Higo. Coordinates identify the modern Takase district in Tamana, not a surveyed medieval waterfront. The Kikuchi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement and river-port district on the lower Kikuchi River in Higo. Coordinates identify the modern Takase district in Tamana, not a surveyed medieval waterfront. The lower Kikuchi River offered a route between inland Higo and the Ariake Sea. The extent of Kikuchi control over the port district in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 165,
@@ -1661,7 +1661,7 @@
             "Dogo",
             "Dōgo Onsen"
         ],
-        "description_long": "A historic hot-spring settlement area in Iyo near Yuzuki Castle, represented separately from the fortification. Coordinates identify the modern hot-spring landmark. The Kōno Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A historic hot-spring settlement area in Iyo near Yuzuki Castle, represented separately from the fortification. Coordinates identify the modern hot-spring landmark. The Kōno family held nearby Yuzuki Castle, while Dōgo's hot springs were celebrated long before the Sengoku period."
     },
     {
         "id": 166,
@@ -1671,7 +1671,7 @@
         "alternate_spellings": [
             "Imabari (Iyo)"
         ],
-        "description_long": "A coastal settlement area in northern Iyo near the Kurushima Strait. Coordinates mark the modern city center; they do not establish the precise medieval port location. The Kōno Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement area in northern Iyo near the Kurushima Strait. Coordinates mark the modern city center; they do not establish the precise medieval port location. The waters around the Kurushima Strait connected Iyo with the islands and shipping routes of the Inland Sea. Control involved maritime warrior families as well as provincial lords."
     },
     {
         "id": 167,
@@ -1682,7 +1682,7 @@
             "Mitsu",
             "Mitsuhama (Iyo)"
         ],
-        "description_long": "A coastal port district serving central Iyo, west of Dōgo. Coordinates use the modern Mitsu station area rather than a surveyed medieval shoreline. The Kōno Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal port district serving central Iyo, west of Dōgo. Coordinates use the modern Mitsu station area rather than a surveyed medieval shoreline. Mitsu lies on the Inland Sea coast west of the Dōgo and Yuzuki area, connecting central Iyo to maritime traffic."
     },
     {
         "id": 168,
@@ -1693,7 +1693,7 @@
             "Nagahama",
             "Imahama (Ōmi)"
         ],
-        "description_long": "A settlement area on Lake Biwa in northern Ōmi, known as Imahama before its later renaming to Nagahama. Coordinates mark modern central Nagahama. The Kyōgoku Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area on Lake Biwa in northern Ōmi, known as Imahama before its later renaming to Nagahama. Coordinates mark modern central Nagahama. The Kyōgoku held authority in northern Ōmi. The settlement's later name, Nagahama, is associated with its development under Hashiba Hideyoshi in the 1570s. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 169,
@@ -1703,7 +1703,7 @@
         "alternate_spellings": [
             "Samegai (Ōmi)"
         ],
-        "description_long": "A settlement near the route across northern Ōmi. Coordinates mark the later Samegai post-station district; the formal Nakasendō post station belongs to a later period. The Kyōgoku Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement near the route across northern Ōmi. Coordinates mark the later Samegai post-station district; the formal Nakasendō post station belongs to a later period. The route through northern Ōmi led toward the Sekigahara pass; the Nakasendō's formally designated post stations were established in the Edo period. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 170,
@@ -1713,7 +1713,7 @@
         "alternate_spellings": [
             "Kashiwabara (Ōmi)"
         ],
-        "description_long": "A settlement near Mount Ibuki in northern Ōmi, distinct from Kashiwabara Yakata. Coordinates mark the later post-station area; formal Nakasendō status is later than 1467. The Kyōgoku Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement near Mount Ibuki in northern Ōmi, distinct from Kashiwabara Yakata. Coordinates mark the later post-station area; formal Nakasendō status is later than 1467. The Kyōgoku had an associated residence at Kashiwabara, while the nearby road later became part of the Edo-period Nakasendō. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 171,
@@ -1723,7 +1723,7 @@
         "alternate_spellings": [
             "Hirose (Izumo)"
         ],
-        "description_long": "A settlement in eastern Izumo near Gassantoda Castle, distinct from the fortification and coastal Yasugi. Coordinates mark the former Hirose town center. The Kyōgoku Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in eastern Izumo near Gassantoda Castle, distinct from the fortification and coastal Yasugi. Coordinates mark the former Hirose town center. The Kyōgoku were appointed military governors of Izumo; their deputies, the Amago, later made nearby Gassantoda Castle a major center of their own power."
     },
     {
         "id": 172,
@@ -1733,7 +1733,7 @@
         "alternate_spellings": [
             "Yasugi (Izumo)"
         ],
-        "description_long": "A settlement on Nakaumi Lagoon in eastern Izumo, distinct from inland Hirose. Coordinates mark the modern Yasugi center rather than a verified medieval port site. The Kyōgoku Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement on Nakaumi Lagoon in eastern Izumo, distinct from inland Hirose. Coordinates mark the modern Yasugi center rather than a verified medieval port site. Waterways around Nakaumi linked the coast with eastern Izumo. Kyōgoku provincial authority and the power of their Amago deputies should not be treated as identical."
     },
     {
         "id": 173,
@@ -1744,7 +1744,7 @@
             "Takayama (Hida)",
             "Hida-Takayama"
         ],
-        "description_long": "A basin settlement in Hida. The coordinate marks modern central Takayama; later castle-town development should not be assumed for 1467. The Kyōgoku Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A basin settlement in Hida. The coordinate marks modern central Takayama; later castle-town development should not be assumed for 1467. The Kyōgoku held the office of military governor of Hida, but local warrior families exercised substantial influence; Takayama's later castle town should not be assumed to represent its 1467 form. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 174,
@@ -1755,7 +1755,7 @@
             "Hofu",
             "Suō-Fuchū"
         ],
-        "description_long": "A settlement area in Suō associated with the ancient provincial capital and Hōfu Tenmangū. Coordinates use the shrine as a landmark, not the exact ancient government site. The Ōuchi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in Suō associated with the ancient provincial capital and Hōfu Tenmangū. Coordinates use the shrine as a landmark, not the exact ancient government site. Hōfu Tenmangū honors the scholar Sugawara no Michizane. The Ōuchi were major rulers in Suō during the late medieval period."
     },
     {
         "id": 175,
@@ -1765,7 +1765,7 @@
         "alternate_spellings": [
             "Mitajiri (Suō)"
         ],
-        "description_long": "A coastal district of Hōfu associated with an Inland Sea harbor. Coordinates are a modern Mitajiri district reference; the later organized port's layout should not be assumed for 1467. The Ōuchi Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal district of Hōfu associated with an Inland Sea harbor. Coordinates are a modern Mitajiri district reference; the later organized port's layout should not be assumed for 1467. The coast south of Hōfu provided access to the Inland Sea; Mitajiri's later port facilities should not be assumed to have existed in the same form in 1467."
     },
     {
         "id": 176,
@@ -1776,7 +1776,7 @@
             "Hitachiōta",
             "Ota (Hitachi)"
         ],
-        "description_long": "A settlement in Hitachi associated with the Satake, distinct from Ōta Castle. Coordinates mark the modern Hitachiōta center rather than the castle. The Satake Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in Hitachi associated with the Satake, distinct from Ōta Castle. Coordinates mark the modern Hitachiōta center rather than the castle. Ōta was a longstanding Satake center in northern Hitachi, close to the family's castle."
     },
     {
         "id": 177,
@@ -1786,7 +1786,7 @@
         "alternate_spellings": [
             "Mito (Hitachi)"
         ],
-        "description_long": "A settlement area in Hitachi near the Naka River, distinct from Mito Castle. The marker uses the modern city center; Satake possession in 1467 is unverified. The Satake Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in Hitachi near the Naka River, distinct from Mito Castle. The marker uses the modern city center; Satake possession in 1467 is unverified. Mito Castle was held by the Edo family during the Muromachi period. The town's connection with the Satake should not be read as proof of Satake possession in 1467."
     },
     {
         "id": 178,
@@ -1796,7 +1796,7 @@
         "alternate_spellings": [
             "Naka-minato"
         ],
-        "description_long": "A coastal settlement near the mouth of the Naka River in Hitachi. Coordinates use the modern Nakaminato station area as a proxy for the wider port district. The Satake Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement near the mouth of the Naka River in Hitachi. Coordinates use the modern Nakaminato station area as a proxy for the wider port district. The Naka River's mouth linked inland Hitachi with the Pacific coast. The precise extent of Satake authority at the harbor in 1467 is uncertain. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 179,
@@ -1807,7 +1807,7 @@
             "Kashima (Hitachi)",
             "Kashima Jingū area"
         ],
-        "description_long": "A settlement area associated with Kashima Jingū in southeastern Hitachi. Coordinates mark modern central Kashima, not the shrine or a surveyed medieval town boundary. The Satake Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area associated with Kashima Jingū in southeastern Hitachi. Coordinates mark modern central Kashima, not the shrine or a surveyed medieval town boundary. Kashima developed around Kashima Jingū, an important shrine of Hitachi Province. Satake regional influence does not establish direct control of the shrine settlement in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 180,
@@ -1817,7 +1817,7 @@
         "alternate_spellings": [
             "Saga (Hizen)"
         ],
-        "description_long": "A settlement area on the Ariake plain of Hizen. Coordinates mark central modern Saga; the later castle town and its political affiliations should not be projected back to 1467. The Shōni Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area on the Ariake plain of Hizen. Coordinates mark central modern Saga; the later castle town and its political affiliations should not be projected back to 1467. The Shōni were influential in Hizen, but Saga's later castle-town development and its 1467 local rulers require separate consideration."
     },
     {
         "id": 181,
@@ -1828,7 +1828,7 @@
             "Karatsu (Hizen)",
             "Matsuura"
         ],
-        "description_long": "A coastal settlement area on Karatsu Bay in the Matsuura region of Hizen. Coordinates mark the modern city center; local maritime control in 1467 requires verification. The Shōni Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal settlement area on Karatsu Bay in the Matsuura region of Hizen. Coordinates mark the modern city center; local maritime control in 1467 requires verification. The Matsuura coast was home to maritime warrior families whose activities linked northern Kyūshū with overseas routes. Shōni influence in Hizen did not necessarily mean direct rule here."
     },
     {
         "id": 182,
@@ -1838,7 +1838,7 @@
         "alternate_spellings": [
             "Yanagawa (Mutsu)"
         ],
-        "description_long": "A settlement in the Date district of Mutsu, distinct from Yanagawa Castle. Coordinates use the modern Yanagawa station area as a town proxy. The Date Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in the Date district of Mutsu, distinct from Yanagawa Castle. Coordinates use the modern Yanagawa station area as a town proxy. The Date family took its name from the surrounding district of southern Mutsu and maintained a seat at Yanagawa."
     },
     {
         "id": 183,
@@ -1849,7 +1849,7 @@
             "Suginome",
             "Fukushima (Mutsu)"
         ],
-        "description_long": "The Fukushima basin settlement area formerly associated with the name Suginome. Coordinates mark the modern city center, not a verified medieval street plan. The Date Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "The Fukushima basin settlement area formerly associated with the name Suginome. Coordinates mark the modern city center, not a verified medieval street plan. Suginome was an earlier name associated with the Fukushima area, on routes through the basin of the Abukuma River. Its local political history changed over time."
     },
     {
         "id": 184,
@@ -1859,7 +1859,7 @@
         "alternate_spellings": [
             "Yonezawa (Dewa)"
         ],
-        "description_long": "A settlement in the Okitama basin associated with the Date in later history. Coordinates mark the modern city center; its 1467 political status requires verification. The Date Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in the Okitama basin associated with the Date in later history. Coordinates mark the modern city center; its 1467 political status requires verification. Yonezawa later became an important Date stronghold, and Date Masamune was born there in 1567. The exact character of Date authority in 1467 requires care. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 185,
@@ -1869,7 +1869,7 @@
         "alternate_spellings": [
             "Shiroishi (Mutsu)"
         ],
-        "description_long": "A settlement on the corridor between the Fukushima basin and Sendai region. Coordinates mark modern central Shiroishi; the later Ōshū Kaidō post-town system should not be assumed for 1467. The Date Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement on the corridor between the Fukushima basin and Sendai region. Coordinates mark modern central Shiroishi; the later Ōshū Kaidō post-town system should not be assumed for 1467. Shiroishi later formed part of the Date sphere, with their Katakura retainers ruling its castle in the Edo period; this later association does not establish direct Date rule in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 186,
@@ -1880,7 +1880,7 @@
             "Matsumoto",
             "Fukashi (Shinano)"
         ],
-        "description_long": "The Matsumoto basin settlement historically associated with Fukashi in Shinano. Coordinates mark modern central Matsumoto, distinct from Igawa Yakata and Hayashi Castle. The Ogasawara Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "The Matsumoto basin settlement historically associated with Fukashi in Shinano. Coordinates mark modern central Matsumoto, distinct from Igawa Yakata and Hayashi Castle. The Ogasawara were important military governors in Shinano, though their position in the Matsumoto basin was contested during the Sengoku period."
     },
     {
         "id": 187,
@@ -1890,7 +1890,7 @@
         "alternate_spellings": [
             "Iida (Shinano)"
         ],
-        "description_long": "A settlement in the southern Ina valley of Shinano, near but distinct from Matsuo Castle. Coordinates mark modern central Iida. The Ogasawara Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in the southern Ina valley of Shinano, near but distinct from Matsuo Castle. Coordinates mark modern central Iida. The southern Ina valley was home to local Ogasawara branches and other warrior families; their relationships changed during Shinano's wars. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 188,
@@ -1901,7 +1901,7 @@
             "Zenkoji",
             "Zenkō-ji"
         ],
-        "description_long": "The temple-gate settlement area around Zenkō-ji in northern Shinano. The marker uses the temple as a landmark; regional control was contested and the town boundary is approximate. The Ogasawara Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "The temple-gate settlement area around Zenkō-ji in northern Shinano. The marker uses the temple as a landmark; regional control was contested and the town boundary is approximate. Zenkō-ji drew pilgrims to northern Shinano. Rival warrior houses contested the surrounding region, so no single clan's authority should be assumed for every period."
     },
     {
         "id": 189,
@@ -1911,7 +1911,7 @@
         "alternate_spellings": [
             "Hita (Bungo)"
         ],
-        "description_long": "An inland basin settlement in western Bungo, at routes toward Chikuzen and Higo. Coordinates mark modern central Hita. The Ōtomo Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "An inland basin settlement in western Bungo, at routes toward Chikuzen and Higo. Coordinates mark modern central Hita. Hita's basin lay on routes across northern Kyūshū. Ōtomo power in Bungo did not necessarily mean uninterrupted direct control of every western district. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 190,
@@ -1921,7 +1921,7 @@
         "alternate_spellings": [
             "Kurume (Chikugo)"
         ],
-        "description_long": "A settlement area on the Chikugo River plain. Coordinates mark modern central Kurume; the later castle-town development and its 1467 control require separate verification. The Ōtomo Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area on the Chikugo River plain. Coordinates mark modern central Kurume; the later castle-town development and its 1467 control require separate verification. The Chikugo River crossed a region contested by several Kyūshū powers. Ōtomo influence in Chikugo changed over time and does not by itself establish control of Kurume in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 191,
@@ -1932,7 +1932,7 @@
             "Bonotsu",
             "Bō-no-tsu"
         ],
-        "description_long": "A historic port area on southwestern Satsuma's coast, connected to maritime routes toward the Ryūkyū Islands and the Asian continent. Coordinates identify the Bōnotsu area. The Shimazu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A historic port area on southwestern Satsuma's coast, connected to maritime routes toward the Ryūkyū Islands and the Asian continent. Coordinates identify the Bōnotsu area. Bōnotsu was a noted medieval harbor with connections to the Ryūkyū Islands and the Asian continent. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 192,
@@ -1943,7 +1943,7 @@
             "Satsuma-Sendai",
             "Satsuma-Fuchū"
         ],
-        "description_long": "A settlement area on the Sendai River in Satsuma, within the area of the ancient provincial government. Coordinates mark modern Satsumasendai, not the exact ancient capital site. The Shimazu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area on the Sendai River in Satsuma, within the area of the ancient provincial government. Coordinates mark modern Satsumasendai, not the exact ancient capital site. The ancient Satsuma provincial administration was located in the wider Sendai area, centuries before the Shimazu rose to prominence."
     },
     {
         "id": 193,
@@ -1954,7 +1954,7 @@
             "Miyakonojo",
             "Miyakonojō (Hyūga)"
         ],
-        "description_long": "A settlement in the southern Hyūga basin associated with the Kitagō branch of the Shimazu, distinct from Miyakonojō Castle. Coordinates mark the modern city center. The Shimazu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement in the southern Hyūga basin associated with the Kitagō branch of the Shimazu, distinct from Miyakonojō Castle. Coordinates mark the modern city center. The Kitagō were a branch of the Shimazu family whose history was tied to Miyakonojō and southern Hyūga."
     },
     {
         "id": 194,
@@ -1964,7 +1964,7 @@
         "alternate_spellings": [
             "Aburatsu (Hyūga)"
         ],
-        "description_long": "A coastal port district in southern Hyūga near Obi. Coordinates use the modern Aburatsu station area; the port's exact medieval extent is uncertain. The Shimazu Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A coastal port district in southern Hyūga near Obi. Coordinates use the modern Aburatsu station area; the port's exact medieval extent is uncertain. Aburatsu lies near Obi on southern Hyūga's Pacific coast. The area's local rule changed during contests among regional warrior families. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 195,
@@ -1975,7 +1975,7 @@
             "Kofu",
             "Kōfu (Kai)"
         ],
-        "description_long": "A settlement area in the Kai basin associated with the Takeda. Its development as the Takeda's Kōfu seat followed Nobutora's move in 1519, after the 1467 view; coordinates mark modern central Kōfu. The Takeda Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in the Kai basin associated with the Takeda. Its development as the Takeda's Kōfu seat followed Nobutora's move in 1519; coordinates mark modern central Kōfu. Before that move, Isawa was an important center in the eastern Kai basin."
     },
     {
         "id": 196,
@@ -1986,7 +1986,7 @@
             "Yoshida (Kai)",
             "Fujiyoshida"
         ],
-        "description_long": "A settlement area north of Mount Fuji associated with pilgrimage routes. Coordinates mark modern central Fujiyoshida; the list's identification with Yōkaichiba has not been verified. The Takeda Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area north of Mount Fuji associated with pilgrimage routes. Coordinates mark modern central Fujiyoshida; its identification with the historic place-name Yōkaichiba has not been verified. The northern approach to Mount Fuji attracted pilgrims, and lodging communities developed along the route."
     },
     {
         "id": 197,
@@ -1996,7 +1996,7 @@
         "alternate_spellings": [
             "Obama (Wakasa)"
         ],
-        "description_long": "A Sea of Japan port in Wakasa associated with the Wakasa Takeda and routes inland toward Kyōto. Coordinates mark modern central Obama. The Takeda Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A Sea of Japan port in Wakasa associated with the Wakasa Takeda and routes inland toward Kyōto. Coordinates mark modern central Obama. The Wakasa Takeda, a separate branch of the wider Takeda family, held power in Wakasa; Obama connected Sea of Japan shipping with routes toward Kyōto. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 198,
@@ -2007,7 +2007,7 @@
             "Gion (Aki)",
             "Aki-Gion"
         ],
-        "description_long": "A settlement area in the Ōta River valley of Aki near the Kanayama Castle region. Coordinates use the modern Shimo-Gion station area as a district proxy. The Takeda Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area in the Ōta River valley of Aki near the Kanayama Castle region. Coordinates use the modern Shimo-Gion station area as a district proxy. The Aki Takeda were a separate branch of the Takeda family and held Kanayama Castle above the Ōta River valley."
     },
     {
         "id": 199,
@@ -2017,7 +2017,7 @@
         "alternate_spellings": [
             "Kabe (Aki)"
         ],
-        "description_long": "A river-valley settlement area in Aki north of Gion. Coordinates mark the former Kabe town center; the medieval settlement's precise bounds are unverified. The Takeda Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A river-valley settlement area in Aki north of Gion. Coordinates mark the former Kabe town center; the medieval settlement's precise bounds are unverified. The Aki Takeda held Kanayama Castle farther down the Ōta River valley. The precise extent of their authority around Kabe in 1467 is uncertain."
     },
     {
         "id": 200,
@@ -2028,7 +2028,7 @@
             "Gifu",
             "Inokuchi (Mino)"
         ],
-        "description_long": "The Mino settlement later known as Gifu, near Inabayama. The name Gifu dates to Nobunaga's 1567 renaming; coordinates mark the modern city center rather than the castle. The Toki Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "The Mino settlement later known as Gifu, near Inabayama. The name Gifu dates to Nobunaga's 1567 renaming; coordinates mark the modern city center rather than the castle. Inokuchi's later name, Gifu, dates to Oda Nobunaga's occupation of the area in 1567, a century after the beginning of the Ōnin War."
     },
     {
         "id": 201,
@@ -2039,7 +2039,7 @@
             "Ogaki",
             "Ōgaki (Mino)"
         ],
-        "description_long": "A settlement on the western Mino river plain. Coordinates mark modern central Ōgaki; later castle-town growth and local control in 1467 require verification. The Toki Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement on the western Mino river plain. Coordinates mark modern central Ōgaki; later castle-town growth and local control in 1467 require verification. Ōgaki lies among the rivers of western Mino, where regional authority shifted among the Toki and other warrior houses."
     },
     {
         "id": 202,
@@ -2050,6 +2050,6 @@
             "Kano",
             "Kanō (Mino)"
         ],
-        "description_long": "A settlement area south of Inokuchi in Mino. Coordinates mark the later Kanō post-station district; its formal Nakasendō status is later than 1467. The Toki Clan link follows the regional grouping in data3.txt and does not establish direct control in 1467."
+        "description_long": "A settlement area south of Inokuchi in Mino. Coordinates mark the later Kanō post-station district; its formal Nakasendō status is later than 1467. Kanō lay south of Inokuchi; its formal role as a Nakasendō post station belongs to the later Edo period."
     }
 ]

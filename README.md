@@ -259,7 +259,14 @@ verified direct control in 1467. Coordinates generally use modern city centers,
 stations, temples, or other landmarks as proxies, not surveyed medieval town
 centers; descriptions identify the reference point. The linked source pages
 identify those geographic references and do not necessarily establish medieval
-control or settlement dates. Some settlements or later urban forms have
+control or settlement dates. Where a marker falls outside its linked clan's
+approximate boundary, its description notes the discrepancy; the map does not
+by itself establish who ruled a settlement. Historical associations and
+chronology can also be checked against [Tōno](https://en.wikipedia.org/wiki/T%C5%8Dno),
+[Mito Castle](https://en.wikipedia.org/wiki/Mito_Castle),
+[Namioka Castle](https://en.wikipedia.org/wiki/Namioka_Castle), and
+[Yonezawa Castle](https://en.wikipedia.org/wiki/Yonezawa_Castle).
+Some settlements or later urban forms have
 uncertain dates, and the 1467 view does not filter them out. In particular,
 Kōfu's development as a Takeda seat followed the 1519 move, and Imai's
 fortified temple-town development was later. The list's identification of

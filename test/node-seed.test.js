@@ -223,7 +223,7 @@ test('data3 settlements have separate nodes and the requested regional clan link
             assert.equal(instance.node_id, node.id, slug);
             assert.equal(node.founded, null, slug);
             assert.match(node.detail_url, /^https:\/\/(?:ja\.wikipedia\.org|www\.openstreetmap\.org)\//, slug);
-            assert.match(instance.description_long, /regional grouping.*does not establish direct control in 1467/, slug);
+            assert.doesNotMatch(`${node.description_long} ${instance.description_long}`, /\bdata\d*\.txt\b|the list's/i, slug);
             assert.deepEqual(
                 layerNodes.filter((link) => link.node_instance_id === instance.id)
                     .map((link) => link.layer_instance_id),
@@ -247,6 +247,12 @@ test('data3 settlements have separate nodes and the requested regional clan link
     assert.match(nodeBySlug['yoshida-kai'].description_long, /Yōkaichiba.*not been verified/);
     assert.ok(!instanceBySlug['yoshida-kai'].alternate_spellings.includes('Yōkaichiba'));
     assert.match(nodeBySlug['tochigi-shimotsuke'].description_long, /not the archaeological capital site/);
+    assert.match(instanceBySlug['tono-mutsu'].description_long, /1627.*1467/);
+    assert.match(instanceBySlug['mito-hitachi'].description_long, /Edo family.*1467/);
+    assert.match(instanceBySlug['obama-wakasa'].description_long, /Wakasa Takeda.*separate branch/);
+    for (const slug of ['yamagata-dewa', 'takatori-yamato', 'tanabe-tango', 'obama-wakasa']) {
+        assert.match(instanceBySlug[slug].description_long, /outside the clan's mapped territory/, slug);
+    }
 });
 
 test('Ōnin War battles are dated and linked to their geographic layer', () => {

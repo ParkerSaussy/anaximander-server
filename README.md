@@ -117,6 +117,7 @@ logs or issue reports.
 | GET | `/api/test` | `{"status":"ok","message":"Hello from Anaximander server"}` |
 | GET | `/api/contexts` | `{"contexts":[...]}`, with each view's ID, name, and index |
 | GET | `/api/contexts/:contextId/views/:viewId/instances` | Layer and node instances associated with the view |
+| GET | `/api/node-types` | `{"node_types":[...]}`, with all NodeType attributes |
 
 `/health` confirms that the HTTP server responds. It is not a continuous
 database health check; the database is checked when the app starts. JSON

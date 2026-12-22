@@ -66,6 +66,7 @@ and an optional type; instances can provide names and descriptive overrides.
 
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
+| GET | `/api/node-types` | Public | — → `{ "node_types": [nodeType, ...] }` | Returns all NodeType attributes: `id`, `slug`, `name`, `description`, `icon_name`, `createdAt`, and `updatedAt`. An empty table returns an empty array. Database failures return `500` with `{ "error": "Failed to load node types" }`. |
 | TBD | TBD | TBD | TBD | Define node and instance access, type information, and any editing operations. |
 
 ---
@@ -87,7 +88,8 @@ Drives: loading the data needed by the map and looking up available types.
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
 | TBD | TBD | TBD | TBD | Decide whether map data is assembled by the client or served as a combined response. |
-| TBD | TBD | TBD | TBD | Define access to node, layer, context, and view types if needed. |
+| GET | `/api/node-types` | Public | — → `{ "node_types": [nodeType, ...] }` | Lists all node types and their attributes. |
+| TBD | TBD | TBD | TBD | Define access to layer, context, and view types if needed. |
 
 ---
 

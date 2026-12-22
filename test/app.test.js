@@ -121,6 +121,49 @@ test('contexts endpoint returns context fields and associated view summaries', a
   assert.equal(log.mock.calls[0].arguments[1], failure);
 });
 
+test('node types endpoint returns all attributes and handles empty results and failures', async (t) => {
+  const nodeTypes = [
+    {
+      id: 'type-1', slug: 'battle', name: 'Battle', description: 'A battle',
+      icon_name: 'swords', createdAt: '2024-01-02T03:04:05.000Z', updatedAt: '2024-01-03T03:04:05.000Z',
+    },
+    {
+      id: 'type-2', slug: 'other', name: 'Other', description: null,
+      icon_name: null, createdAt: '2024-01-02T03:04:05.000Z', updatedAt: '2024-01-03T03:04:05.000Z',
+    },
+  ];
+  let options;
+  const nodeTypeModel = {
+    findAll: async (query) => {
+      options = query;
+      return nodeTypes;
+    },
+  };
+  setDatabase({ models: { NodeType: nodeTypeModel } });
+  const server = app.listen(0, '127.0.0.1');
+  t.after(() => new Promise((resolve, reject) => server.close((err) => err ? reject(err) : resolve())));
+  await new Promise((resolve) => server.once('listening', resolve));
+  const url = `http://127.0.0.1:${server.address().port}/api/node-types`;
+
+  const response = await fetch(url, { headers: { Origin: 'http://localhost:5173' } });
+  assert.equal(response.status, 200);
+  assert.equal(response.headers.get('access-control-allow-origin'), '*');
+  assert.deepEqual(await response.json(), { node_types: nodeTypes });
+  assert.deepEqual(options, { raw: true });
+
+  nodeTypeModel.findAll = async () => [];
+  assert.deepEqual(await (await fetch(url)).json(), { node_types: [] });
+
+  const failure = new Error('database connection failure');
+  nodeTypeModel.findAll = async () => { throw failure; };
+  const log = t.mock.method(console, 'error', () => {});
+  const errorResponse = await fetch(url);
+  assert.equal(errorResponse.status, 500);
+  assert.deepEqual(await errorResponse.json(), { error: 'Failed to load node types' });
+  assert.equal(log.mock.calls.length, 1);
+  assert.equal(log.mock.calls[0].arguments[1], failure);
+});
+
 test('view instances are scoped to a context and retain layer-node links', async (t) => {
   const contextId = '00000000-0000-0000-0000-000000000001';
   const viewId = '00000000-0000-0000-0000-000000000002';

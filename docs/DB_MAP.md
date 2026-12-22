@@ -129,6 +129,7 @@ optionally `LayerType`; parent of `LayerInstance`.
 | `id` | uuid PK | Yes | Layer identifier. |
 | `slug` | varchar | Yes | Layer slug. |
 | `name` | varchar | Yes | Layer name. |
+| `color` | varchar(7) | No | Hex color in `#RRGGBB` format, validated by Sequelize. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
 | `detail_url` | varchar | No | Detail URL. |
@@ -161,6 +162,7 @@ An instance of a layer associated with a view. Both associations are optional.
 | `id` | uuid PK | Yes | Layer-instance identifier. |
 | `slug` | varchar | Yes | Instance slug. |
 | `name` | varchar | Yes | Instance name. |
+| `color` | varchar(7) | No | Instance hex color in `#RRGGBB` format, validated by Sequelize. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
 | `detail_url` | varchar | No | Detail URL. |

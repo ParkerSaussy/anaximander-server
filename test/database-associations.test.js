@@ -73,3 +73,22 @@ test('node types accept an optional icon name', async () => {
     await sequelize.close();
   }
 });
+
+test('layers and layer instances accept nullable six-digit hex colors', async () => {
+  const sequelize = new Sequelize('postgres://localhost/test', { logging: false });
+  try {
+    const models = defineTables(sequelize);
+    for (const name of ['Layer', 'LayerInstance']) {
+      const record = models[name].build({ name: 'Clan', slug: 'clan', color: '#aB12fF' });
+      await record.validate();
+      record.color = null;
+      await record.validate();
+      for (const color of ['#fff', '123456', '#12345g', '#12345678']) {
+        record.color = color;
+        await assert.rejects(record.validate(), /color/);
+      }
+    }
+  } finally {
+    await sequelize.close();
+  }
+});

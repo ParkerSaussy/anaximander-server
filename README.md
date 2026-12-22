@@ -168,7 +168,9 @@ uses HTTPS; browsers block mixed-content HTTP requests.
 The schema models `Node`, `NodeInstance`, `NodeType`, `Layer`, `LayerInstance`,
 `LayerType`, `View`, `ViewType`, `Context`, and `ContextType`. Nodes include
 geographic coordinates; layers and layer instances can store GeoJSON data in
-JSONB. Views have optional `timeframe`, `convention`, and `index` fields.
+JSONB and an optional six-digit hex `color`. Seeded layer instances use their
+parent layer's color; the separate GeoJSON feature properties are unchanged.
+Views have optional `timeframe`, `convention`, and `index` fields.
 The `LayerInstance_NodeInstance` join table connects layer instances and node
 instances many-to-many. Associations and exact fields are defined in
 [DB.js](./lib/database/DB.js) and [tables/](./lib/database/tables/); see the

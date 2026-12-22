@@ -129,7 +129,7 @@ test('view instances are scoped to a context and retain layer-node links', async
   const nodeB = { id: 'node-b', name: 'B', node_id: 'base-b' };
   let queries = [];
   let layers = [
-    { id: 'layer-a', view_id: viewId, NodeInstances: [nodeA, nodeB] },
+    { id: 'layer-a', view_id: viewId, color: '#123456', NodeInstances: [nodeA, nodeB] },
     { id: 'layer-b', view_id: viewId, NodeInstances: [nodeA] },
     { id: 'layer-empty', view_id: viewId, NodeInstances: [] },
   ];
@@ -152,7 +152,7 @@ test('view instances are scoped to a context and retain layer-node links', async
   assert.equal(response.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await response.json(), {
     layer_instances: [
-      { id: 'layer-a', view_id: viewId, node_instance_ids: ['node-a', 'node-b'] },
+      { id: 'layer-a', view_id: viewId, color: '#123456', node_instance_ids: ['node-a', 'node-b'] },
       { id: 'layer-b', view_id: viewId, node_instance_ids: ['node-a'] },
       { id: 'layer-empty', view_id: viewId, node_instance_ids: [] },
     ],

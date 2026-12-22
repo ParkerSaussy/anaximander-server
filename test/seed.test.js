@@ -12,8 +12,8 @@ function fixture() {
         'view-type': [{ id: 1, slug: 'war', name: 'War' }],
         view: [{ id: 1, slug: 'view', name: 'View', view_type_id: 1, context_id: 1 }],
         'layer-type': [{ id: 1, slug: 'clan', name: 'Clan' }],
-        layer: [{ id: 1, slug: 'clan-a', name: 'Clan A', description: 'A clan', layer_type_id: 1 }],
-        'layer-instance': [{ id: 1, slug: 'clan-a', name: 'Clan A', layer_id: 1, view_id: 1, geojson: { type: 'FeatureCollection', features: [] } }],
+        layer: [{ id: 1, slug: 'clan-a', name: 'Clan A', color: '#123456', description: 'A clan', layer_type_id: 1 }],
+        'layer-instance': [{ id: 1, slug: 'clan-a', name: 'Clan A', color: '#123456', layer_id: 1, view_id: 1, geojson: { type: 'FeatureCollection', features: [] } }],
         'node-type': [{ id: 1, slug: 'castle', name: 'Castle', icon_name: 'castle' }],
         node: [{ id: 1, slug: 'castle-a', name: 'Castle A', lat: 35, long: 135, size: 1, node_type_id: 1 }],
         'node-instance': [{ id: 1, slug: 'castle-a', name: 'Castle A', node_id: 1, alternate_spellings: ['Castle'] }],
@@ -26,7 +26,7 @@ function fakeDatabase() {
         'LayerInstance', 'NodeType', 'Node', 'NodeInstance'];
     const attributes = Object.fromEntries([
         'slug', 'name', 'context_type_id', 'center_lat', 'view_type_id', 'context_id',
-        'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson',
+        'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson', 'color',
         'icon_name', 'lat', 'long', 'size', 'node_type_id', 'node_id', 'alternate_spellings',
     ].map((key) => [key, { type: { key: key === 'center_lat' ? 'FLOAT' : 'STRING' } }]));
     const models = {};
@@ -74,12 +74,15 @@ test('seeding maps references, preserves metadata and can be verified or repeate
     const first = await seedDatabase(db, data);
     assert.deepEqual(first.Node, { created: 1, matched: 0 });
     assert.equal(db.models.Layer.rows[0].description_long, 'A clan');
+    assert.equal(db.models.Layer.rows[0].color, data.layer[0].color);
+    assert.equal(db.models.LayerInstance.rows[0].color, data['layer-instance'][0].color);
     assert.equal(db.models.Node.rows[0].node_type_id, db.models.NodeType.rows[0].id);
     assert.equal(db.models.View.rows[0].context_id, db.models.Context.rows[0].id);
     assert.deepEqual(db.models.LayerInstanceNodeInstance.rows[0], {
         layer_instance_id: db.models.LayerInstance.rows[0].id,
         node_instance_id: db.models.NodeInstance.rows[0].id,
     });
+
     assert.deepEqual(db.models.LayerInstance.rows[0].geojson, data['layer-instance'][0].geojson);
     db.models.Context.rows[0].center_lat = Math.fround(data.context[0].center_lat);
     const verified = await seedDatabase(db, data, { verifyOnly: true });
@@ -87,6 +90,15 @@ test('seeding maps references, preserves metadata and can be verified or repeate
     const second = await seedDatabase(db, data);
     assert.deepEqual(second.LayerInstanceNodeInstance, { created: 0, matched: 1 });
     assert.equal(db.models.Node.rows.length, 1);
+});
+
+test('layer seeds have distinct hex colors inherited by their instances', () => {
+    const layers = require('../seed-data/layer.json');
+    const instances = require('../seed-data/layer-instance.json');
+    const colors = new Map(layers.map((layer) => [layer.id, layer.color]));
+    assert.equal(new Set(colors.values()).size, layers.length);
+    for (const layer of layers) assert.match(layer.color, /^#[0-9a-f]{6}$/i, layer.slug);
+    for (const instance of instances) assert.equal(instance.color, colors.get(instance.layer_id), instance.slug);
 });
 
 test('conflicts roll back earlier inserts instead of overwriting existing data', async () => {

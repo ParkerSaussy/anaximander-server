@@ -5,7 +5,7 @@
         "slug": "kyoto",
         "lat": 35.0116,
         "long": 135.7681,
-        "description_long": "A historic city in Japan, known for its classical Buddhist temples, gardens, imperial palaces, Shinto shrines, and traditional wooden houses. As Heian-kyō, it was Japan's imperial capital for over a thousand years and, in 1467, remained the seat of both the Emperor and the Ashikaga shogunate, making it the administrative and cultural center of the entire country.",
+        "description_long": "A historic city in Japan, known for its classical Buddhist temples, gardens, imperial palaces, Shinto shrines, and traditional wooden houses.\n\nAs Heian-kyō, it was Japan's imperial capital for over a thousand years and, in 1467, remained the seat of both the Emperor and the Ashikaga shogunate, making it the administrative and cultural center of the entire country.",
         "founded": "794 CE",
         "size": 3,
         "node_type_id": 2
@@ -1270,7 +1270,7 @@
         "slug": "battle-of-goryo-1467",
         "lat": 35.0365,
         "long": 135.761694,
-        "description_long": "In 1467, Hatakeyama Yoshinari defeated his rival Hatakeyama Masanaga at Kami-Goryō Shrine in Kyōto. The clash preceded and helped trigger the broader Ōnin War. The marker represents the shrine area, not an exact battlefield boundary.",
+        "description_long": "In 1467, Hatakeyama Yoshinari defeated his rival Hatakeyama Masanaga at Kami-Goryō Shrine in Kyōto. The clash preceded and helped trigger the broader Ōnin War.\n\nThe marker represents the shrine area, not an exact battlefield boundary.",
         "founded": null,
         "size": 4,
         "node_type_id": 4
@@ -1281,7 +1281,7 @@
         "slug": "battle-of-kamigyo-1467",
         "lat": 35.027,
         "long": 135.754,
-        "description_long": "In 1467, eastern and western coalitions fought across Kamigyō around the Muromachi Palace and the Ichijō–Ōmiya area, beginning large-scale warfare in Kyōto. The marker is an approximate district location, not a single battle site.",
+        "description_long": "In 1467, eastern and western coalitions fought across Kamigyō around the Muromachi Palace and the Ichijō–Ōmiya area, beginning large-scale warfare in Kyōto.\n\nThe marker is an approximate district location, not a single battle site.",
         "founded": null,
         "size": 5,
         "node_type_id": 4
@@ -1292,7 +1292,7 @@
         "slug": "battle-of-higashi-iwakura-1467",
         "lat": 35.011983,
         "long": 135.794389,
-        "description_long": "In 1467, western forces attacked eastern troops in the Higashi-Iwakura and Nanzen-ji hills as the latter tried to reach their allies in Kyōto. The marker uses Nanzen-ji as an approximate landmark for fighting over a wider area.",
+        "description_long": "In 1467, western forces attacked eastern troops in the Higashi-Iwakura and Nanzen-ji hills as the latter tried to reach their allies in Kyōto.\n\nThe marker uses Nanzen-ji as an approximate landmark for fighting over a wider area.",
         "founded": null,
         "size": 3,
         "node_type_id": 4
@@ -1303,7 +1303,7 @@
         "slug": "battle-of-shokokuji-1467",
         "lat": 35.03306,
         "long": 135.762347,
-        "description_long": "In 1467, eastern and western armies fought fiercely for Shōkoku-ji near the shogunal palace; the temple burned and changed hands during the fighting. The marker identifies the temple area rather than the full battlefield.",
+        "description_long": "In 1467, eastern and western armies fought fiercely for Shōkoku-ji near the shogunal palace; the temple burned and changed hands during the fighting.\n\nThe marker identifies the temple area rather than the full battlefield.",
         "founded": null,
         "size": 5,
         "node_type_id": 4
@@ -1314,7 +1314,7 @@
         "slug": "first-siege-of-kannonji-castle-1468",
         "lat": 35.145444,
         "long": 136.162931,
-        "description_long": "In 1468, Kyōgoku Katsuhide attacked Kannonji Castle in Ōmi while its lord, Rokkaku Takayori, was away in Kyōto. The defenders surrendered after several days. The marker represents the castle area.",
+        "description_long": "In 1468, Kyōgoku Katsuhide attacked Kannonji Castle in Ōmi while its lord, Rokkaku Takayori, was away in Kyōto. The defenders surrendered after several days.\n\nThe marker represents the castle area.",
         "founded": null,
         "size": 3,
         "node_type_id": 4
@@ -1325,7 +1325,7 @@
         "slug": "capture-of-funaokayama-castle-1468",
         "lat": 35.039,
         "long": 135.741722,
-        "description_long": "In 1468, Hosokawa Katsumoto's eastern forces seized the western position at Funaokayama in northern Kyōto while its defenders were away. The marker uses the approximate hilltop location.",
+        "description_long": "In 1468, Hosokawa Katsumoto's eastern forces seized the western position at Funaokayama in northern Kyōto while its defenders were away.\n\nThe marker uses the approximate hilltop location.",
         "founded": null,
         "size": 2,
         "node_type_id": 4
@@ -1336,7 +1336,7 @@
         "slug": "horinji-bridge-campaign-1468",
         "lat": 35.010236,
         "long": 135.676975,
-        "description_long": "In 1468, western forces blocked troops advancing from Tanba toward Kyōto, and the Hosokawa retainer Noda Yasutada moved out to the bridgehead near Hōrin-ji to support them. The temple is an approximate landmark, not a surveyed combat position.",
+        "description_long": "In 1468, western forces blocked troops advancing from Tanba toward Kyōto, and the Hosokawa retainer Noda Yasutada moved out to the bridgehead near Hōrin-ji to support them.\n\nThe temple is an approximate landmark, not a surveyed combat position.",
         "founded": null,
         "size": 2,
         "node_type_id": 4
@@ -1347,7 +1347,7 @@
         "slug": "second-siege-of-kannonji-castle-1468",
         "lat": 35.145444,
         "long": 136.162931,
-        "description_long": "Later in 1468, Rokkaku Masataka and Kyōgoku Mochikiyo attacked Kannonji Castle again; its defending commander Yamanouchi Masatsuna withdrew and the castle burned. The marker represents the castle area.",
+        "description_long": "Later in 1468, Rokkaku Masataka and Kyōgoku Mochikiyo attacked Kannonji Castle again; its defending commander Yamanouchi Masatsuna withdrew and the castle burned.\n\nThe marker represents the castle area.",
         "founded": null,
         "size": 3,
         "node_type_id": 4
@@ -1358,7 +1358,7 @@
         "slug": "attack-on-shiba-yakushido-1469",
         "lat": 35.029,
         "long": 135.7515,
-        "description_long": "In 1469, eastern troops and warriors from Nishioka attacked Shiba Yakushidō and advanced toward Yamana Sōzen's headquarters in Kyōto. The marker approximates the temple's former area near Kamidachiuri and Horikawa, not its later site.",
+        "description_long": "In 1469, eastern troops and warriors from Nishioka attacked Shiba Yakushidō and advanced toward Yamana Sōzen's headquarters in Kyōto.\n\nThe marker approximates the temple's former area near Kamidachiuri and Horikawa, not its later site.",
         "founded": null,
         "size": 2,
         "node_type_id": 4
@@ -1369,7 +1369,7 @@
         "slug": "battle-of-nishioka-1469",
         "lat": 34.94861,
         "long": 135.69833,
-        "description_long": "In 1469, Hatakeyama Yoshinari's western forces defeated eastern-aligned local warriors in the Nishioka area of Otokuni, southwest of Kyōto. The marker uses modern Mukō as a regional approximation, not the precise battlefield.",
+        "description_long": "In 1469, Hatakeyama Yoshinari's western forces defeated eastern-aligned local warriors in the Nishioka area of Otokuni, southwest of Kyōto.\n\nThe marker uses modern Mukō as a regional approximation, not the precise battlefield.",
         "founded": null,
         "size": 3,
         "node_type_id": 4
@@ -1380,7 +1380,7 @@
         "slug": "siege-of-wakae-castle-1470",
         "lat": 34.654472,
         "long": 135.603889,
-        "description_long": "In 1470, Hatakeyama Yoshinari and his allies besieged Wakae Castle in Kawachi but failed to take it and withdrew. The marker represents the castle site.",
+        "description_long": "In 1470, Hatakeyama Yoshinari and his allies besieged Wakae Castle in Kawachi but failed to take it and withdrew.\n\nThe marker represents the castle site.",
         "founded": null,
         "size": 2,
         "node_type_id": 4
@@ -1391,7 +1391,7 @@
         "slug": "fighting-around-kizu-1470",
         "lat": 34.730661,
         "long": 135.833639,
-        "description_long": "In 1470, Ōuchi Masahiro advanced into southern Yamashiro and opposing forces fought around Kizu, on the route to Yamato. Kizu Castle served as a base for Yamato warriors; the marker uses the castle as a regional landmark, not a precise combat position.",
+        "description_long": "In 1470, Ōuchi Masahiro advanced into southern Yamashiro and opposing forces fought around Kizu, on the route to Yamato.\n\nKizu Castle served as a base for Yamato warriors; the marker uses the castle as a regional landmark, not a precise combat position.",
         "founded": null,
         "size": 2,
         "node_type_id": 4
@@ -1402,7 +1402,7 @@
         "slug": "capture-of-dakeyama-castle-1477",
         "lat": 34.465806,
         "long": 135.595444,
-        "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle in southern Kawachi during his campaign to retake the province. The marker represents the castle site, not the earlier siege of 1460–1463.",
+        "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle in southern Kawachi during his campaign to retake the province.\n\nThe marker represents the castle site, not the earlier siege of 1460–1463.",
         "founded": null,
         "size": 2,
         "node_type_id": 4
@@ -1413,7 +1413,7 @@
         "slug": "battle-of-wakae-castle-1477",
         "lat": 34.654472,
         "long": 135.603889,
-        "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from the forces of his rival Hatakeyama Masanaga, securing a major position in Kawachi near the end of the Ōnin War. The marker represents the castle site.",
+        "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from the forces of his rival Hatakeyama Masanaga, securing a major position in Kawachi near the end of the Ōnin War.\n\nThe marker represents the castle site.",
         "founded": null,
         "size": 4,
         "node_type_id": 4
@@ -1424,7 +1424,7 @@
         "slug": "attack-on-kizu-castle-1477",
         "lat": 34.730661,
         "long": 135.833639,
-        "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle on the southern Yamashiro route to Yamato; local defenders burned the castle as Yoshinari's allies gained ground. The marker represents the castle area.",
+        "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle on the southern Yamashiro route to Yamato; local defenders burned the castle as Yoshinari's allies gained ground.\n\nThe marker represents the castle area.",
         "founded": null,
         "size": 3,
         "node_type_id": 4
@@ -1435,7 +1435,7 @@
         "slug": "capture-of-dakeyama-castle-1471",
         "lat": 34.465806,
         "long": 135.595444,
-        "description_long": "In 1471, eastern forces captured Dakeyama Castle, one of the western coalition's few strongholds in Kawachi. The marker represents the approximate castle site, not the earlier siege of 1460–1463.",
+        "description_long": "In 1471, eastern forces captured Dakeyama Castle, one of the western coalition's few strongholds in Kawachi.\n\nThe marker represents the approximate castle site, not the earlier siege of 1460–1463.",
         "founded": null,
         "size": 2,
         "node_type_id": 4

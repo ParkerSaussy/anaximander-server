@@ -224,6 +224,7 @@ test('data3 settlements have separate nodes and the requested regional clan link
             assert.equal(node.founded, null, slug);
             assert.match(node.detail_url, /^https:\/\/(?:ja\.wikipedia\.org|www\.openstreetmap\.org)\//, slug);
             assert.doesNotMatch(`${node.description_long} ${instance.description_long}`, /\bdata\d*\.txt\b|the list's/i, slug);
+            assert.ok(instance.description_long.startsWith(`${node.description_long}\n\n`), slug);
             assert.deepEqual(
                 layerNodes.filter((link) => link.node_instance_id === instance.id)
                     .map((link) => link.layer_instance_id),
@@ -287,6 +288,8 @@ test('Ōnin War battles are dated and linked to their geographic layer', () => {
         assert.equal(instance.node_id, node.id, slug);
         assert.match(node.description_long, new RegExp(String(year)), slug);
         assert.match(instance.description_long, new RegExp(String(year)), slug);
+        assert.match(node.description_long, /\n\n/, slug);
+        assert.match(instance.description_long, /\n\nThe (?:Ashikaga|Isshiki|Hatakeyama) link is geographic/, slug);
         assert.match(instance.description_long, /geographic/, slug);
         if (year > 1467) {
             assert.match(instance.description_long, /1467 view is not filtered/, slug);

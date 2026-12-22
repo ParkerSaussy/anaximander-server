@@ -125,13 +125,14 @@ test('view instances are scoped to a context and retain layer-node links', async
   const contextId = '00000000-0000-0000-0000-000000000001';
   const viewId = '00000000-0000-0000-0000-000000000002';
   const otherContextId = '00000000-0000-0000-0000-000000000003';
-  const nodeA = { id: 'node-a', name: 'A', node_id: 'base-a' };
-  const nodeB = { id: 'node-b', name: 'B', node_id: 'base-b' };
+  const nodeA = { id: 'node-a', name: 'A', node_id: 'base-a', Node: { id: 'base-a', lat: 38, long: 137, size: 2 } };
+  const nodeB = { id: 'node-b', name: 'B', node_id: 'base-b', Node: null };
+  const baseLayer = { id: 'base-layer', geojson: { type: 'FeatureCollection', features: [] } };
   let queries = [];
   let layers = [
-    { id: 'layer-a', view_id: viewId, color: '#123456', NodeInstances: [nodeA, nodeB] },
-    { id: 'layer-b', view_id: viewId, NodeInstances: [nodeA] },
-    { id: 'layer-empty', view_id: viewId, NodeInstances: [] },
+    { id: 'layer-a', view_id: viewId, color: '#123456', Layer: baseLayer, NodeInstances: [nodeA, nodeB] },
+    { id: 'layer-b', view_id: viewId, Layer: null, NodeInstances: [nodeA] },
+    { id: 'layer-empty', view_id: viewId, Layer: null, NodeInstances: [] },
   ];
   const viewModel = {
     findOne: async (query) => {
@@ -152,11 +153,14 @@ test('view instances are scoped to a context and retain layer-node links', async
   assert.equal(response.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await response.json(), {
     layer_instances: [
-      { id: 'layer-a', view_id: viewId, color: '#123456', node_instance_ids: ['node-a', 'node-b'] },
-      { id: 'layer-b', view_id: viewId, node_instance_ids: ['node-a'] },
-      { id: 'layer-empty', view_id: viewId, node_instance_ids: [] },
+      { id: 'layer-a', view_id: viewId, color: '#123456', layer: baseLayer, node_instance_ids: ['node-a', 'node-b'] },
+      { id: 'layer-b', view_id: viewId, layer: null, node_instance_ids: ['node-a'] },
+      { id: 'layer-empty', view_id: viewId, layer: null, node_instance_ids: [] },
     ],
-    node_instances: [nodeA, nodeB],
+    node_instances: [
+      { id: 'node-a', name: 'A', node_id: 'base-a', node: nodeA.Node },
+      { id: 'node-b', name: 'B', node_id: 'base-b', node: null },
+    ],
   });
   assert.deepEqual(queries[0], {
     attributes: ['id'],
@@ -164,7 +168,10 @@ test('view instances are scoped to a context and retain layer-node links', async
     include: [{
       association: 'LayerInstances',
       required: false,
-      include: [{ association: 'NodeInstances', required: false, through: { attributes: [] } }],
+      include: [
+        { association: 'Layer', required: false },
+        { association: 'NodeInstances', required: false, through: { attributes: [] }, include: [{ association: 'Node', required: false }] },
+      ],
     }],
   });
 

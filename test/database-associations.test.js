@@ -3,6 +3,8 @@ const test = require('node:test');
 const { Sequelize } = require('sequelize');
 const Database = require('../lib/database/DB');
 const defineTables = require('../lib/database/tables');
+const { setDatabase } = require('../server/db');
+const { getViewInstances } = require('../server/services/views');
 
 test('table registry defines models on the supplied Sequelize instance', async () => {
   const first = new Sequelize('postgres://localhost/test', { logging: false });
@@ -52,6 +54,27 @@ test('registers model associations before database initialization', async (t) =>
     assert.equal(attributes.node_instance_id.primaryKey, true);
     assert.equal(db.models.Layer.associations.NodeInstances, undefined);
     assert.equal(db.sequelize.models.LayerNodeInstance, undefined);
+  } finally {
+    await db.close();
+  }
+});
+
+test('view instance query resolves nested base layer and node associations', async (t) => {
+  t.mock.method(Database.prototype, 'initialize', async () => {});
+  const db = new Database('postgres://localhost/test');
+  try {
+    await db.ready;
+    setDatabase(db);
+    t.mock.method(db.models.View, 'findOne', async (options) => {
+      db.models.View._conformIncludes(options, db.models.View);
+      db.models.View._validateIncludedElements(options);
+      const layerIncludes = options.include[0].include;
+      assert.equal(layerIncludes.find((item) => item.as === 'Layer').model, db.models.Layer);
+      const nodes = layerIncludes.find((item) => item.as === 'NodeInstances');
+      assert.equal(nodes.include.find((item) => item.as === 'Node').model, db.models.Node);
+      return null;
+    });
+    assert.equal(await getViewInstances('context', 'view'), null);
   } finally {
     await db.close();
   }

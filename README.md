@@ -9,9 +9,9 @@ city markers, and boundary drawing.
 The backend is in an early stage. It defines a PostgreSQL data model and a
 small Express server with read-only context discovery and view instances; it does **not** yet
 provide historical-data editing endpoints.
-The client currently uses bundled data and exports drawn boundaries to files,
-rather than persisting them through this server. S3 and EC2 SDK clients are
-installed, but are not yet integrated into the app's routes.
+The client loads historical data from view instances and exports drawn
+boundaries to files rather than persisting them through this server. S3 and EC2
+SDK clients are installed, but are not yet integrated into the app's routes.
 
 ## Stack and layout
 
@@ -124,7 +124,8 @@ request parsing is enabled, but there are no authentication handlers yet.
 Context discovery includes contexts without views and returns only the ID, name,
 and index for each associated view; it does not include other association data.
 View instance discovery returns layer instances and their linked node instances,
-not base nodes or layers. Nodes without a layer-instance link are not included.
+including their base layers and nodes when present. Nodes without a
+layer-instance link are not included.
 See the [endpoint map](./docs/ENDPOINT_MAP.md) for the response fields.
 
 ### Adding an endpoint

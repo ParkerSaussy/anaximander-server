@@ -68,7 +68,7 @@ test('contexts endpoint returns context fields and associated view summaries', a
           description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
           createdAt: timestamp, updatedAt: timestamp, context_type_id: 'private-association',
           Views: [
-            { id: 'view-1', name: 'First', index: 0, timeframe: '1467 AD', slug: 'not-returned' },
+            { id: 'view-1', name: 'First', index: 0, timeframe: '1467 CE', slug: 'not-returned' },
             { id: 'view-2', name: 'Second', index: null, timeframe: null, layers: [] },
           ],
         }),
@@ -96,7 +96,7 @@ test('contexts endpoint returns context fields and associated view summaries', a
         description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
         createdAt: timestamp, updatedAt: timestamp,
         views: [
-          { id: 'view-1', name: 'First', index: 0, timeframe: '1467 AD' },
+          { id: 'view-1', name: 'First', index: 0, timeframe: '1467 CE' },
           { id: 'view-2', name: 'Second', index: null, timeframe: null },
         ],
       },

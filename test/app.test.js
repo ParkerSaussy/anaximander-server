@@ -68,8 +68,8 @@ test('contexts endpoint returns context fields and associated view summaries', a
           description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
           createdAt: timestamp, updatedAt: timestamp, context_type_id: 'private-association',
           Views: [
-            { id: 'view-1', name: 'First', index: 0, slug: 'not-returned' },
-            { id: 'view-2', name: 'Second', index: null, layers: [] },
+            { id: 'view-1', name: 'First', index: 0, timeframe: '1467 AD', slug: 'not-returned' },
+            { id: 'view-2', name: 'Second', index: null, timeframe: null, layers: [] },
           ],
         }),
         makeContext({
@@ -95,7 +95,10 @@ test('contexts endpoint returns context fields and associated view summaries', a
         id: 'context-1', name: 'Japan', slug: 'japan', time_range: '1467',
         description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
         createdAt: timestamp, updatedAt: timestamp,
-        views: [{ id: 'view-1', name: 'First', index: 0 }, { id: 'view-2', name: 'Second', index: null }],
+        views: [
+          { id: 'view-1', name: 'First', index: 0, timeframe: '1467 AD' },
+          { id: 'view-2', name: 'Second', index: null, timeframe: null },
+        ],
       },
       {
         id: 'context-2', name: 'Empty', slug: 'empty', time_range: null,
@@ -104,7 +107,7 @@ test('contexts endpoint returns context fields and associated view summaries', a
       },
     ],
   });
-  assert.deepEqual(options.include, [{ association: 'Views', attributes: ['id', 'name', 'index'], required: false }]);
+  assert.deepEqual(options.include, [{ association: 'Views', attributes: ['id', 'name', 'index', 'timeframe'], required: false }]);
   assert.ok(!options.attributes.includes('context_type_id'));
 
   contextModel.findAll = async () => [];

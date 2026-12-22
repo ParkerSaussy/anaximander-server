@@ -17,6 +17,8 @@ contract.
   and relevant relationships. Do not treat a placeholder as an implemented route.
 - **Identifiers:** the database models use UUIDs; the numeric IDs in seed files
   are reference IDs, not database UUIDs.
+- **CORS:** all routes temporarily allow any origin without credentials.
+  Browser preflight requests receive allowed methods and requested headers.
 
 ---
 
@@ -27,7 +29,7 @@ Drives: basic service checks and testing a browser request.
 |---|---|---|---|---|
 | GET | `/` | Public | — → `Anaximander server is running` | Plain-text service message. |
 | GET | `/health` | Public | — → `{ "status": "ok" }` | HTTP response only; not a continuous database health check. |
-| GET | `/api/test` | Public | — → `{ "status": "ok", "message": "Hello from Anaximander server" }` | Static JSON; permits cross-origin requests with `Access-Control-Allow-Origin: *`. |
+| GET | `/api/test` | Public | — → `{ "status": "ok", "message": "Hello from Anaximander server" }` | Static JSON. |
 
 ---
 

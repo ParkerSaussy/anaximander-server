@@ -34,12 +34,24 @@ test('registers endpoint definitions with ordered middleware and JSON parsing', 
     t.after(() => new Promise((resolve, reject) => server.close((err) => err ? reject(err) : resolve())));
     await new Promise((resolve) => server.once('listening', resolve));
     const url = `http://127.0.0.1:${server.address().port}/items`;
+    const preflight = await fetch(url, {
+        method: 'OPTIONS',
+        headers: {
+            Origin: 'http://localhost:5173',
+            'Access-Control-Request-Method': 'POST',
+            'Access-Control-Request-Headers': 'content-type',
+        },
+    });
+    assert.equal(preflight.status, 204);
+    assert.ok(preflight.headers.get('access-control-allow-methods').split(', ').includes('POST'));
+    assert.equal(preflight.headers.get('access-control-allow-headers'), 'content-type');
     const response = await fetch(url, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        headers: { 'Content-Type': 'application/json', Origin: 'http://localhost:5173' },
         body: JSON.stringify({ name: 'Kyoto' }),
     });
     assert.equal(response.status, 200);
+    assert.equal(response.headers.get('access-control-allow-origin'), '*');
     assert.deepEqual(await response.json(), {
         steps: ['first', 'second'],
         body: { name: 'Kyoto' },

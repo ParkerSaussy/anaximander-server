@@ -12,7 +12,6 @@ const health = createEndpoint('get', '/health', (req, res) => {
 });
 
 const test = createEndpoint('get', '/api/test', (req, res) => {
-    res.set('Access-Control-Allow-Origin', '*');
     res.json({ ...getServiceStatus(), message: 'Hello from Anaximander server' });
 });
 

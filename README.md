@@ -136,7 +136,7 @@ Define endpoints in [server/endpoints/](./server/endpoints/) with
 with `method`, `route`, an array of `middlewares`, and a handler named
 `process`. Registration is explicit: the app mounts the exported definitions
 after global middleware. Paths are not automatically prefixed, and no
-authentication or additional CORS policy is implied. Shared operations belong
+authentication is implied. Shared operations belong
 in [server/services/](./server/services/); database-backed handlers can use
 `getDatabase()` from [server/db.js](./server/db.js) after startup.
 
@@ -155,11 +155,13 @@ fetch('http://localhost:3000/api/test')
   .catch(console.error);
 ```
 
-The test route is public and permits cross-origin, credential-free GET requests
-from any origin; this CORS policy does not apply to other routes. It returns
-static JSON and does not query the database, although server startup still
-requires the database. For a deployed frontend, use an HTTPS backend URL if
-the frontend uses HTTPS; browsers block mixed-content HTTP requests.
+All routes temporarily permit credential-free cross-origin requests from any
+origin, including preflight requests. This does not support cross-origin
+cookies or other credentialed requests. Restrict allowed origins when the
+frontend and API deployment is finalized. The test route returns static JSON
+and does not query the database, although server startup still requires the
+database. For a deployed frontend, use an HTTPS backend URL if the frontend
+uses HTTPS; browsers block mixed-content HTTP requests.
 
 ## Database and migrations
 

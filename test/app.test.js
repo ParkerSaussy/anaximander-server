@@ -3,7 +3,7 @@ const test = require('node:test');
 const app = require('../app');
 const { setDatabase } = require('../server/db');
 
-test('test endpoint can be read by a browser on another origin', async (t) => {
+test('all endpoints permit cross-origin requests and preflights', async (t) => {
   const server = app.listen(0, '127.0.0.1');
   t.after(() => new Promise((resolve, reject) => server.close((err) => err ? reject(err) : resolve())));
   await new Promise((resolve) => server.once('listening', resolve));
@@ -23,11 +23,36 @@ test('test endpoint can be read by a browser on another origin', async (t) => {
     headers: { Origin: 'http://localhost:5173' },
   });
   assert.equal(health.status, 200);
-  assert.equal(health.headers.get('access-control-allow-origin'), null);
+  assert.equal(health.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await health.json(), { status: 'ok' });
 
-  const root = await fetch(base);
+  const root = await fetch(base, { headers: { Origin: 'https://other.example' } });
+  assert.equal(root.headers.get('access-control-allow-origin'), '*');
   assert.equal(await root.text(), 'Anaximander server is running');
+
+  const preflight = await fetch(`${base}/api/contexts`, {
+    method: 'OPTIONS',
+    headers: {
+      Origin: 'http://localhost:5173',
+      'Access-Control-Request-Method': 'GET',
+      'Access-Control-Request-Headers': 'authorization,content-type',
+    },
+  });
+  assert.equal(preflight.status, 204);
+  assert.equal(preflight.headers.get('access-control-allow-origin'), '*');
+  assert.ok(preflight.headers.get('access-control-allow-methods').split(', ').includes('GET'));
+  assert.equal(preflight.headers.get('access-control-allow-headers'), 'authorization,content-type');
+  assert.match(preflight.headers.get('vary'), /Access-Control-Request-Headers/i);
+  assert.equal(preflight.headers.get('access-control-allow-credentials'), null);
+  assert.equal(await preflight.text(), '');
+
+  const options = await fetch(`${base}/api/test`, { method: 'OPTIONS' });
+  assert.equal(options.status, 200);
+  assert.match(options.headers.get('allow'), /GET/);
+
+  const notFound = await fetch(`${base}/not-found`, { headers: { Origin: 'https://other.example' } });
+  assert.equal(notFound.status, 404);
+  assert.equal(notFound.headers.get('access-control-allow-origin'), '*');
 });
 
 test('contexts endpoint returns context fields and associated view summaries', async (t) => {
@@ -63,7 +88,7 @@ test('contexts endpoint returns context fields and associated view summaries', a
 
   const response = await fetch(url, { headers: { Origin: 'http://localhost:5173' } });
   assert.equal(response.status, 200);
-  assert.equal(response.headers.get('access-control-allow-origin'), null);
+  assert.equal(response.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await response.json(), {
     contexts: [
       {
@@ -88,8 +113,9 @@ test('contexts endpoint returns context fields and associated view summaries', a
   const failure = new Error('database connection failure');
   contextModel.findAll = async () => { throw failure; };
   const log = t.mock.method(console, 'error', () => {});
-  const errorResponse = await fetch(url);
+  const errorResponse = await fetch(url, { headers: { Origin: 'http://localhost:5173' } });
   assert.equal(errorResponse.status, 500);
+  assert.equal(errorResponse.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await errorResponse.json(), { error: 'Failed to load contexts' });
   assert.equal(log.mock.calls.length, 1);
   assert.equal(log.mock.calls[0].arguments[1], failure);
@@ -121,8 +147,9 @@ test('view instances are scoped to a context and retain layer-node links', async
   const base = `http://127.0.0.1:${server.address().port}/api/contexts`;
   const url = `${base}/${contextId}/views/${viewId}/instances`;
 
-  const response = await fetch(url);
+  const response = await fetch(url, { headers: { Origin: 'http://localhost:5173' } });
   assert.equal(response.status, 200);
+  assert.equal(response.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await response.json(), {
     layer_instances: [
       { id: 'layer-a', view_id: viewId, node_instance_ids: ['node-a', 'node-b'] },

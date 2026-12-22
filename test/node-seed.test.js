@@ -183,6 +183,72 @@ test('data2 links use 1467 clan associations rather than later or uncertain ones
     }
 });
 
+test('data3 settlements have separate nodes and the requested regional clan links', () => {
+    const groups = {
+        'ando-clan': ['tsuchizaki-minato', 'noshiro-dewa'],
+        'mogami-clan': ['yamagata-dewa', 'sakata-dewa', 'tendo-dewa'],
+        'namioka-clan': ['namioka-mutsu', 'aburakawa-mutsu'],
+        'nanbu-clan': ['sannohe-mutsu', 'hachinohe-mutsu', 'tono-mutsu'],
+        'ochi-clan': ['takatori-yamato', 'yagi-yamato', 'imai-yamato'],
+        'satomi-clan': ['tateyama-awa', 'hojo-awa', 'katsuyama-awa', 'amatsu-awa', 'kominato-awa'],
+        'utsunomiya-clan': ['utsunomiya-shimotsuke', 'tochigi-shimotsuke', 'moka-shimotsuke'],
+        'ashina-clan': ['kurokawa-aizu', 'kitakata-aizu', 'tajima-aizu'],
+        'imagawa-clan': ['ejiri-suruga', 'shimizu-suruga', 'fujieda-suruga', 'shimada-suruga'],
+        'isshiki-clan': ['tanabe-tango', 'kira-mikawa', 'nishio-mikawa'],
+        'kikuchi-clan': ['waifu-higo', 'takase-higo'],
+        'kono-clan': ['dogo-iyo', 'imabari-iyo', 'mitsuhama-iyo'],
+        'kyogoku-clan': ['imahama-omi', 'samegai-omi', 'kashiwabara-omi', 'hirose-izumo', 'yasugi-izumo', 'takayama-hida'],
+        'ouchi-clan': ['hofu-suo', 'mitajiri-suo'],
+        'satake-clan': ['ota-hitachi', 'mito-hitachi', 'nakaminato-hitachi', 'kashima-hitachi'],
+        'shoni-clan': ['saga-hizen', 'karatsu-hizen'],
+        'date-clan': ['yanagawa-mutsu', 'fukushima-mutsu', 'yonezawa-dewa', 'shiroishi-mutsu'],
+        'ogasawara-clan': ['fukashi-shinano', 'iida-shinano', 'zenkoji-shinano'],
+        'otomo-clan': ['hita-bungo', 'kurume-chikugo'],
+        'shimazu-clan': ['bonotsu-satsuma', 'sendai-satsuma', 'miyakonojo-hyuga', 'aburatsu-hyuga'],
+        'takeda-clan': ['kofu-kai', 'yoshida-kai', 'obama-wakasa', 'gion-aki', 'kabe-aki'],
+        'toki-clan': ['inokuchi-mino', 'ogaki-mino', 'kano-mino'],
+    };
+    const nodeBySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
+    const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance]));
+    const layerBySlug = Object.fromEntries(layerInstances.map((layer) => [layer.slug, layer.id]));
+    const settlementType = types.find((type) => type.slug === 'town-city-settlement').id;
+
+    for (const [clan, slugs] of Object.entries(groups)) {
+        assert.ok(layerBySlug[clan], clan);
+        for (const slug of slugs) {
+            const node = nodeBySlug[slug];
+            const instance = instanceBySlug[slug];
+            assert.ok(node && instance, `missing settlement ${slug}`);
+            assert.equal(node.node_type_id, settlementType, slug);
+            assert.equal(instance.node_id, node.id, slug);
+            assert.equal(node.founded, null, slug);
+            assert.match(node.detail_url, /^https:\/\/(?:ja\.wikipedia\.org|www\.openstreetmap\.org)\//, slug);
+            assert.match(instance.description_long, /regional grouping.*does not establish direct control in 1467/, slug);
+            assert.deepEqual(
+                layerNodes.filter((link) => link.node_instance_id === instance.id)
+                    .map((link) => link.layer_instance_id),
+                [layerBySlug[clan]],
+                slug
+            );
+        }
+    }
+
+    for (const [settlement, castle] of [
+        ['yamagata-dewa', 'yamagata-castle'],
+        ['namioka-mutsu', 'namioka-castle'],
+        ['kurokawa-aizu', 'kurokawa-castle'],
+        ['waifu-higo', 'waifu-castle'],
+        ['miyakonojo-hyuga', 'miyakonojo-castle-hyuga'],
+    ]) {
+        assert.notEqual(nodeBySlug[settlement].id, nodeBySlug[castle].id, settlement);
+    }
+    assert.match(nodeBySlug['imai-yamato'].description_long, /16th century/);
+    assert.match(nodeBySlug['kofu-kai'].description_long, /1519/);
+    assert.match(nodeBySlug['yoshida-kai'].description_long, /Yōkaichiba.*not been verified/);
+    assert.ok(!instanceBySlug['yoshida-kai'].alternate_spellings.includes('Yōkaichiba'));
+    assert.match(nodeBySlug['tochigi-shimotsuke'].description_long, /not the archaeological capital site/);
+});
+
 test('Ōnin War battles are dated and linked to their geographic layer', () => {
     const nodeBySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
     const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance]));

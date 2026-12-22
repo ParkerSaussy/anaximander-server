@@ -208,10 +208,10 @@ identification. Ayabe's identification is uncertain and noted in its record.
 The [layer–node join seeds](./seed-data/layer-instance-node-instance.json)
 associate node instances with clan layer instances for the 1467 view. They
 include some nominal provincial or deputy relationships, not just direct
-control; the Ashikaga links include rival Koga and Horikoshi branches. Later
-sites and associations whose 1467 status is disputed or unverified are left
-unlinked, apart from the geographically grouped battles described below. These
-numeric references also require UUID mapping on import.
+control; the Ashikaga links include rival Koga and Horikoshi branches. The
+data2 sites with later or uncertain 1467 associations are left unlinked;
+the battles and data3 settlements described below use different grouping
+criteria. These numeric references also require UUID mapping on import.
 
 The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
 links use the approximate 1467 polygon containing each marker, **not**
@@ -252,6 +252,20 @@ Kumamoto, Kazahaya, Kashiwabara, Jōheiji, Mito, Dazaifu, Tateyama (Yonezawa),
 Izumi, Isawa Yakata, and Ōkuwa. Existing Sannohe, Nochiseyama, Uchi,
 Katsuyama (Nagato), Ayabe (Hizen), and Inabayama also remain unlinked. Some are
 known to be later; the others lack a sufficiently certain 1467 association.
+
+For [data3.txt](./data3.txt), newly added settlements are linked to the clan
+groups supplied in that list. These links indicate regional associations, not
+verified direct control in 1467. Coordinates generally use modern city centers,
+stations, temples, or other landmarks as proxies, not surveyed medieval town
+centers; descriptions identify the reference point. The linked source pages
+identify those geographic references and do not necessarily establish medieval
+control or settlement dates. Some settlements or later urban forms have
+uncertain dates, and the 1467 view does not filter them out. In particular,
+Kōfu's development as a Takeda seat followed the 1519 move, and Imai's
+fortified temple-town development was later. The list's identification of
+Yōkaichiba with Yoshida has not been verified; the Yoshida marker uses modern
+Fujiyoshida and does not treat Yōkaichiba as an alias. Existing settlements
+from the list and their prior associations remain unchanged.
 
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating

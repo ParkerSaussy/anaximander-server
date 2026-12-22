@@ -188,6 +188,10 @@ cause an error and rollback rather than overwriting data. Records not mentioned
 in the seeds are left untouched. The seed command reads `.env` directly, not
 AWS Secrets Manager or conflicting process environment values.
 
+The 1467 layer-instance GeoJSON mirrors the client repository's clan maps.
+These approximate boundaries were traced from an online map image whose
+source and license are unidentified; review their rights before redistribution.
+
 Node coordinates marked approximate identify an area rather than a surveyed
 site. Some nodes are later than 1467 or have uncertain dates; descriptions
 flag these cases, but the schema does not automatically filter nodes by date.

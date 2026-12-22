@@ -209,9 +209,9 @@ The [layer–node join seeds](./seed-data/layer-instance-node-instance.json)
 associate node instances with clan layer instances for the 1467 view. They
 include some nominal provincial or deputy relationships, not just direct
 control; the Ashikaga links include rival Koga and Horikoshi branches. The
-data2 sites with later or uncertain 1467 associations are left unlinked;
-the battles and data3 settlements described below use different grouping
-criteria. These numeric references also require UUID mapping on import.
+data2 sites with later or uncertain 1467 associations are generally left
+unlinked; the battles and data3/data4 sites described below use different
+grouping criteria. These numeric references also require UUID mapping on import.
 
 The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
 links use the approximate 1467 polygon containing each marker, **not**
@@ -246,7 +246,7 @@ can be checked against the [Hiyama historic-site listing](https://kunishitei.bun
 and [Isawa Yakata](https://ja.wikipedia.org/wiki/石和館).
 
 New sites from that list without a 1467 link are Minato, Ōdate and Chausudate
-(Hiyama), Tosaminato, Kaminoyama, Namioka, Noheji, Takatori, Shirahama,
+(Hiyama), Tosaminato, Kaminoyama, Noheji, Takatori, Shirahama,
 Inamura, Okamoto, Mukaihaguroyama, Mochibune, Isshiki (Mikawa), Kumanoshō,
 Kumamoto, Kazahaya, Kashiwabara, Jōheiji, Mito, Dazaifu, Tateyama (Yonezawa),
 Izumi, Isawa Yakata, and Ōkuwa. Existing Sannohe, Nochiseyama, Uchi,
@@ -273,6 +273,21 @@ fortified temple-town development was later. The list's identification of
 Yōkaichiba with Yoshida has not been verified; the Yoshida marker uses modern
 Fujiyoshida and does not treat Yōkaichiba as an alias. Existing settlements
 from the list and their prior associations remain unchanged.
+
+For [data4.txt](./data4.txt), Namioka Castle and settlement and Aburakawa
+reuse existing records; Ōhama is the historic port area of Aburakawa, not a
+separate node. The Namioka Castle link and new Ushirogata, Kichinai, and
+Kawahara Gosho links indicate historical or possible regional associations,
+not established control or occupation in 1467. Kawahara Gosho represents a
+presumed aristocratic residence, not a separately verified imperial palace.
+Kichinai uses a modern district coordinate and Kawahara an estimated site
+coordinate; both site identifications are uncertain. The Namioka boundary
+does not contain these markers, and the 1467 view is not date-filtered.
+Sources include [Aomori City's castle overview](https://www.city.aomori.aomori.jp/bunka_sports_kankou/bunka_geijutsu/1005024/1005084/1005085/1005098/1005099.html),
+the city's descriptions of [Kichinai-date](https://www.library.city.aomori.aomori.jp/aomoricity_history/joukanmap/j31.html)
+and [Kawahara-date](https://www.library.city.aomori.aomori.jp/aomoricity_history/joukanmap/j29.html),
+an [estimated Kawahara coordinate](https://japancastlemap.com/castle/331249/),
+and [Hirosaki's history of northern trade](https://adeac.jp/hirosaki-lib/texthtml/d100010/mp000020-100010/ht030520).
 
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating

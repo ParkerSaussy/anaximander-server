@@ -736,7 +736,7 @@
             "Namioka Gosho",
             "Namioka-jō"
         ],
-        "description_long": "The Namioka association is clear, but the precise construction date relative to 1467 remains uncertain."
+        "description_long": "The fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates its construction to the 1460s, but its precise status in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. The castle fell to Ōura Tamenobu in 1578.\n\nThe Namioka link reflects the castle's historical association, not proof it had been built by 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 79,
@@ -1368,7 +1368,7 @@
         "alternate_spellings": [
             "Namioka (Mutsu)"
         ],
-        "description_long": "A settlement area in the Tsugaru region associated with the Namioka Kitabatake, distinct from Namioka Castle. Coordinates mark the former town center; the date of the castle-town development is uncertain.\n\nThe Namioka Kitabatake maintained a fortified residence here; their stronghold fell to Ōura Tamenobu in 1578.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
+        "description_long": "The Namioka settlement area in the Tsugaru region, associated with the Namioka Kitabatake and distinct from their fortified residence at Namioka Castle. Coordinates mark the former town center, not a surveyed medieval town center.\n\nThe castle served as a political and cultural center, but the development and layout of the surrounding settlement in 1467 remain uncertain.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 138,
@@ -1376,9 +1376,11 @@
         "name": "Aburakawa",
         "slug": "aburakawa-mutsu",
         "alternate_spellings": [
-            "Aburakawa (Mutsu)"
+            "Aburakawa (Mutsu)",
+            "Ōhama",
+            "Ohama"
         ],
-        "description_long": "A coastal settlement on Mutsu Bay north of present-day Aomori. Coordinates use the modern Aburakawa station area as a proxy for the wider port district.\n\nIts position on Mutsu Bay connected the Tsugaru district with sea routes to other parts of northern Japan. Local authority in 1467 is uncertain.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
+        "description_long": "A coastal settlement on Mutsu Bay north of present-day Aomori, associated with the historic Ōhama port area. Coordinates use the modern Aburakawa station area as a proxy for the wider district.\n\nŌhama participated in northern maritime exchange and is described as an outer port of the Namioka domain; local authority in 1467 is uncertain.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 139,
@@ -2051,5 +2053,36 @@
             "Kanō (Mino)"
         ],
         "description_long": "A settlement area south of Inokuchi in Mino. Coordinates mark the later Kanō post-station district; its formal Nakasendō status is later than 1467.\n\nKanō lay south of Inokuchi; its formal role as a Nakasendō post station belongs to the later Edo period."
+    },
+    {
+        "id": 203,
+        "node_id": 203,
+        "name": "Ushirogata",
+        "slug": "ushirogata-mutsu",
+        "alternate_spellings": [
+            "Noda-Tamagawa"
+        ],
+        "description_long": "A coastal district on Mutsu Bay north of Aburakawa. The coordinates mark modern Ushirogata, an approximate reference for the historical Noda-Tamagawa landing.\n\nA later chronicle records a Namioka grant of the landing to the Kakizaki in 1560; it does not establish Namioka control there in 1467.\n\nThe Namioka link reflects that later association rather than verified control in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
+    },
+    {
+        "id": 204,
+        "node_id": 204,
+        "name": "Kichinai",
+        "slug": "kichinai-mutsu",
+        "alternate_spellings": [
+            "Kichinai (Mutsu)"
+        ],
+        "description_long": "A district south of Namioka associated with the site traditionally called Kichinai-date. Coordinates mark the modern district, not the unverified extent of the historic residence.\n\nCeramics found nearby are thought to date from the 14th to 15th centuries. The Kitabatake may have stayed here before establishing themselves at Namioka, but the site has not been investigated and that association remains uncertain.\n\nThe Namioka link reflects this possible regional association, not verified control in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
+    },
+    {
+        "id": 205,
+        "node_id": 205,
+        "name": "Kawahara Gosho",
+        "slug": "kawahara-gosho",
+        "alternate_spellings": [
+            "Kawahara-date",
+            "Kawara Gosho"
+        ],
+        "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.\n\nThe Namioka link reflects the branches' historical relationship, not proof of this residence in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     }
 ]

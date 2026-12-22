@@ -174,13 +174,47 @@ test('data2 links use 1467 clan associations rather than later or uncertain ones
         assert.ok(linked(clan, site), `${clan}: ${site}`);
     }
     for (const slug of [
-        'kaminoyama-castle', 'namioka-castle', 'inamura-castle-awa',
+        'kaminoyama-castle', 'inamura-castle-awa',
         'mukaihaguroyama-castle', 'mochibune-castle', 'joheiji-yakata-omi',
         'isawa-yakata-kai', 'mito-castle', 'ayabe-castle-hizen',
     ]) {
         assert.ok(instanceBySlug[slug], `missing site ${slug}`);
         assert.ok(!layerNodes.some((link) => link.node_instance_id === instanceBySlug[slug]), slug);
     }
+});
+
+test('data4 Namioka sites reuse existing records and qualify uncertain associations', () => {
+    const nodeBySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
+    const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance]));
+    const namioka = layerInstances.find((layer) => layer.slug === 'namioka-clan');
+    const typeBySlug = Object.fromEntries(types.map((type) => [type.slug, type.id]));
+    for (const [slug, type] of [
+        ['namioka-castle', 'fortification'],
+        ['namioka-mutsu', 'town-city-settlement'],
+        ['aburakawa-mutsu', 'town-city-settlement'],
+        ['ushirogata-mutsu', 'town-city-settlement'],
+        ['kichinai-mutsu', 'town-city-settlement'],
+        ['kawahara-gosho', 'palace'],
+    ]) {
+        const node = nodeBySlug[slug];
+        const instance = instanceBySlug[slug];
+        assert.ok(node && instance, slug);
+        assert.equal(node.node_type_id, typeBySlug[type], slug);
+        assert.equal(instance.node_id, node.id, slug);
+        assert.ok(instance.description_long.startsWith(`${node.description_long}\n\n`), slug);
+        assert.match(instance.description_long, /outside the clan's mapped territory/, slug);
+        assert.deepEqual(layerNodes.filter((link) => link.node_instance_id === instance.id)
+            .map((link) => link.layer_instance_id), [namioka.id], slug);
+    }
+
+    assert.ok(instanceBySlug['namioka-castle'].alternate_spellings.includes('Namioka Gosho'));
+    assert.ok(instanceBySlug['aburakawa-mutsu'].alternate_spellings.includes('Ōhama'));
+    assert.match(nodeBySlug['namioka-castle'].description_long, /1460s.*1467 is uncertain/);
+    assert.match(nodeBySlug['ushirogata-mutsu'].description_long, /1560.*1467/);
+    assert.match(nodeBySlug['kichinai-mutsu'].description_long, /modern district.*not the unverified/);
+    assert.match(nodeBySlug['kichinai-mutsu'].description_long, /association remains uncertain/);
+    assert.match(nodeBySlug['kawahara-gosho'].description_long, /status in 1467 are unknown/);
+    assert.match(nodeBySlug['kawahara-gosho'].description_long, /farther west.*1562/);
 });
 
 test('data3 settlements have separate nodes and the requested regional clan links', () => {

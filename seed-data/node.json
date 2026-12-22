@@ -852,7 +852,7 @@
         "slug": "namioka-castle",
         "lat": 40.71778,
         "long": 140.60472,
-        "description_long": "A multi-enclosure castle and residence of the Namioka Kitabatake in northern Mutsu, generally dated to the 1460s or the late 15th century.",
+        "description_long": "The fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates its construction to the 1460s, but its precise status in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. The castle fell to Ōura Tamenobu in 1578.",
         "founded": "15th century",
         "size": 1,
         "node_type_id": 3
@@ -1506,7 +1506,7 @@
         "slug": "namioka-mutsu",
         "lat": 40.7106,
         "long": 140.5906,
-        "description_long": "A settlement area in the Tsugaru region associated with the Namioka Kitabatake, distinct from Namioka Castle. Coordinates mark the former town center; the date of the castle-town development is uncertain.",
+        "description_long": "The Namioka settlement area in the Tsugaru region, associated with the Namioka Kitabatake and distinct from their fortified residence at Namioka Castle. Coordinates mark the former town center, not a surveyed medieval town center.\n\nThe castle served as a political and cultural center, but the development and layout of the surrounding settlement in 1467 remain uncertain.",
         "founded": null,
         "size": 1,
         "node_type_id": 1,
@@ -1518,7 +1518,7 @@
         "slug": "aburakawa-mutsu",
         "lat": 40.85703056,
         "long": 140.69044167,
-        "description_long": "A coastal settlement on Mutsu Bay north of present-day Aomori. Coordinates use the modern Aburakawa station area as a proxy for the wider port district.",
+        "description_long": "A coastal settlement on Mutsu Bay north of present-day Aomori, associated with the historic Ōhama port area. Coordinates use the modern Aburakawa station area as a proxy for the wider district.\n\nŌhama participated in northern maritime exchange and is described as an outer port of the Namioka domain; local authority in 1467 is uncertain.",
         "founded": null,
         "size": 1,
         "node_type_id": 1,
@@ -2291,5 +2291,41 @@
         "size": 1,
         "node_type_id": 1,
         "detail_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E7%B4%8D%E5%AE%BF"
+    },
+    {
+        "id": 203,
+        "name": "Ushirogata",
+        "slug": "ushirogata-mutsu",
+        "lat": 40.9400137,
+        "long": 140.6627338,
+        "description_long": "A coastal district on Mutsu Bay north of Aburakawa. The coordinates mark modern Ushirogata, an approximate reference for the historical Noda-Tamagawa landing.\n\nA later chronicle records a Namioka grant of the landing to the Kakizaki in 1560; it does not establish Namioka control there in 1467.",
+        "founded": null,
+        "size": 1,
+        "node_type_id": 1,
+        "detail_url": "https://adeac.jp/hirosaki-lib/texthtml/d100010/mp000020-100010/ht030520"
+    },
+    {
+        "id": 204,
+        "name": "Kichinai",
+        "slug": "kichinai-mutsu",
+        "lat": 40.69804,
+        "long": 140.612244,
+        "description_long": "A district south of Namioka associated with the site traditionally called Kichinai-date. Coordinates mark the modern district, not the unverified extent of the historic residence.\n\nCeramics found nearby are thought to date from the 14th to 15th centuries. The Kitabatake may have stayed here before establishing themselves at Namioka, but the site has not been investigated and that association remains uncertain.",
+        "founded": null,
+        "size": 1,
+        "node_type_id": 1,
+        "detail_url": "https://www.library.city.aomori.aomori.jp/aomoricity_history/joukanmap/j31.html"
+    },
+    {
+        "id": 205,
+        "name": "Kawahara Gosho",
+        "slug": "kawahara-gosho",
+        "lat": 40.71196,
+        "long": 140.59903,
+        "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.",
+        "founded": null,
+        "size": 1,
+        "node_type_id": 5,
+        "detail_url": "https://www.library.city.aomori.aomori.jp/aomoricity_history/joukanmap/j29.html"
     }
 ]

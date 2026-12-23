@@ -1,10 +1,14 @@
 'use strict';
 
 const { getDatabase } = require('../db');
+const { getOfflineSnapshot } = require('../offline');
 
-async function getViewInstances(contextId, viewId) {
-    const { View } = getDatabase().models;
+async function getViewInstances(contextId, viewId, db, transaction) {
+    const snapshot = getOfflineSnapshot();
+    if (snapshot) return snapshot.responses[`/api/contexts/${contextId.toLowerCase()}/views/${viewId.toLowerCase()}/instances`] ?? null;
+    const { View } = (db || getDatabase()).models;
     const view = await View.findOne({
+        ...(transaction && { transaction }),
         attributes: ['id'],
         where: { id: viewId, context_id: contextId },
         include: [{

@@ -37,13 +37,16 @@ SDK clients are installed, but are not yet integrated into the app's routes.
 | [lib/utils.js](./lib/utils.js) | Outbound HTTP request helper. |
 | [scripts/migrate.js](./scripts/migrate.js) | Explicit migration entry point. |
 | [scripts/seed.js](./scripts/seed.js) | Explicit seed and verification entry point. |
+| [scripts/snapshot.js](./scripts/snapshot.js) | Downloads all public database tables and matching API responses for offline use. |
+| [offline/database.json](./offline/database.json) | Complete read-only database data snapshot plus API responses. |
 | [.github/workflows/deploy.yml](./.github/workflows/deploy.yml) | Current EC2 deployment workflow. |
 | [test/](./test/) | Node test runner tests, including an optional PostgreSQL integration test. |
 
 ## Getting started
 
-Requirements: Node.js 20.19 or newer, npm, and an accessible PostgreSQL
-database with TLS enabled. The current Sequelize configuration requests TLS,
+Requirements: Node.js 20.19 or newer and npm. Live data requires an accessible PostgreSQL
+database with TLS enabled; offline development can use the included snapshot.
+The current Sequelize configuration requests TLS,
 forces IPv4, and disables certificate verification; `DB_SSLMODE=disable` alone
 should not be assumed to turn off the explicit TLS setting. The default TLS
 configuration does **not** verify the server's certificate.
@@ -78,7 +81,10 @@ configuration does **not** verify the server's certificate.
    ```
 
    Startup authenticates to PostgreSQL and checks for modeled tables and
-   columns before opening the HTTP port. It does not migrate automatically.
+   columns before opening the HTTP port. Database connections and queries have
+   a three-second timeout at runtime. If configuration or database initialization
+   fails, startup logs a warning and serves the bundled read-only snapshot instead.
+   It does not migrate automatically.
 
 4. Verify the server:
 
@@ -87,6 +93,46 @@ configuration does **not** verify the server's certificate.
    ```
 
    Use the configured `PORT` if it differs from `3000`.
+
+## Offline development and snapshot refresh
+
+The server can serve every current endpoint without PostgreSQL, AWS credentials,
+or internet access:
+
+```sh
+ANAXIMANDER_OFFLINE=1 npm start
+```
+
+Without that flag, startup tries the live database first and falls back on failure.
+The snapshot choice lasts until restart. A database failure after successful startup
+still returns an endpoint error; the client independently falls back to its bundled
+snapshot on network failures, timeouts, or HTTP 5xx responses.
+`/health` and `/api/test` identify server snapshot mode with
+`"data_source":"snapshot"` and `"snapshot_exported_at":"..."`. Other response
+shapes, UUID validation, context scoping, and missing-view errors are unchanged.
+An unreadable or invalid snapshot fails startup rather than serving empty data.
+
+To refresh while connected, with the live database configured in `.env`, run:
+
+```sh
+npm run snapshot
+# Or, if the client checkout is not the adjacent ../anaximander-client:
+npm run snapshot -- /path/to/anaximander-client
+```
+
+This performs only reads, in one repeatable-read transaction. It exports every row
+and column in every public table (including records not exposed by the API) to
+[offline/database.json](./offline/database.json). It also uses the existing service
+queries to produce responses for all current routes and every context/view pair.
+The matching client snapshot is written to `src/data/offline-snapshot.json` in the
+client checkout. Review both snapshots before committing: future tables could contain
+data unsuitable for redistribution. No credentials or connection strings are exported.
+Refresh and review both repositories together when the API or data changes.
+New data endpoints must be added to the exporter and their offline routing tested.
+
+The client needs no running backend for offline API data. These are data snapshots,
+not a writable local PostgreSQL instance or a schema backup. Terrain tiles, remote
+fonts, and other externally hosted map resources are not cached by this feature.
 
 ## Configuration
 
@@ -98,6 +144,7 @@ configuration does **not** verify the server's certificate.
 | `PORT` | HTTP port; defaults to `3000`. |
 | `IS_ENVIRONMENT` | Set to `aws-ec2` to load Secrets Manager instead of `.env`. |
 | `SECRETS_REGION` | AWS Secrets Manager region; defaults to `us-west-1`. |
+| `ANAXIMANDER_OFFLINE` | Set to `1` to skip live configuration/database initialization and use the read-only snapshot. |
 
 In EC2 mode the app fetches the JSON `SecretString` named
 `anaximander-server` and assigns its keys to `process.env`, overwriting
@@ -119,8 +166,8 @@ logs or issue reports.
 | GET | `/api/contexts/:contextId/views/:viewId/instances` | Layer and node instances associated with the view |
 | GET | `/api/node-types` | `{"node_types":[...]}`, with all NodeType attributes |
 
-`/health` confirms that the HTTP server responds. It is not a continuous
-database health check; the database is checked when the app starts. JSON
+`/health` confirms that the HTTP server responds and identifies snapshot mode
+when applicable. It is not a continuous database health check; the database is checked when the app starts. JSON
 request parsing is enabled, but there are no authentication handlers yet.
 Context discovery includes contexts without views and returns only the ID, name,
 and index for each associated view; it does not include other association data.

@@ -19,6 +19,11 @@ contract.
   are reference IDs, not database UUIDs.
 - **CORS:** all routes temporarily allow any origin without credentials.
   Browser preflight requests receive allowed methods and requested headers.
+- **Offline mode:** if live database startup fails, or `ANAXIMANDER_OFFLINE=1`,
+  all data routes read from the bundled snapshot with the same response shapes
+  and validation. `/health` and `/api/test` additionally return
+  `data_source: "snapshot"` and `snapshot_exported_at`. This choice lasts until
+  server restart; `/health` does not continuously probe PostgreSQL.
 
 ---
 

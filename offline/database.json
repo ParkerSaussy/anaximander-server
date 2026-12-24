@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-24T22:22:46.605Z",
+  "exportedAt": "2026-12-24T22:50:31.975Z",
   "tables": {
     "Context": [
       {
@@ -56801,7 +56801,7 @@
         "node_instance_id": "3b8f801b-e7ef-4cd9-ae46-8fbb90b10caa"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "cca35f9e-9700-4486-8b1f-5d10d783d2bd",
         "node_instance_id": "8d3206e3-6ae6-4e45-8e4e-3f3ce95377bf"
       },
       {
@@ -56809,7 +56809,7 @@
         "node_instance_id": "f3e0cb71-0470-42b6-a59d-55a40a508d03"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "f2d0e616-7130-450f-8db3-f75b562affa9",
         "node_instance_id": "11d18942-0533-4e5c-9dee-29c02e853e02"
       },
       {
@@ -56817,35 +56817,35 @@
         "node_instance_id": "7dca498a-5826-466b-b2e8-b4ae131e1bf5"
       },
       {
-        "layer_instance_id": "2c6a29b5-3efe-44b5-a5c9-a8275a70d000",
+        "layer_instance_id": "7feaae10-bd5e-463f-97cb-e38afded4f75",
         "node_instance_id": "0603744d-5182-4696-9198-4760d550cf51"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "87515c3c-9c07-4967-81ea-9afa49211fde",
         "node_instance_id": "36b33a2e-896c-489e-a2d5-28ca2137308c"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "87515c3c-9c07-4967-81ea-9afa49211fde",
         "node_instance_id": "f6aecc25-ff62-40b1-9f4a-fe3611c23bc4"
       },
       {
-        "layer_instance_id": "2c6a29b5-3efe-44b5-a5c9-a8275a70d000",
+        "layer_instance_id": "7feaae10-bd5e-463f-97cb-e38afded4f75",
         "node_instance_id": "10a7b163-c444-4f2a-80fa-65f0709aed29"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "8c45cadf-262d-4e86-ad83-b6bdcd79bead",
         "node_instance_id": "67194db6-c234-403d-8ae6-e83df4ca45f1"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "cca35f9e-9700-4486-8b1f-5d10d783d2bd",
         "node_instance_id": "48d488d0-644c-451b-a4f8-e12237dca431"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "cca35f9e-9700-4486-8b1f-5d10d783d2bd",
         "node_instance_id": "58d6e296-d3aa-4e89-b08a-3e3c75e774dd"
       },
       {
-        "layer_instance_id": "cca35f9e-9700-4486-8b1f-5d10d783d2bd",
+        "layer_instance_id": "f2d0e616-7130-450f-8db3-f75b562affa9",
         "node_instance_id": "f826b29f-afba-42f3-85d3-ce8cf52c52bf"
       },
       {
@@ -56853,7 +56853,7 @@
         "node_instance_id": "fef94b8f-7515-40e6-a7c2-7228a9ac9bcd"
       },
       {
-        "layer_instance_id": "97c10e9e-310c-4b80-9ba1-93f8b41b5f7e",
+        "layer_instance_id": "cca35f9e-9700-4486-8b1f-5d10d783d2bd",
         "node_instance_id": "d5581e62-b61f-4b96-bf88-298a15924209"
       },
       {
@@ -60690,12 +60690,12 @@
         "id": "1fc9e59f-a48a-4626-9582-3cc88cba09a6",
         "slug": "hakata",
         "name": "Hakata",
-        "description_long": "The Ōuchi held Chikuzen's shugo office in 1467; their link represents nominal provincial authority, not exclusive control of this contested port.",
+        "description_long": "Hakata was a major trading port on the northern Kyūshū coast, frequented by merchants engaged in exchange with the Asian mainland. In 1467 the Ōuchi held the shugo office in Chikuzen, but their provincial authority should not be mistaken for exclusive control of the contested port.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "ce656cf5-f799-4d06-aaad-bcff2d1323d3"
       },
       {
@@ -61323,14 +61323,14 @@
         "id": "831232b4-e37a-40d5-aaa7-d3ef82d6028b",
         "slug": "takatori-castle-yamato",
         "name": "Takatori Castle",
-        "description_long": "Accounts differ about the early castle and the date of Ochi occupation; an Ochi link in 1467 is not established.",
+        "description_long": "Takatori was a mountain castle in Yamato later associated with the Ochi family. Accounts differ about the early castle and when the Ochi occupied it, so their presence here in 1467 is not established; the extensive surviving stone fortifications are later.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Takatori-jō"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "1db7d7be-3fae-4b12-a41b-2ba2451e4ef9"
       },
       {
@@ -61408,14 +61408,14 @@
         "id": "82374a46-1e10-4d77-9045-68ae6f05747b",
         "slug": "tobiyama-castle",
         "name": "Tobiyama Castle",
-        "description_long": "The Haga were prominent retainers of the Utsunomiya; the link represents that subordinate relationship.",
+        "description_long": "Tobiyama was a river-terrace fortification near the Kinugawa in Shimotsuke. It is associated with the Haga, a prominent family of Utsunomiya retainers, rather than a principal residence of the Utsunomiya themselves.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Tobiyama-jō"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "57017712-ca2a-4d11-a794-a621cc6b4514"
       },
       {
@@ -61467,7 +61467,7 @@
         "id": "c3221f2c-1b56-4438-a07e-a54d8cc951c9",
         "slug": "tango-fuchu",
         "name": "Tango-Fuchū",
-        "description_long": "Tango was an Isshiki shugo province; the link represents nominal provincial authority rather than direct evidence of control over each household.",
+        "description_long": "Tango Fuchū was the provincial-center area near the north end of Amanohashidate. The Isshiki held the office of shugo, or military governor, of Tango; that office does not establish direct control over every settlement or household.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -61475,7 +61475,7 @@
           "Fuchū (Tango)"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "b817d488-1d90-4f30-b036-3ab53aec1365"
       },
       {
@@ -61619,7 +61619,7 @@
         "id": "9afb0ce8-5ab7-4846-abfe-561c2a8a161c",
         "slug": "akamagaseki",
         "name": "Akamagaseki",
-        "description_long": "A port in the Ōuchi sphere in Nagato; the link denotes regional authority rather than exclusive control of maritime commerce.",
+        "description_long": "Akamagaseki stood beside the strait connecting the Inland Sea with waters off northern Kyūshū. It lay in Nagato, within the Ōuchi's regional sphere, although their authority did not give them exclusive control of maritime commerce.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -61627,7 +61627,7 @@
           "Shimonoseki"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "52c74d68-be44-499d-8437-452ac666049b"
       },
       {
@@ -61721,14 +61721,14 @@
         "id": "d68a7838-b7f0-4fd7-99f9-691592419bf3",
         "slug": "usuki-bungo",
         "name": "Usuki",
-        "description_long": "Bungo was an Ōtomo power base; the link represents the clan’s broader provincial sphere.",
+        "description_long": "Usuki was a coastal settlement on the Bungo Channel, east of the Ōtomo's principal base at Funai. Bungo was central to Ōtomo power, though their wider influence does not establish the details of local control at Usuki in 1467.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Usuki port"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "04f33a5b-d124-4d32-a663-ad64afc5253f"
       },
       {
@@ -61781,14 +61781,14 @@
         "id": "e048253a-60a6-4c7a-bb42-0f934290f1de",
         "slug": "tarui-mino",
         "name": "Tarui",
-        "description_long": "Mino was a Toki shugo province; the link denotes nominal regional authority, not a claim of exclusive local possession.",
+        "description_long": "Tarui was a settlement in western Mino on a route later known as the Nakasendō. The Toki held the shugo office in Mino, though their provincial authority does not establish exclusive possession of Tarui in 1467.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Tarui (Mino)"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-21T19:42:43.436Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "7a7a9eda-45ac-4018-9907-61075488b5a4"
       },
       {
@@ -61842,7 +61842,7 @@
         "id": "a2fbd5b7-cd67-47c1-a338-380f3f36eb38",
         "slug": "namioka-castle",
         "name": "Namioka Castle",
-        "description_long": "The fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates its construction to the 1460s, but its precise status in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. The castle fell to Ōura Tamenobu in 1578.\n\nThe Namioka link reflects the castle's historical association, not proof it had been built by 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+        "description_long": "The fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates its construction to the 1460s, but its precise status in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. The castle fell to Ōura Tamenobu in 1578.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -61850,42 +61850,42 @@
           "Namioka-jō"
         ],
         "createdAt": "2026-12-21T19:42:43.436Z",
-        "updatedAt": "2026-12-22T09:36:57.534Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "f98ef859-39d1-4eb8-b6fa-5958e36e7d63"
       },
       {
         "id": "9f857993-dfdf-4718-b598-1d7e4772721f",
         "slug": "ushirogata-mutsu",
         "name": "Ushirogata",
-        "description_long": "A coastal district on Mutsu Bay north of Aburakawa. The coordinates mark modern Ushirogata, an approximate reference for the historical Noda-Tamagawa landing.\n\nA later chronicle records a Namioka grant of the landing to the Kakizaki in 1560; it does not establish Namioka control there in 1467.\n\nThe Namioka link reflects that later association rather than verified control in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+        "description_long": "A coastal district on Mutsu Bay north of Aburakawa. The coordinates mark modern Ushirogata, an approximate reference for the historical Noda-Tamagawa landing.\n\nA later chronicle records a Namioka grant of the landing to the Kakizaki in 1560; it does not establish Namioka control there in 1467.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Noda-Tamagawa"
         ],
         "createdAt": "2026-12-22T09:36:57.716Z",
-        "updatedAt": "2026-12-22T09:36:57.716Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "61274382-e0c7-49ca-b443-ef73a3930270"
       },
       {
         "id": "0f41afd6-b950-47fe-a94e-8d2ddffecb20",
         "slug": "kichinai-mutsu",
         "name": "Kichinai",
-        "description_long": "A district south of Namioka associated with the site traditionally called Kichinai-date. Coordinates mark the modern district, not the unverified extent of the historic residence.\n\nCeramics found nearby are thought to date from the 14th to 15th centuries. The Kitabatake may have stayed here before establishing themselves at Namioka, but the site has not been investigated and that association remains uncertain.\n\nThe Namioka link reflects this possible regional association, not verified control in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+        "description_long": "A district south of Namioka associated with the site traditionally called Kichinai-date. Coordinates mark the modern district, not the unverified extent of the historic residence.\n\nCeramics found nearby are thought to date from the 14th to 15th centuries. The Kitabatake may have stayed here before establishing themselves at Namioka, but the site has not been investigated and that association remains uncertain.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Kichinai (Mutsu)"
         ],
         "createdAt": "2026-12-22T09:36:57.770Z",
-        "updatedAt": "2026-12-22T09:36:57.770Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "4706f609-b0cb-420a-b432-52ecd8a5b373"
       },
       {
         "id": "f3e0cb71-0470-42b6-a59d-55a40a508d03",
         "slug": "battle-of-kamigyo-1467",
         "name": "Battle of Kamigyō (1467)",
-        "description_long": "In 1467, the rival coalitions fought across Kamigyō near the shogunal palace.\n\nThe Ashikaga link is geographic, not an assignment of the combatants.",
+        "description_long": "In 1467, the coalitions of Hosokawa Katsumoto and Yamana Sōzen fought across Kyōto's Kamigyō district. Fighting around the Muromachi Palace threatened the Ashikaga shogunal seat and turned the political crisis into a wider war in the capital.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -61893,7 +61893,7 @@
           "Battle of Upper Kyōto"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.222Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5"
       },
       {
@@ -61916,7 +61916,7 @@
         "id": "f61488e3-464d-4cfa-aea5-c9c76d915209",
         "slug": "kawahara-gosho",
         "name": "Kawahara Gosho",
-        "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.\n\nThe Namioka link reflects the branches' historical relationship, not proof of this residence in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+        "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -61924,7 +61924,7 @@
           "Kawara Gosho"
         ],
         "createdAt": "2026-12-22T09:36:57.834Z",
-        "updatedAt": "2026-12-22T09:36:57.834Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "29b60eb9-6aef-462f-a865-9a1ff4600c72"
       },
       {
@@ -62235,7 +62235,7 @@
         "id": "7dca498a-5826-466b-b2e8-b4ae131e1bf5",
         "slug": "battle-of-shokokuji-1467",
         "name": "Battle of Shōkoku-ji (1467)",
-        "description_long": "In 1467, the coalitions fought fiercely for Shōkoku-ji near the shogunal palace.\n\nThe Ashikaga link is geographic, not an assignment of the combatants.",
+        "description_long": "In 1467, the rival armies fought fiercely for Shōkoku-ji, a Zen temple founded under Ashikaga Yoshimitsu near the Muromachi Palace. The temple burned and changed hands as the fighting threatened the Ashikaga shogunate's seat in Kyōto.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -62243,7 +62243,7 @@
           "Battle of Shōkokuji"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.276Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "75ef3874-fc51-4fc4-8947-56c0d8475e87"
       },
       {
@@ -62452,7 +62452,7 @@
         "id": "8d3206e3-6ae6-4e45-8e4e-3f3ce95377bf",
         "slug": "battle-of-goryo-1467",
         "name": "Battle of Goryō (1467)",
-        "description_long": "In 1467, the rival Hatakeyama factions fought near Kami-Goryō Shrine, helping trigger the wider war.\n\nThe Ashikaga link is geographic, not an assertion that the clan fought on either side.",
+        "description_long": "In 1467, Hatakeyama Yoshinari defeated his rival Hatakeyama Masanaga near Kami-Goryō Shrine in Kyōto. Their struggle over leadership of the Hatakeyama house was entwined with rivalries at the Ashikaga court and helped precipitate the wider Ōnin War.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -62460,7 +62460,7 @@
           "Battle of Kami-Goryō Shrine"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.196Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "f6d748df-da13-4837-8684-e171a29043bf"
       },
       {
@@ -62784,7 +62784,7 @@
         "id": "11d18942-0533-4e5c-9dee-29c02e853e02",
         "slug": "battle-of-higashi-iwakura-1467",
         "name": "Battle of Higashi-Iwakura (1467)",
-        "description_long": "In 1467, western forces attacked eastern troops in the hills near Nanzen-ji.\n\nThe Ashikaga link is geographic, not an assignment of the combatants.",
+        "description_long": "In 1467, forces under Ōuchi Masahiro attacked eastern troops in the hills near Nanzen-ji as they tried to reach their allies in Kyōto. The Ōuchi leader had brought reinforcements from western Japan to Yamana Sōzen's coalition.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -62792,7 +62792,7 @@
           "Fighting near Nanzen-ji"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.249Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306"
       },
       {
@@ -62989,21 +62989,21 @@
         "id": "0603744d-5182-4696-9198-4760d550cf51",
         "slug": "first-siege-of-kannonji-castle-1468",
         "name": "First Siege of Kannonji Castle (1468)",
-        "description_long": "In 1468, Kyōgoku Katsuhide took Kannonji Castle from Rokkaku Takayori's defenders.\n\nThe Isshiki link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1468, Kyōgoku Katsuhide attacked Kannonji Castle in Ōmi while its lord, Rokkaku Takayori, was fighting in Kyōto. The defenders surrendered after several days, illustrating how the Ōnin War's rival coalitions also fought over provincial strongholds.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "First Battle of Kannonji Castle"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.302Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "c713689e-c330-4fdf-9c76-973ba23ecb8f"
       },
       {
         "id": "36b33a2e-896c-489e-a2d5-28ca2137308c",
         "slug": "capture-of-funaokayama-castle-1468",
         "name": "Capture of Funaokayama Castle (1468)",
-        "description_long": "In 1468, Hosokawa Katsumoto's forces seized the western position at Funaokayama.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1468, Hosokawa Katsumoto's eastern forces seized a western position at Funaokayama in northern Kyōto while its defenders were away. The hill was one of the positions contested as the war continued beyond its outbreak.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -63011,14 +63011,14 @@
           "Capture of Funaokayama"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.328Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "4419a2fd-2698-447a-a9c3-39f4e9abc62e"
       },
       {
         "id": "f6aecc25-ff62-40b1-9f4a-fe3611c23bc4",
         "slug": "horinji-bridge-campaign-1468",
         "name": "Hōrin-ji Bridge Campaign (1468)",
-        "description_long": "In 1468, Noda Yasutada moved out to the Hōrin-ji bridgehead as western forces blocked a Hosokawa advance.\n\nThe Ashikaga link is geographic; the 1467 view is not filtered by event date.",
+        "description_long": "In 1468, Hosokawa retainer Noda Yasutada moved toward the bridgehead near Hōrin-ji to support forces advancing from Tanba toward Kyōto. Western troops blocked the approach, showing how the struggle extended to routes supplying the capital.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -63026,28 +63026,28 @@
           "Horinji Bridge"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.354Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "1962c658-928b-42c5-99ed-6fcfea952cad"
       },
       {
         "id": "10a7b163-c444-4f2a-80fa-65f0709aed29",
         "slug": "second-siege-of-kannonji-castle-1468",
         "name": "Second Siege of Kannonji Castle (1468)",
-        "description_long": "In 1468, a Rokkaku–Kyōgoku coalition attacked Kannonji Castle again and its defenders withdrew.\n\nThe Isshiki link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "Later in 1468, Kyōgoku Mochikiyo and Rokkaku Masataka attacked Kannonji Castle in Ōmi. Its defending commander, Yamanouchi Masatsuna, withdrew and the castle burned, continuing the struggle between rival branches and their allies.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Second Battle of Kannonji Castle"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.380Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "fcf82f30-db58-48f5-81b2-e4737f0e3ba5"
       },
       {
         "id": "67194db6-c234-403d-8ae6-e83df4ca45f1",
         "slug": "attack-on-shiba-yakushido-1469",
         "name": "Attack on Shiba Yakushidō (1469)",
-        "description_long": "In 1469, eastern troops attacked Shiba Yakushidō near Yamana Sōzen's headquarters.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1469, eastern troops and warriors from Nishioka attacked Shiba Yakushidō and advanced toward Yamana Sōzen's headquarters in Kyōto. The fighting formed part of the continuing struggle against the Yamana-led western coalition.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -63055,14 +63055,14 @@
           "Daikō-ji"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.406Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "9e3361e4-c8f3-43d0-b988-7319a888b78f"
       },
       {
         "id": "48d488d0-644c-451b-a4f8-e12237dca431",
         "slug": "battle-of-nishioka-1469",
         "name": "Battle of Nishioka (1469)",
-        "description_long": "In 1469, Hatakeyama Yoshinari defeated eastern-aligned local warriors in Nishioka.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1469, Hatakeyama Yoshinari's western forces defeated eastern-aligned local warriors in Nishioka, southwest of Kyōto. His struggle with the rival Hatakeyama line had helped bring on the Ōnin War and continued beyond the capital.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -63070,42 +63070,42 @@
           "Battle of Nishi-no-oka"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.431Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "92b29015-084d-4790-931b-6b7a2eb6c0a3"
       },
       {
         "id": "58d6e296-d3aa-4e89-b08a-3e3c75e774dd",
         "slug": "siege-of-wakae-castle-1470",
         "name": "Siege of Wakae Castle (1470)",
-        "description_long": "In 1470, Hatakeyama Yoshinari besieged Wakae Castle unsuccessfully.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1470, Hatakeyama Yoshinari and his allies besieged Wakae Castle in Kawachi but withdrew without taking it. The castle was a contested position in Yoshinari's struggle with the rival Hatakeyama succession line.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Siege of Wakae Castle"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.466Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "7a9c45a4-5f7b-45a1-9712-6cde1c21bf7d"
       },
       {
         "id": "f826b29f-afba-42f3-85d3-ce8cf52c52bf",
         "slug": "fighting-around-kizu-1470",
         "name": "Fighting around Kizu (1470)",
-        "description_long": "In 1470, the rival coalitions fought around Kizu during Ōuchi Masahiro's southern Yamashiro campaign.\n\nThe Hatakeyama link is geographic; the 1467 view is not filtered by event date.",
+        "description_long": "In 1470, Ōuchi Masahiro advanced into southern Yamashiro as the rival coalitions fought around Kizu. Local warriors used Kizu Castle as a base on the route between Yamashiro and Yamato while resisting the western campaign.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Kizu campaign of 1470"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.491Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "7016b911-cb2d-445e-a1b7-477f1fcf9232"
       },
       {
         "id": "fef94b8f-7515-40e6-a7c2-7228a9ac9bcd",
         "slug": "capture-of-dakeyama-castle-1477",
         "name": "Capture of Dakeyama Castle (1477)",
-        "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle.\n\nThe Hatakeyama link is geographic and does not by itself establish the castle's control; the 1467 view is not filtered by event date.",
+        "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle in southern Kawachi. Its capture formed part of Yoshinari's campaign to recover the province from the rival Hatakeyama faction near the end of the Ōnin War.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -63113,14 +63113,14 @@
           "Dakeyama Castle campaign"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.520Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "086c3781-ba42-4058-a12d-e58790c1c7c8"
       },
       {
         "id": "d5581e62-b61f-4b96-bf88-298a15924209",
         "slug": "battle-of-wakae-castle-1477",
         "name": "Battle of Wakae Castle (1477)",
-        "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from Masanaga's forces.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from the forces of his rival Hatakeyama Masanaga. The victory gave Yoshinari an important position in Kawachi as the fighting in Kyōto was drawing to a close.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
@@ -63128,35 +63128,35 @@
           "Battle of Wakae-jō"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.550Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "6de40d64-feb4-46e5-9733-21075a34fff3"
       },
       {
         "id": "6b381a4d-048f-4969-ab65-a800be5528ef",
         "slug": "attack-on-kizu-castle-1477",
         "name": "Attack on Kizu Castle (1477)",
-        "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle, which its defenders burned.\n\nThe Hatakeyama link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle on the route between Yamashiro and Yamato, and its defenders burned it. The attack supported Hatakeyama Yoshinari's campaign against the rival Masanaga faction and its allies.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Kizu Castle campaign of 1477"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.576Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "bba6c186-dc25-4928-b144-8c2b14b3cb1d"
       },
       {
         "id": "e57af790-995d-4d58-b746-d491096353e9",
         "slug": "capture-of-dakeyama-castle-1471",
         "name": "Capture of Dakeyama Castle (1471)",
-        "description_long": "In 1471, eastern forces captured Dakeyama Castle from the western coalition.\n\nThe Hatakeyama link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+        "description_long": "In 1471, eastern forces captured Dakeyama Castle, a western coalition stronghold in Kawachi. Hatakeyama Yoshinari had earlier held out there against forces supporting his rival Masanaga in the 1460–1463 siege.",
         "image_url": null,
         "detail_url": null,
         "alternate_spellings": [
           "Dakeyama Castle campaign of 1471"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-22T09:00:09.602Z",
+        "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35"
       }
     ],
@@ -63297,12 +63297,12 @@
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-24T22:22:46.605Z"
+      "snapshot_exported_at": "2026-12-24T22:50:31.975Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-24T22:22:46.605Z",
+      "snapshot_exported_at": "2026-12-24T22:50:31.975Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -63859,16 +63859,8 @@
             "a9a04289-0b4c-4489-8e4f-984da156316c",
             "753825e9-24a6-41fa-80df-a282333e8726",
             "674f28bb-8403-4016-a947-d1ca232ebcec",
-            "8d3206e3-6ae6-4e45-8e4e-3f3ce95377bf",
             "f3e0cb71-0470-42b6-a59d-55a40a508d03",
-            "11d18942-0533-4e5c-9dee-29c02e853e02",
-            "7dca498a-5826-466b-b2e8-b4ae131e1bf5",
-            "36b33a2e-896c-489e-a2d5-28ca2137308c",
-            "f6aecc25-ff62-40b1-9f4a-fe3611c23bc4",
-            "67194db6-c234-403d-8ae6-e83df4ca45f1",
-            "48d488d0-644c-451b-a4f8-e12237dca431",
-            "58d6e296-d3aa-4e89-b08a-3e3c75e774dd",
-            "d5581e62-b61f-4b96-bf88-298a15924209"
+            "7dca498a-5826-466b-b2e8-b4ae131e1bf5"
           ]
         },
         {
@@ -71245,10 +71237,13 @@
             "322adbd4-922a-40a6-8ea4-b0ba9cae453d",
             "dbadb27b-d4e1-44c7-9ea7-40ade02a8944",
             "30662a7b-b254-4a13-a163-d21575f0ae27",
-            "f826b29f-afba-42f3-85d3-ce8cf52c52bf",
             "fef94b8f-7515-40e6-a7c2-7228a9ac9bcd",
             "6b381a4d-048f-4969-ab65-a800be5528ef",
-            "e57af790-995d-4d58-b746-d491096353e9"
+            "e57af790-995d-4d58-b746-d491096353e9",
+            "8d3206e3-6ae6-4e45-8e4e-3f3ce95377bf",
+            "48d488d0-644c-451b-a4f8-e12237dca431",
+            "58d6e296-d3aa-4e89-b08a-3e3c75e774dd",
+            "d5581e62-b61f-4b96-bf88-298a15924209"
           ]
         },
         {
@@ -79563,7 +79558,9 @@
             "e309d8f6-725a-43ee-a4ba-e829ce480572",
             "1c5b8124-cd98-492e-9c1a-10dcffae7ea9",
             "453b5d37-d111-4c1d-b665-28badbf99b6c",
-            "fb9ae48b-1288-436c-8829-8470ceba4b10"
+            "fb9ae48b-1288-436c-8829-8470ceba4b10",
+            "36b33a2e-896c-489e-a2d5-28ca2137308c",
+            "f6aecc25-ff62-40b1-9f4a-fe3611c23bc4"
           ]
         },
         {
@@ -81868,8 +81865,6 @@
             "34aced43-828d-4738-8f35-b9a46e206f0f",
             "c3221f2c-1b56-4438-a07e-a54d8cc951c9",
             "f78bdb92-5e3a-4cf8-9f84-f5a3a8e826c6",
-            "0603744d-5182-4696-9198-4760d550cf51",
-            "10a7b163-c444-4f2a-80fa-65f0709aed29",
             "fac0a4b2-dc6a-4502-b64c-7be256104797",
             "63826a4b-721a-4988-9d06-334d67bdae16",
             "baf615ef-debd-4ab5-ba9f-ede75cc0e82b"
@@ -89931,7 +89926,9 @@
             "227b2cfa-6497-45c7-861a-5f77a3bf79a7",
             "163bbeae-8fb8-422b-8497-3538b17f1e87",
             "36eb5269-66d8-426c-af38-69dac4c80ada",
-            "dd279f8d-e799-4113-a86f-63880bdf3943"
+            "dd279f8d-e799-4113-a86f-63880bdf3943",
+            "0603744d-5182-4696-9198-4760d550cf51",
+            "10a7b163-c444-4f2a-80fa-65f0709aed29"
           ]
         },
         {
@@ -101373,7 +101370,9 @@
             "9afb0ce8-5ab7-4846-abfe-561c2a8a161c",
             "795aa260-ea84-4c0b-84d9-ffcaf167f91a",
             "40fa8443-9355-4ebc-9cbb-5f326d529c8c",
-            "3b98fb97-b488-4dc5-8f47-9e2ecf25a0ee"
+            "3b98fb97-b488-4dc5-8f47-9e2ecf25a0ee",
+            "11d18942-0533-4e5c-9dee-29c02e853e02",
+            "f826b29f-afba-42f3-85d3-ce8cf52c52bf"
           ]
         },
         {
@@ -116890,7 +116889,8 @@
             "a667c3e9-f1bf-46de-9a93-a53772bf4777",
             "860f68cb-78c3-48c9-8774-85ef7507368d",
             "09353a4c-e1f5-4c3c-82a8-4c86a831d4f0",
-            "3b8f801b-e7ef-4cd9-ae46-8fbb90b10caa"
+            "3b8f801b-e7ef-4cd9-ae46-8fbb90b10caa",
+            "67194db6-c234-403d-8ae6-e83df4ca45f1"
           ]
         },
         {
@@ -120288,7 +120288,7 @@
           "id": "8d3206e3-6ae6-4e45-8e4e-3f3ce95377bf",
           "slug": "battle-of-goryo-1467",
           "name": "Battle of Goryō (1467)",
-          "description_long": "In 1467, the rival Hatakeyama factions fought near Kami-Goryō Shrine, helping trigger the wider war.\n\nThe Ashikaga link is geographic, not an assertion that the clan fought on either side.",
+          "description_long": "In 1467, Hatakeyama Yoshinari defeated his rival Hatakeyama Masanaga near Kami-Goryō Shrine in Kyōto. Their struggle over leadership of the Hatakeyama house was entwined with rivalries at the Ashikaga court and helped precipitate the wider Ōnin War.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120296,7 +120296,7 @@
             "Battle of Kami-Goryō Shrine"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.196Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "f6d748df-da13-4837-8684-e171a29043bf",
           "node": {
             "id": "f6d748df-da13-4837-8684-e171a29043bf",
@@ -120327,7 +120327,7 @@
           "id": "f3e0cb71-0470-42b6-a59d-55a40a508d03",
           "slug": "battle-of-kamigyo-1467",
           "name": "Battle of Kamigyō (1467)",
-          "description_long": "In 1467, the rival coalitions fought across Kamigyō near the shogunal palace.\n\nThe Ashikaga link is geographic, not an assignment of the combatants.",
+          "description_long": "In 1467, the coalitions of Hosokawa Katsumoto and Yamana Sōzen fought across Kyōto's Kamigyō district. Fighting around the Muromachi Palace threatened the Ashikaga shogunal seat and turned the political crisis into a wider war in the capital.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120335,7 +120335,7 @@
             "Battle of Upper Kyōto"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.222Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5",
           "node": {
             "id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5",
@@ -120366,7 +120366,7 @@
           "id": "11d18942-0533-4e5c-9dee-29c02e853e02",
           "slug": "battle-of-higashi-iwakura-1467",
           "name": "Battle of Higashi-Iwakura (1467)",
-          "description_long": "In 1467, western forces attacked eastern troops in the hills near Nanzen-ji.\n\nThe Ashikaga link is geographic, not an assignment of the combatants.",
+          "description_long": "In 1467, forces under Ōuchi Masahiro attacked eastern troops in the hills near Nanzen-ji as they tried to reach their allies in Kyōto. The Ōuchi leader had brought reinforcements from western Japan to Yamana Sōzen's coalition.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120374,7 +120374,7 @@
             "Fighting near Nanzen-ji"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.249Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306",
           "node": {
             "id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306",
@@ -120405,7 +120405,7 @@
           "id": "7dca498a-5826-466b-b2e8-b4ae131e1bf5",
           "slug": "battle-of-shokokuji-1467",
           "name": "Battle of Shōkoku-ji (1467)",
-          "description_long": "In 1467, the coalitions fought fiercely for Shōkoku-ji near the shogunal palace.\n\nThe Ashikaga link is geographic, not an assignment of the combatants.",
+          "description_long": "In 1467, the rival armies fought fiercely for Shōkoku-ji, a Zen temple founded under Ashikaga Yoshimitsu near the Muromachi Palace. The temple burned and changed hands as the fighting threatened the Ashikaga shogunate's seat in Kyōto.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120413,7 +120413,7 @@
             "Battle of Shōkokuji"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.276Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "75ef3874-fc51-4fc4-8947-56c0d8475e87",
           "node": {
             "id": "75ef3874-fc51-4fc4-8947-56c0d8475e87",
@@ -120444,7 +120444,7 @@
           "id": "36b33a2e-896c-489e-a2d5-28ca2137308c",
           "slug": "capture-of-funaokayama-castle-1468",
           "name": "Capture of Funaokayama Castle (1468)",
-          "description_long": "In 1468, Hosokawa Katsumoto's forces seized the western position at Funaokayama.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1468, Hosokawa Katsumoto's eastern forces seized a western position at Funaokayama in northern Kyōto while its defenders were away. The hill was one of the positions contested as the war continued beyond its outbreak.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120452,7 +120452,7 @@
             "Capture of Funaokayama"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.328Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "4419a2fd-2698-447a-a9c3-39f4e9abc62e",
           "node": {
             "id": "4419a2fd-2698-447a-a9c3-39f4e9abc62e",
@@ -120483,7 +120483,7 @@
           "id": "f6aecc25-ff62-40b1-9f4a-fe3611c23bc4",
           "slug": "horinji-bridge-campaign-1468",
           "name": "Hōrin-ji Bridge Campaign (1468)",
-          "description_long": "In 1468, Noda Yasutada moved out to the Hōrin-ji bridgehead as western forces blocked a Hosokawa advance.\n\nThe Ashikaga link is geographic; the 1467 view is not filtered by event date.",
+          "description_long": "In 1468, Hosokawa retainer Noda Yasutada moved toward the bridgehead near Hōrin-ji to support forces advancing from Tanba toward Kyōto. Western troops blocked the approach, showing how the struggle extended to routes supplying the capital.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120491,7 +120491,7 @@
             "Horinji Bridge"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.354Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "1962c658-928b-42c5-99ed-6fcfea952cad",
           "node": {
             "id": "1962c658-928b-42c5-99ed-6fcfea952cad",
@@ -120522,7 +120522,7 @@
           "id": "67194db6-c234-403d-8ae6-e83df4ca45f1",
           "slug": "attack-on-shiba-yakushido-1469",
           "name": "Attack on Shiba Yakushidō (1469)",
-          "description_long": "In 1469, eastern troops attacked Shiba Yakushidō near Yamana Sōzen's headquarters.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1469, eastern troops and warriors from Nishioka attacked Shiba Yakushidō and advanced toward Yamana Sōzen's headquarters in Kyōto. The fighting formed part of the continuing struggle against the Yamana-led western coalition.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120530,7 +120530,7 @@
             "Daikō-ji"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.406Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "9e3361e4-c8f3-43d0-b988-7319a888b78f",
           "node": {
             "id": "9e3361e4-c8f3-43d0-b988-7319a888b78f",
@@ -120561,7 +120561,7 @@
           "id": "48d488d0-644c-451b-a4f8-e12237dca431",
           "slug": "battle-of-nishioka-1469",
           "name": "Battle of Nishioka (1469)",
-          "description_long": "In 1469, Hatakeyama Yoshinari defeated eastern-aligned local warriors in Nishioka.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1469, Hatakeyama Yoshinari's western forces defeated eastern-aligned local warriors in Nishioka, southwest of Kyōto. His struggle with the rival Hatakeyama line had helped bring on the Ōnin War and continued beyond the capital.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120569,7 +120569,7 @@
             "Battle of Nishi-no-oka"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.431Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "92b29015-084d-4790-931b-6b7a2eb6c0a3",
           "node": {
             "id": "92b29015-084d-4790-931b-6b7a2eb6c0a3",
@@ -120600,14 +120600,14 @@
           "id": "58d6e296-d3aa-4e89-b08a-3e3c75e774dd",
           "slug": "siege-of-wakae-castle-1470",
           "name": "Siege of Wakae Castle (1470)",
-          "description_long": "In 1470, Hatakeyama Yoshinari besieged Wakae Castle unsuccessfully.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1470, Hatakeyama Yoshinari and his allies besieged Wakae Castle in Kawachi but withdrew without taking it. The castle was a contested position in Yoshinari's struggle with the rival Hatakeyama succession line.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Siege of Wakae Castle"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.466Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "7a9c45a4-5f7b-45a1-9712-6cde1c21bf7d",
           "node": {
             "id": "7a9c45a4-5f7b-45a1-9712-6cde1c21bf7d",
@@ -120638,7 +120638,7 @@
           "id": "d5581e62-b61f-4b96-bf88-298a15924209",
           "slug": "battle-of-wakae-castle-1477",
           "name": "Battle of Wakae Castle (1477)",
-          "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from Masanaga's forces.\n\nThe Ashikaga link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1477, Hatakeyama Yoshinari captured Wakae Castle from the forces of his rival Hatakeyama Masanaga. The victory gave Yoshinari an important position in Kawachi as the fighting in Kyōto was drawing to a close.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -120646,7 +120646,7 @@
             "Battle of Wakae-jō"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.550Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "6de40d64-feb4-46e5-9733-21075a34fff3",
           "node": {
             "id": "6de40d64-feb4-46e5-9733-21075a34fff3",
@@ -121285,14 +121285,14 @@
           "id": "f826b29f-afba-42f3-85d3-ce8cf52c52bf",
           "slug": "fighting-around-kizu-1470",
           "name": "Fighting around Kizu (1470)",
-          "description_long": "In 1470, the rival coalitions fought around Kizu during Ōuchi Masahiro's southern Yamashiro campaign.\n\nThe Hatakeyama link is geographic; the 1467 view is not filtered by event date.",
+          "description_long": "In 1470, Ōuchi Masahiro advanced into southern Yamashiro as the rival coalitions fought around Kizu. Local warriors used Kizu Castle as a base on the route between Yamashiro and Yamato while resisting the western campaign.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Kizu campaign of 1470"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.491Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "7016b911-cb2d-445e-a1b7-477f1fcf9232",
           "node": {
             "id": "7016b911-cb2d-445e-a1b7-477f1fcf9232",
@@ -121323,7 +121323,7 @@
           "id": "fef94b8f-7515-40e6-a7c2-7228a9ac9bcd",
           "slug": "capture-of-dakeyama-castle-1477",
           "name": "Capture of Dakeyama Castle (1477)",
-          "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle.\n\nThe Hatakeyama link is geographic and does not by itself establish the castle's control; the 1467 view is not filtered by event date.",
+          "description_long": "In 1477, forces aligned with Hatakeyama Yoshinari took Dakeyama Castle in southern Kawachi. Its capture formed part of Yoshinari's campaign to recover the province from the rival Hatakeyama faction near the end of the Ōnin War.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -121331,7 +121331,7 @@
             "Dakeyama Castle campaign"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.520Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "086c3781-ba42-4058-a12d-e58790c1c7c8",
           "node": {
             "id": "086c3781-ba42-4058-a12d-e58790c1c7c8",
@@ -121362,14 +121362,14 @@
           "id": "6b381a4d-048f-4969-ab65-a800be5528ef",
           "slug": "attack-on-kizu-castle-1477",
           "name": "Attack on Kizu Castle (1477)",
-          "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle, which its defenders burned.\n\nThe Hatakeyama link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1477, Ōuchi Masahiro attacked Kizu Castle on the route between Yamashiro and Yamato, and its defenders burned it. The attack supported Hatakeyama Yoshinari's campaign against the rival Masanaga faction and its allies.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Kizu Castle campaign of 1477"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.576Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "bba6c186-dc25-4928-b144-8c2b14b3cb1d",
           "node": {
             "id": "bba6c186-dc25-4928-b144-8c2b14b3cb1d",
@@ -121400,14 +121400,14 @@
           "id": "e57af790-995d-4d58-b746-d491096353e9",
           "slug": "capture-of-dakeyama-castle-1471",
           "name": "Capture of Dakeyama Castle (1471)",
-          "description_long": "In 1471, eastern forces captured Dakeyama Castle from the western coalition.\n\nThe Hatakeyama link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1471, eastern forces captured Dakeyama Castle, a western coalition stronghold in Kawachi. Hatakeyama Yoshinari had earlier held out there against forces supporting his rival Masanaga in the 1460–1463 siege.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Dakeyama Castle campaign of 1471"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.602Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35",
           "node": {
             "id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35",
@@ -121895,7 +121895,7 @@
           "id": "c3221f2c-1b56-4438-a07e-a54d8cc951c9",
           "slug": "tango-fuchu",
           "name": "Tango-Fuchū",
-          "description_long": "Tango was an Isshiki shugo province; the link represents nominal provincial authority rather than direct evidence of control over each household.",
+          "description_long": "Tango Fuchū was the provincial-center area near the north end of Amanohashidate. The Isshiki held the office of shugo, or military governor, of Tango; that office does not establish direct control over every settlement or household.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -121903,7 +121903,7 @@
             "Fuchū (Tango)"
           ],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-21T19:42:43.436Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "b817d488-1d90-4f30-b036-3ab53aec1365",
           "node": {
             "id": "b817d488-1d90-4f30-b036-3ab53aec1365",
@@ -121974,14 +121974,14 @@
           "id": "0603744d-5182-4696-9198-4760d550cf51",
           "slug": "first-siege-of-kannonji-castle-1468",
           "name": "First Siege of Kannonji Castle (1468)",
-          "description_long": "In 1468, Kyōgoku Katsuhide took Kannonji Castle from Rokkaku Takayori's defenders.\n\nThe Isshiki link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "In 1468, Kyōgoku Katsuhide attacked Kannonji Castle in Ōmi while its lord, Rokkaku Takayori, was fighting in Kyōto. The defenders surrendered after several days, illustrating how the Ōnin War's rival coalitions also fought over provincial strongholds.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "First Battle of Kannonji Castle"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.302Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "c713689e-c330-4fdf-9c76-973ba23ecb8f",
           "node": {
             "id": "c713689e-c330-4fdf-9c76-973ba23ecb8f",
@@ -122012,14 +122012,14 @@
           "id": "10a7b163-c444-4f2a-80fa-65f0709aed29",
           "slug": "second-siege-of-kannonji-castle-1468",
           "name": "Second Siege of Kannonji Castle (1468)",
-          "description_long": "In 1468, a Rokkaku–Kyōgoku coalition attacked Kannonji Castle again and its defenders withdrew.\n\nThe Isshiki link is geographic, not an assignment of the combatants; the 1467 view is not filtered by event date.",
+          "description_long": "Later in 1468, Kyōgoku Mochikiyo and Rokkaku Masataka attacked Kannonji Castle in Ōmi. Its defending commander, Yamanouchi Masatsuna, withdrew and the castle burned, continuing the struggle between rival branches and their allies.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Second Battle of Kannonji Castle"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-22T09:00:09.380Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "fcf82f30-db58-48f5-81b2-e4737f0e3ba5",
           "node": {
             "id": "fcf82f30-db58-48f5-81b2-e4737f0e3ba5",
@@ -123548,14 +123548,14 @@
           "id": "d68a7838-b7f0-4fd7-99f9-691592419bf3",
           "slug": "usuki-bungo",
           "name": "Usuki",
-          "description_long": "Bungo was an Ōtomo power base; the link represents the clan’s broader provincial sphere.",
+          "description_long": "Usuki was a coastal settlement on the Bungo Channel, east of the Ōtomo's principal base at Funai. Bungo was central to Ōtomo power, though their wider influence does not establish the details of local control at Usuki in 1467.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Usuki port"
           ],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-21T19:42:43.436Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "04f33a5b-d124-4d32-a663-ad64afc5253f",
           "node": {
             "id": "04f33a5b-d124-4d32-a663-ad64afc5253f",
@@ -123738,12 +123738,12 @@
           "id": "1fc9e59f-a48a-4626-9582-3cc88cba09a6",
           "slug": "hakata",
           "name": "Hakata",
-          "description_long": "The Ōuchi held Chikuzen's shugo office in 1467; their link represents nominal provincial authority, not exclusive control of this contested port.",
+          "description_long": "Hakata was a major trading port on the northern Kyūshū coast, frequented by merchants engaged in exchange with the Asian mainland. In 1467 the Ōuchi held the shugo office in Chikuzen, but their provincial authority should not be mistaken for exclusive control of the contested port.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-21T19:42:43.436Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "ce656cf5-f799-4d06-aaad-bcff2d1323d3",
           "node": {
             "id": "ce656cf5-f799-4d06-aaad-bcff2d1323d3",
@@ -123852,7 +123852,7 @@
           "id": "9afb0ce8-5ab7-4846-abfe-561c2a8a161c",
           "slug": "akamagaseki",
           "name": "Akamagaseki",
-          "description_long": "A port in the Ōuchi sphere in Nagato; the link denotes regional authority rather than exclusive control of maritime commerce.",
+          "description_long": "Akamagaseki stood beside the strait connecting the Inland Sea with waters off northern Kyūshū. It lay in Nagato, within the Ōuchi's regional sphere, although their authority did not give them exclusive control of maritime commerce.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -123860,7 +123860,7 @@
             "Shimonoseki"
           ],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-21T19:42:43.436Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "52c74d68-be44-499d-8437-452ac666049b",
           "node": {
             "id": "52c74d68-be44-499d-8437-452ac666049b",
@@ -125033,14 +125033,14 @@
           "id": "e048253a-60a6-4c7a-bb42-0f934290f1de",
           "slug": "tarui-mino",
           "name": "Tarui",
-          "description_long": "Mino was a Toki shugo province; the link denotes nominal regional authority, not a claim of exclusive local possession.",
+          "description_long": "Tarui was a settlement in western Mino on a route later known as the Nakasendō. The Toki held the shugo office in Mino, though their provincial authority does not establish exclusive possession of Tarui in 1467.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Tarui (Mino)"
           ],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-21T19:42:43.436Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "7a7a9eda-45ac-4018-9907-61075488b5a4",
           "node": {
             "id": "7a7a9eda-45ac-4018-9907-61075488b5a4",
@@ -125442,14 +125442,14 @@
           "id": "82374a46-1e10-4d77-9045-68ae6f05747b",
           "slug": "tobiyama-castle",
           "name": "Tobiyama Castle",
-          "description_long": "The Haga were prominent retainers of the Utsunomiya; the link represents that subordinate relationship.",
+          "description_long": "Tobiyama was a river-terrace fortification near the Kinugawa in Shimotsuke. It is associated with the Haga, a prominent family of Utsunomiya retainers, rather than a principal residence of the Utsunomiya themselves.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Tobiyama-jō"
           ],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-21T19:42:43.436Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "57017712-ca2a-4d11-a794-a621cc6b4514",
           "node": {
             "id": "57017712-ca2a-4d11-a794-a621cc6b4514",
@@ -125823,7 +125823,7 @@
           "id": "a2fbd5b7-cd67-47c1-a338-380f3f36eb38",
           "slug": "namioka-castle",
           "name": "Namioka Castle",
-          "description_long": "The fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates its construction to the 1460s, but its precise status in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. The castle fell to Ōura Tamenobu in 1578.\n\nThe Namioka link reflects the castle's historical association, not proof it had been built by 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+          "description_long": "The fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates its construction to the 1460s, but its precise status in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. The castle fell to Ōura Tamenobu in 1578.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -125831,7 +125831,7 @@
             "Namioka-jō"
           ],
           "createdAt": "2026-12-21T19:42:43.436Z",
-          "updatedAt": "2026-12-22T09:36:57.534Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "f98ef859-39d1-4eb8-b6fa-5958e36e7d63",
           "node": {
             "id": "f98ef859-39d1-4eb8-b6fa-5958e36e7d63",
@@ -125862,14 +125862,14 @@
           "id": "9f857993-dfdf-4718-b598-1d7e4772721f",
           "slug": "ushirogata-mutsu",
           "name": "Ushirogata",
-          "description_long": "A coastal district on Mutsu Bay north of Aburakawa. The coordinates mark modern Ushirogata, an approximate reference for the historical Noda-Tamagawa landing.\n\nA later chronicle records a Namioka grant of the landing to the Kakizaki in 1560; it does not establish Namioka control there in 1467.\n\nThe Namioka link reflects that later association rather than verified control in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+          "description_long": "A coastal district on Mutsu Bay north of Aburakawa. The coordinates mark modern Ushirogata, an approximate reference for the historical Noda-Tamagawa landing.\n\nA later chronicle records a Namioka grant of the landing to the Kakizaki in 1560; it does not establish Namioka control there in 1467.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Noda-Tamagawa"
           ],
           "createdAt": "2026-12-22T09:36:57.716Z",
-          "updatedAt": "2026-12-22T09:36:57.716Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "61274382-e0c7-49ca-b443-ef73a3930270",
           "node": {
             "id": "61274382-e0c7-49ca-b443-ef73a3930270",
@@ -125900,14 +125900,14 @@
           "id": "0f41afd6-b950-47fe-a94e-8d2ddffecb20",
           "slug": "kichinai-mutsu",
           "name": "Kichinai",
-          "description_long": "A district south of Namioka associated with the site traditionally called Kichinai-date. Coordinates mark the modern district, not the unverified extent of the historic residence.\n\nCeramics found nearby are thought to date from the 14th to 15th centuries. The Kitabatake may have stayed here before establishing themselves at Namioka, but the site has not been investigated and that association remains uncertain.\n\nThe Namioka link reflects this possible regional association, not verified control in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+          "description_long": "A district south of Namioka associated with the site traditionally called Kichinai-date. Coordinates mark the modern district, not the unverified extent of the historic residence.\n\nCeramics found nearby are thought to date from the 14th to 15th centuries. The Kitabatake may have stayed here before establishing themselves at Namioka, but the site has not been investigated and that association remains uncertain.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
             "Kichinai (Mutsu)"
           ],
           "createdAt": "2026-12-22T09:36:57.770Z",
-          "updatedAt": "2026-12-22T09:36:57.770Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "4706f609-b0cb-420a-b432-52ecd8a5b373",
           "node": {
             "id": "4706f609-b0cb-420a-b432-52ecd8a5b373",
@@ -125938,7 +125938,7 @@
           "id": "f61488e3-464d-4cfa-aea5-c9c76d915209",
           "slug": "kawahara-gosho",
           "name": "Kawahara Gosho",
-          "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.\n\nThe Namioka link reflects the branches' historical relationship, not proof of this residence in 1467. The marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
+          "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule.",
           "image_url": null,
           "detail_url": null,
           "alternate_spellings": [
@@ -125946,7 +125946,7 @@
             "Kawara Gosho"
           ],
           "createdAt": "2026-12-22T09:36:57.834Z",
-          "updatedAt": "2026-12-22T09:36:57.834Z",
+          "updatedAt": "2026-12-24T22:50:20.841Z",
           "node_id": "29b60eb9-6aef-462f-a865-9a1ff4600c72",
           "node": {
             "id": "29b60eb9-6aef-462f-a865-9a1ff4600c72",

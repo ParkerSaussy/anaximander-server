@@ -265,11 +265,9 @@ unlinked; the battles and data3/data4 sites described below use different
 grouping criteria. These numeric references also require UUID mapping on import.
 
 The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
-links use the approximate 1467 polygon containing each marker, **not**
-necessarily a participant or the clan controlling the battlefield. In
-particular, the Kannonji sieges fall within the seeded Isshiki polygon; this
-is a geographic grouping, not a claim that Isshiki fought there. Several
-locations use a temple, castle, or wider district as an approximation;
+clan associations reflect participants or a substantive historical connection
+to the event rather than the approximate polygon containing each marker.
+Several locations use a temple, castle, or wider district as an approximation;
 separate events at the same castle share coordinates and may overlap on a map.
 The 1467 view is not date-filtered, so it also returns these later battles.
 Marker sizes reflect relative historical significance rather than known troop

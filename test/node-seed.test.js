@@ -87,6 +87,12 @@ test('layer-node seeds reference existing instances without duplicate pairs', ()
     }
 });
 
+test('site descriptions do not describe internal clan links', () => {
+    for (const instance of instances) {
+        assert.doesNotMatch(instance.description_long, /\b(?:the|their|an?) (?:\w+ )?link\b|\b1467 view is not filtered\b/i, instance.slug);
+    }
+});
+
 test('1467 clan links exclude later sites and retain documented clan associations', () => {
     const nodeBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance.id]));
     const layerBySlug = Object.fromEntries(layerInstances.map((layer) => [layer.slug, layer.id]));
@@ -290,27 +296,27 @@ test('data3 settlements have separate nodes and the requested regional clan link
     }
 });
 
-test('Ōnin War battles are dated and linked to their geographic layer', () => {
+test('Ōnin War battles are dated and associated with historically relevant clans', () => {
     const nodeBySlug = Object.fromEntries(nodes.map((node) => [node.slug, node]));
     const instanceBySlug = Object.fromEntries(instances.map((instance) => [instance.slug, instance]));
     const layerBySlug = Object.fromEntries(layerInstances.map((layer) => [layer.slug, layer.id]));
     const battleType = types.find((type) => type.slug === 'battle').id;
     const battles = [
-        ['battle-of-goryo-1467', 1467, 'ashikaga-clan'],
+        ['battle-of-goryo-1467', 1467, 'hatakeyama-clan'],
         ['battle-of-kamigyo-1467', 1467, 'ashikaga-clan'],
-        ['battle-of-higashi-iwakura-1467', 1467, 'ashikaga-clan'],
+        ['battle-of-higashi-iwakura-1467', 1467, 'ouchi-clan'],
         ['battle-of-shokokuji-1467', 1467, 'ashikaga-clan'],
-        ['first-siege-of-kannonji-castle-1468', 1468, 'isshiki-clan'],
-        ['capture-of-funaokayama-castle-1468', 1468, 'ashikaga-clan'],
-        ['horinji-bridge-campaign-1468', 1468, 'ashikaga-clan'],
-        ['second-siege-of-kannonji-castle-1468', 1468, 'isshiki-clan'],
-        ['attack-on-shiba-yakushido-1469', 1469, 'ashikaga-clan'],
-        ['battle-of-nishioka-1469', 1469, 'ashikaga-clan'],
-        ['siege-of-wakae-castle-1470', 1470, 'ashikaga-clan'],
-        ['fighting-around-kizu-1470', 1470, 'hatakeyama-clan'],
+        ['first-siege-of-kannonji-castle-1468', 1468, 'kyogoku-clan'],
+        ['capture-of-funaokayama-castle-1468', 1468, 'hosokawa-clan'],
+        ['horinji-bridge-campaign-1468', 1468, 'hosokawa-clan'],
+        ['second-siege-of-kannonji-castle-1468', 1468, 'kyogoku-clan'],
+        ['attack-on-shiba-yakushido-1469', 1469, 'yamana-clan'],
+        ['battle-of-nishioka-1469', 1469, 'hatakeyama-clan'],
+        ['siege-of-wakae-castle-1470', 1470, 'hatakeyama-clan'],
+        ['fighting-around-kizu-1470', 1470, 'ouchi-clan'],
         ['capture-of-dakeyama-castle-1471', 1471, 'hatakeyama-clan'],
         ['capture-of-dakeyama-castle-1477', 1477, 'hatakeyama-clan'],
-        ['battle-of-wakae-castle-1477', 1477, 'ashikaga-clan'],
+        ['battle-of-wakae-castle-1477', 1477, 'hatakeyama-clan'],
         ['attack-on-kizu-castle-1477', 1477, 'hatakeyama-clan'],
     ];
 
@@ -323,11 +329,7 @@ test('Ōnin War battles are dated and linked to their geographic layer', () => {
         assert.match(node.description_long, new RegExp(String(year)), slug);
         assert.match(instance.description_long, new RegExp(String(year)), slug);
         assert.match(node.description_long, /\n\n/, slug);
-        assert.match(instance.description_long, /\n\nThe (?:Ashikaga|Isshiki|Hatakeyama) link is geographic/, slug);
-        assert.match(instance.description_long, /geographic/, slug);
-        if (year > 1467) {
-            assert.match(instance.description_long, /1467 view is not filtered/, slug);
-        }
+        assert.doesNotMatch(instance.description_long, /\b(?:the|their) (?:\w+ )?link\b|\b1467 view\b/i, slug);
         assert.deepEqual(
             layerNodes.filter((link) => link.node_instance_id === instance.id)
                 .map((link) => link.layer_instance_id),

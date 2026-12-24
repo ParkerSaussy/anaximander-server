@@ -14,7 +14,11 @@ async function getContexts(db, transaction) {
     const { Context } = (db || getDatabase()).models;
     const contexts = await Context.findAll({
         attributes: contextFields,
-        include: [{ association: 'Views', attributes: ['id', 'name', 'index', 'timeframe'], required: false }],
+        include: [{
+            association: 'Views',
+            attributes: ['id', 'name', 'index', 'timeframe', 'description_long'],
+            required: false,
+        }],
         ...(transaction && { transaction }),
     });
 
@@ -22,7 +26,13 @@ async function getContexts(db, transaction) {
         const plain = context.get({ plain: true });
         return {
             ...Object.fromEntries(contextFields.map((field) => [field, plain[field]])),
-            views: plain.Views.map((view) => ({ id: view.id, name: view.name, index: view.index, timeframe: view.timeframe })),
+            views: plain.Views.map((view) => ({
+                id: view.id,
+                name: view.name,
+                index: view.index,
+                timeframe: view.timeframe,
+                description_long: view.description_long,
+            })),
         };
     });
 }

@@ -63323,37 +63323,43 @@
               "id": "d70239db-8491-4487-b690-cf4bb9c4ae55",
               "name": "Ōnin War - Outbreak",
               "index": 1,
-              "timeframe": "1467 CE"
+              "timeframe": "1467 CE",
+              "description_long": "The outbreak of the Ōnin War, marking the beginning of a 10-year period of intense conflict centering around Kyoto, leading to the eventual dissolution of the Ashikaga shogunate."
             },
             {
               "id": "5e8f8dc1-2bea-46d0-ba15-f1a324473586",
               "name": "Ōnin War - Aftermath",
               "index": 2,
-              "timeframe": "1477 CE"
+              "timeframe": "1477 CE",
+              "description_long": "The conclusion of the Ōnin War, resulting in widespread devastation in Kyoto and the further weakening of the Ashikaga shogunate."
             },
             {
               "id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
               "name": "Battle of Okehazama",
               "index": 3,
-              "timeframe": "1560 CE"
+              "timeframe": "1560 CE",
+              "description_long": "The Battle of Okehazama, where Oda Nobunaga achieved a decisive victory against Imagawa Yoshimoto, marking a significant turning point in the Sengoku period."
             },
             {
               "id": "5fbaab78-c0a2-481d-8793-f9367d002617",
               "name": "Battle of Nagashino",
               "index": 4,
-              "timeframe": "1575 CE"
+              "timeframe": "1575 CE",
+              "description_long": "The Battle of Nagashino, where Oda Nobunaga and Tokugawa Ieyasu defeated Takeda Katsuyori, showcasing the effective use of firearms in Japanese warfare."
             },
             {
               "id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
               "name": "Battle of Sekigahara",
               "index": 5,
-              "timeframe": "1600 CE"
+              "timeframe": "1600 CE",
+              "description_long": "The Battle of Sekigahara, a decisive conflict that led to the establishment of the Tokugawa shogunate and the beginning of the Edo period."
             },
             {
               "id": "56e10b9e-7816-472d-903f-dbdc219a0da2",
               "name": "Siege of Osaka",
               "index": 6,
-              "timeframe": "1614-1615 CE"
+              "timeframe": "1614-1615 CE",
+              "description_long": "The Siege of Osaka, where Tokugawa Ieyasu eliminated the Toyotomi clan, solidifying the Tokugawa shogunate's control over Japan. Tokugawa Ieyasu's victory marked the end of major military opposition to his rule, and would last until the Meiji Restoration in 1868."
             }
           ]
         }

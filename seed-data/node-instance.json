@@ -8,7 +8,7 @@
             "Kyoto",
             "Heian-kyō"
         ],
-        "description_long": "In 1467 the imperial capital was also the seat of the Ashikaga shogunate. Rival military houses fought there during the Ōnin War."
+        "description_long": "In 1467 Kyōto was both the imperial capital and the seat of Ashikaga Yoshimasa's shogunate. Rivalries over the shogunal succession and the leadership of powerful warrior families helped draw the Hosokawa and Yamana coalitions into open conflict in the city.\n\nFighting around the shogunal palace and across the capital devastated neighborhoods, temples, and residences. The war that began here continued for a decade and weakened the shogunate's already strained authority."
     },
     {
         "id": 2,
@@ -19,7 +19,7 @@
             "Muromachi Palace",
             "Flower Palace"
         ],
-        "description_long": "Ashikaga Yoshimasa's shogunal residence stood in Kyōto's Muromachi district at the outbreak of the Ōnin War."
+        "description_long": "At the outbreak of the Ōnin War in 1467, the Hana no Gosho was the residence of shogun Ashikaga Yoshimasa. Its position in Kyōto made the palace a political and strategic focus for the rival warrior coalitions; possession of the shogun gave the eastern camp an important claim to legitimacy."
     },
     {
         "id": 3,
@@ -27,7 +27,7 @@
         "name": "Sakai",
         "slug": "sakai",
         "alternate_spellings": [],
-        "description_long": "Sakai lay in Izumi, where the Hosokawa held shugo authority; its merchants and port were important to regional trade."
+        "description_long": "In 1467 Sakai lay in Izumi, where the Hosokawa held the office of shugo. Its port and merchants connected the province with traffic around Osaka Bay and the Inland Sea, although provincial office did not mean the clan directly controlled every commercial transaction."
     },
     {
         "id": 4,
@@ -38,7 +38,7 @@
             "Hyogo",
             "Hyōgo-no-tsu"
         ],
-        "description_long": "The port lay in Settsu, a province associated with Hosokawa shugo authority."
+        "description_long": "Hyōgo lay in Settsu, a province associated with Hosokawa shugo authority. During the Ōnin War the harbor was an important route into the capital region: Ōuchi Masahiro landed there with western reinforcements before advancing toward Kyōto."
     },
     {
         "id": 5,
@@ -67,7 +67,7 @@
             "Matsuyama Castle",
             "Takahashi Castle"
         ],
-        "description_long": "Bitchū's Hosokawa shugo governed the province through local representatives; later castle holders included the Shō and Mimura."
+        "description_long": "Bitchū was associated with Hosokawa shugo authority, exercised in the province through local representatives. The mountain castle's later holders included the Shō and Mimura; their later possession should not be assumed to describe its precise occupation in 1467."
     },
     {
         "id": 8,
@@ -75,7 +75,7 @@
         "name": "Wakae Castle",
         "slug": "wakae-castle",
         "alternate_spellings": [],
-        "description_long": "Kawachi was a Hatakeyama shugo province; the house's rival succession lines fought on opposite sides in the Ōnin War."
+        "description_long": "Kawachi was a Hatakeyama shugo province, and rival Hatakeyama succession lines joined opposing sides in the Ōnin War. Wakae Castle later became a major objective in their struggle: Yoshinari failed to take it in 1470 but captured it from Masanaga's forces in 1477."
     },
     {
         "id": 9,
@@ -93,7 +93,7 @@
         "alternate_spellings": [
             "Hojozu"
         ],
-        "description_long": "Hōjōzu was an Etchū port and administrative center in a province under Hatakeyama shugo authority."
+        "description_long": "Hōjōzu was a port and administrative center in Etchū, where the Hatakeyama held shugo authority. Its position on Toyama Bay placed the province's administration near coastal trade routes, though the office alone does not establish direct control of every merchant or neighborhood."
     },
     {
         "id": 11,
@@ -101,7 +101,7 @@
         "name": "Nanao Castle",
         "slug": "nanao-castle",
         "alternate_spellings": [],
-        "description_long": "A stronghold of the Noto branch of the Hatakeyama."
+        "description_long": "Nanao Castle was associated with the Noto branch of the Hatakeyama, distinct from the rival Kawachi lines prominent in the Ōnin War. Its mountain position above Nanao Bay made it an important regional stronghold in the family's Noto sphere."
     },
     {
         "id": 12,
@@ -111,7 +111,7 @@
         "alternate_spellings": [
             "Kiyosu-jō"
         ],
-        "description_long": "Owari was nominally governed by the Shiba shugo, with substantial authority exercised by deputy houses."
+        "description_long": "In 1467 Owari was nominally governed by the Shiba shugo, while deputy families exercised substantial local authority. Kiyosu's later prominence under the Oda should not be read as proof that the province's political arrangements were already the same at the outbreak of the Ōnin War."
     },
     {
         "id": 13,
@@ -119,7 +119,7 @@
         "name": "Mitsuke",
         "slug": "mitsuke-totomi",
         "alternate_spellings": [],
-        "description_long": "Mitsuke was a historic Tōtōmi provincial center; the province was associated with Shiba shugo authority."
+        "description_long": "Mitsuke was a historic center of Tōtōmi, a province associated with Shiba shugo authority. Its provincial role placed it within the wider territory claimed by the Shiba, without establishing how much direct control the family exercised over the settlement in 1467."
     },
     {
         "id": 14,
@@ -129,7 +129,7 @@
         "alternate_spellings": [
             "Ichijodani"
         ],
-        "description_long": "The Asakura, originally connected with the Shiba's administration of Echizen, made Ichijōdani their regional center during the later 15th century."
+        "description_long": "The Asakura were connected with the Shiba's administration of Echizen before building an independent power base. Ichijōdani became their regional center later in the 15th century; its subsequent growth should not be assumed to have been complete in 1467."
     },
     {
         "id": 15,
@@ -137,7 +137,7 @@
         "name": "Miyazu",
         "slug": "miyazu",
         "alternate_spellings": [],
-        "description_long": "Miyazu lay in Tango, where the Isshiki held shugo authority."
+        "description_long": "Miyazu lay on the Tango coast, in a province where the Isshiki held the office of shugo. Its location on the bay places it within the family's wider provincial sphere, but the available evidence does not establish direct Isshiki control of every part of the settlement in 1467."
     },
     {
         "id": 16,
@@ -158,7 +158,7 @@
             "Gassan-Toda Castle",
             "Toda Castle"
         ],
-        "description_long": "In Izumo, the Amago served as deputies to the Kyōgoku before emerging as an independent regional power."
+        "description_long": "The Kyōgoku held shugo authority in Izumo, where the Amago served as deputies. Gassantoda later became the Amago's principal stronghold as their power grew; the castle's later history should not be treated as evidence of independent Amago rule in 1467."
     },
     {
         "id": 18,
@@ -190,7 +190,7 @@
         "alternate_spellings": [
             "Kawate Castle"
         ],
-        "description_long": "A seat associated with the Toki shugo of Mino."
+        "description_long": "Kawarade was associated with the Toki shugo of Mino and their provincial government. In 1467 the Toki's formal authority coexisted with the power of local retainers and deputies, making the residence part of a broader and contested regional hierarchy."
     },
     {
         "id": 21,

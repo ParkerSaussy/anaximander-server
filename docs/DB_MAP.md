@@ -130,9 +130,13 @@ Background references consulted include Britannica's
 [Ōnin War](https://www.britannica.com/event/Onin-War), the accounts of the
 [Kyōtoku conflict](https://en.wikipedia.org/wiki/Ky%C5%8Dtoku_incident),
 [Ōuchi](https://en.wikipedia.org/wiki/%C5%8Cuchi_clan), and
-[Nanbu](https://en.wikipedia.org/wiki/Nanbu_clan). These do not individually
-verify every clan entry; further source review is needed, especially for the
-regional situations of 1467.
+[Nanbu](https://en.wikipedia.org/wiki/Nanbu_clan), as well as accounts of
+[Mogami](https://en.wikipedia.org/wiki/Mogami_clan),
+[Satomi](https://en.wikipedia.org/wiki/Satomi_clan),
+[Imagawa Yoshitada](https://en.wikipedia.org/wiki/Imagawa_Yoshitada), and
+[Yuzuki Castle](https://en.wikipedia.org/wiki/Yuzuki_Castle). These do not
+individually verify every clan entry; further source review is needed,
+especially for the regional situations of 1467.
 
 | Field | Type | Req | Description |
 |---|---|---|---|

@@ -235,13 +235,23 @@ A context classification. **Links to:** parent of `Context`.
 ### `View`
 
 A named view with an optional timeframe and era convention. **Links to:** optionally
-`Context` and `ViewType`; parent of `LayerInstance`.
+`Context` and `ViewType`; parent of `LayerInstance`. Seeded descriptions cover
+the event's background, principal actors, and later consequences. References
+include Britannica on the [Ōnin War](https://www.britannica.com/event/Onin-War),
+[Ashikaga Yoshimasa](https://www.britannica.com/biography/Ashikaga-Yoshimasa),
+[Oda Nobunaga](https://www.britannica.com/biography/Oda-Nobunaga),
+[Nagashino](https://www.britannica.com/event/Battle-of-Nagashino),
+[Sekigahara](https://www.britannica.com/event/Battle-of-Sekigahara), and
+[Tokugawa Ieyasu](https://www.britannica.com/biography/Tokugawa-Ieyasu), and
+the accounts of [Okehazama](https://en.wikipedia.org/wiki/Battle_of_Okehazama)
+and the [siege of Ōsaka](https://en.wikipedia.org/wiki/Siege_of_Osaka).
 
 | Field | Type | Req | Description |
 |---|---|---|---|
 | `id` | uuid PK | Yes | View identifier. |
 | `name` | varchar | Yes | View name. |
 | `slug` | varchar | Yes | View slug. |
+| `description_long` | text | No | Event background and historical significance. |
 | `timeframe` | varchar | No | Timeframe associated with the view, as free text. |
 | `convention` | enum (`CE`, `BCE`, `BC`, `AD`) | No | Era convention. |
 | `index` | integer | No | Optional view index value; not a database index. |

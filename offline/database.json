@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-24T22:17:11.384Z",
+  "exportedAt": "2026-12-24T22:22:46.605Z",
   "tables": {
     "Context": [
       {
@@ -63215,10 +63215,10 @@
         "timeframe": "1467 CE",
         "index": 1,
         "createdAt": "2026-12-21T19:42:42.626Z",
-        "updatedAt": "2026-12-22T09:57:22.106Z",
+        "updatedAt": "2026-12-24T22:22:39.289Z",
         "view_type_id": "6170ab32-a380-4855-85b4-94884b621bfc",
         "context_id": "e267b462-6b6b-4558-8a8d-fa1584889c9a",
-        "description_long": "The outbreak of the Ōnin War, marking the beginning of a 10-year period of intense conflict centering around Kyoto, leading to the eventual dissolution of the Ashikaga shogunate."
+        "description_long": "By 1467, the Ashikaga shogunate's authority was strained by rival warrior houses, disputed offices, and conflicts in the provinces. Shogun Ashikaga Yoshimasa had designated his brother Yoshimi as his successor, but the birth of his son Yoshihisa in 1465 complicated the succession. Disputes within powerful families, including the Hatakeyama and Shiba, became entangled with the struggle for influence at the shogunal court.\n\nTwo great coalitions formed around Hosokawa Katsumoto and his father-in-law, Yamana Sōzen. Their Eastern and Western armies gathered in Kyōto; despite their names, the camps brought together lords with varied regional interests rather than dividing Japan neatly in two. Fighting between rival Hatakeyama claimants preceded the wider confrontation, and in 1467 battles between the coalitions turned the capital's mansions, streets, and temples into a battlefield. Ōuchi Masahiro later brought important western reinforcements to the Yamana side.\n\nThe fighting devastated neighborhoods and displaced residents as fires and looting spread through Kyōto. The war also intersected with conflicts beyond the capital, where local families pursued their own claims and alliances. The map shows a moment at the outbreak, not fixed borders or proof that every clan took part in the capital's fighting.\n\nNeither side secured a lasting settlement. Both principal leaders died in 1473, and the Kyōto war subsided in 1477, leaving a damaged capital and continuing provincial struggles. The conflict is often treated as a starting point for the Sengoku, or Warring States, period, although regional disorder had earlier roots; the Ashikaga shogunate survived until 1573, long after its authority had weakened."
       },
       {
         "id": "5e8f8dc1-2bea-46d0-ba15-f1a324473586",
@@ -63227,10 +63227,10 @@
         "timeframe": "1477 CE",
         "index": 2,
         "createdAt": "2026-12-21T19:42:42.626Z",
-        "updatedAt": "2026-12-22T09:57:22.135Z",
+        "updatedAt": "2026-12-24T22:22:39.289Z",
         "view_type_id": "6170ab32-a380-4855-85b4-94884b621bfc",
         "context_id": "e267b462-6b6b-4558-8a8d-fa1584889c9a",
-        "description_long": "The conclusion of the Ōnin War, resulting in widespread devastation in Kyoto and the further weakening of the Ashikaga shogunate."
+        "description_long": "By 1477, a decade of intermittent fighting between the coalitions of Hosokawa Katsumoto and Yamana Sōzen had left much of Kyōto burned, looted, or abandoned. Both leaders had died in 1473, but their followers continued to fight, and the quarrels over family succession and provincial offices that had drawn warriors to the capital were not simply resolved by their deaths.\n\nShogun Ashikaga Yoshimasa had retired in 1473 in favor of his young son Yoshihisa, while the rival claims and alliances around the shogunate continued to shift. In 1477 Ōuchi Masahiro, a major supporter of the Western coalition, withdrew from Kyōto to his western domains. The departure of provincial forces brought the capital's war to a close without a comprehensive peace or a decisive settlement of every underlying dispute.\n\nKyōto's residents faced the work of rebuilding homes, temples, and livelihoods, while warriors returned to regions where local rivalries persisted. The Ashikaga shogunate remained in existence, but its capacity to command provincial lords was weakened; the decades that followed saw the growth of competing regional powers. The war's ending therefore marks a transition into continuing Sengoku conflicts, not an immediate collapse of all central authority."
       },
       {
         "id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
@@ -63239,10 +63239,10 @@
         "timeframe": "1560 CE",
         "index": 3,
         "createdAt": "2026-12-21T19:42:42.626Z",
-        "updatedAt": "2026-12-22T09:57:22.161Z",
+        "updatedAt": "2026-12-24T22:22:39.289Z",
         "view_type_id": "6170ab32-a380-4855-85b4-94884b621bfc",
         "context_id": "e267b462-6b6b-4558-8a8d-fa1584889c9a",
-        "description_long": "The Battle of Okehazama, where Oda Nobunaga achieved a decisive victory against Imagawa Yoshimoto, marking a significant turning point in the Sengoku period."
+        "description_long": "In 1560, Oda Nobunaga was consolidating his position in Owari while Imagawa Yoshimoto commanded a powerful domain to the east. Yoshimoto's army advanced into Owari through territory contested by the two houses. Among the Imagawa's subordinate commanders was Matsudaira Motoyasu, the future Tokugawa Ieyasu, whose family lands lay in neighboring Mikawa.\n\nAt Okehazama, Nobunaga struck Yoshimoto's forces with a much smaller army. The attack took place amid a sudden rainstorm, and Yoshimoto was killed in the fighting. The precise course of the action is debated, but the loss of the Imagawa leader transformed the balance of power in the region.\n\nMotoyasu returned to Mikawa and began to establish his independence from the Imagawa, eventually allying with Nobunaga. Nobunaga gained room to expand beyond Owari and, in 1568, entered Kyōto in support of Ashikaga Yoshiaki. Okehazama was a major step in his rise, not the completion of unification: Nobunaga died in 1582, and subsequent campaigns by Toyotomi Hideyoshi and Tokugawa Ieyasu reshaped Japan further."
       },
       {
         "id": "5fbaab78-c0a2-481d-8793-f9367d002617",
@@ -63251,10 +63251,10 @@
         "timeframe": "1575 CE",
         "index": 4,
         "createdAt": "2026-12-21T19:42:42.626Z",
-        "updatedAt": "2026-12-22T09:57:22.187Z",
+        "updatedAt": "2026-12-24T22:22:39.289Z",
         "view_type_id": "6170ab32-a380-4855-85b4-94884b621bfc",
         "context_id": "e267b462-6b6b-4558-8a8d-fa1584889c9a",
-        "description_long": "The Battle of Nagashino, where Oda Nobunaga and Tokugawa Ieyasu defeated Takeda Katsuyori, showcasing the effective use of firearms in Japanese warfare."
+        "description_long": "In 1575, Takeda Katsuyori advanced into Mikawa and besieged Nagashino Castle, a Tokugawa stronghold. Tokugawa Ieyasu appealed to his ally Oda Nobunaga, and their combined forces came to relieve the garrison. The campaign followed years of competition between the Takeda and Tokugawa for influence and territory in central Japan.\n\nThe allied army met the Takeda near Shitaragahara, where terrain and wooden barriers helped protect its position. Matchlock firearms, used alongside other weapons and troops, contributed to the defeat of Katsuyori's attacking forces. Popular accounts often present the battle as a simple victory of guns over cavalry, but the details of troop deployment and the famous story of rotating volleys remain debated.\n\nThe defeat cost the Takeda many experienced retainers and weakened Katsuyori's position, although his house survived and continued to campaign for several years. In 1582 Oda and Tokugawa forces destroyed the Takeda domain. Nagashino illustrates both the growing importance of firearms and the continuing importance of fortifications, alliances, and coordinated armies in Sengoku warfare."
       },
       {
         "id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
@@ -63263,10 +63263,10 @@
         "timeframe": "1600 CE",
         "index": 5,
         "createdAt": "2026-12-21T19:42:42.626Z",
-        "updatedAt": "2026-12-22T09:57:22.213Z",
+        "updatedAt": "2026-12-24T22:22:39.289Z",
         "view_type_id": "6170ab32-a380-4855-85b4-94884b621bfc",
         "context_id": "e267b462-6b6b-4558-8a8d-fa1584889c9a",
-        "description_long": "The Battle of Sekigahara, a decisive conflict that led to the establishment of the Tokugawa shogunate and the beginning of the Edo period."
+        "description_long": "After Toyotomi Hideyoshi's death in 1598, his young heir Hideyori depended on a group of powerful regents and administrators to preserve his inheritance. Tensions grew as Tokugawa Ieyasu built alliances and other leaders feared his growing influence. Ishida Mitsunari helped organize a coalition against him, drawing together lords with differing interests and loyalties.\n\nIn 1600 the opposing armies met at Sekigahara in central Japan. Ieyasu's Eastern coalition fought forces associated with the Western coalition, though neither side was exclusively eastern or western. During the battle Kobayakawa Hideaki turned against the Western forces, while other contingents did not commit fully; the Western army broke, and Mitsunari was subsequently captured and executed.\n\nVictory allowed Ieyasu to reward allies and reduce, transfer, or dispossess opponents, creating a more favorable political order. He became shogun in 1603, beginning the Tokugawa or Edo period, but Hideyori and the Toyotomi household remained at Ōsaka. Their final defeat came in the Ōsaka campaigns of 1614–1615, after which Tokugawa rule continued until the nineteenth century."
       },
       {
         "id": "56e10b9e-7816-472d-903f-dbdc219a0da2",
@@ -63275,10 +63275,10 @@
         "timeframe": "1614-1615 CE",
         "index": 6,
         "createdAt": "2026-12-21T19:42:42.626Z",
-        "updatedAt": "2026-12-22T09:57:22.240Z",
+        "updatedAt": "2026-12-24T22:22:39.289Z",
         "view_type_id": "6170ab32-a380-4855-85b4-94884b621bfc",
         "context_id": "e267b462-6b6b-4558-8a8d-fa1584889c9a",
-        "description_long": "The Siege of Osaka, where Tokugawa Ieyasu eliminated the Toyotomi clan, solidifying the Tokugawa shogunate's control over Japan. Tokugawa Ieyasu's victory marked the end of major military opposition to his rule, and would last until the Meiji Restoration in 1868."
+        "description_long": "After Sekigahara and the establishment of the Tokugawa shogunate in 1603, Toyotomi Hideyori and his mother Yodo-dono remained at the formidable Ōsaka Castle. Their household retained prestige and wealth as the legacy of Hideyori's father, Toyotomi Hideyoshi. Relations with retired shogun Tokugawa Ieyasu deteriorated, and the gathering of many masterless warriors at Ōsaka added to the tension.\n\nIn the winter of 1614, forces led by Ieyasu and shogun Tokugawa Hidetada surrounded the castle. Its defenders, including Sanada Nobushige, resisted the attacks, and a negotiated settlement ended the winter campaign; the castle's outer defenses were then dismantled and its moats filled. Fighting resumed in the summer of 1615, when Tokugawa armies defeated the defenders and Ōsaka Castle fell. Hideyori and Yodo-dono died as the castle was destroyed.\n\nThe fall of Ōsaka ended the Toyotomi house as a rival center of national power and removed a major focus of armed opposition to the Tokugawa. The shogunate went on to regulate the warrior lords and maintain a more durable political order, though its peace did not mean an end to every form of unrest. Tokugawa government lasted until the political upheavals of 1867–1868 and the Meiji Restoration."
       }
     ],
     "ViewType": [
@@ -63297,12 +63297,12 @@
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-24T22:17:11.384Z"
+      "snapshot_exported_at": "2026-12-24T22:22:46.605Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-24T22:17:11.384Z",
+      "snapshot_exported_at": "2026-12-24T22:22:46.605Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -63324,42 +63324,42 @@
               "name": "Ōnin War - Outbreak",
               "index": 1,
               "timeframe": "1467 CE",
-              "description_long": "The outbreak of the Ōnin War, marking the beginning of a 10-year period of intense conflict centering around Kyoto, leading to the eventual dissolution of the Ashikaga shogunate."
+              "description_long": "By 1467, the Ashikaga shogunate's authority was strained by rival warrior houses, disputed offices, and conflicts in the provinces. Shogun Ashikaga Yoshimasa had designated his brother Yoshimi as his successor, but the birth of his son Yoshihisa in 1465 complicated the succession. Disputes within powerful families, including the Hatakeyama and Shiba, became entangled with the struggle for influence at the shogunal court.\n\nTwo great coalitions formed around Hosokawa Katsumoto and his father-in-law, Yamana Sōzen. Their Eastern and Western armies gathered in Kyōto; despite their names, the camps brought together lords with varied regional interests rather than dividing Japan neatly in two. Fighting between rival Hatakeyama claimants preceded the wider confrontation, and in 1467 battles between the coalitions turned the capital's mansions, streets, and temples into a battlefield. Ōuchi Masahiro later brought important western reinforcements to the Yamana side.\n\nThe fighting devastated neighborhoods and displaced residents as fires and looting spread through Kyōto. The war also intersected with conflicts beyond the capital, where local families pursued their own claims and alliances. The map shows a moment at the outbreak, not fixed borders or proof that every clan took part in the capital's fighting.\n\nNeither side secured a lasting settlement. Both principal leaders died in 1473, and the Kyōto war subsided in 1477, leaving a damaged capital and continuing provincial struggles. The conflict is often treated as a starting point for the Sengoku, or Warring States, period, although regional disorder had earlier roots; the Ashikaga shogunate survived until 1573, long after its authority had weakened."
             },
             {
               "id": "5e8f8dc1-2bea-46d0-ba15-f1a324473586",
               "name": "Ōnin War - Aftermath",
               "index": 2,
               "timeframe": "1477 CE",
-              "description_long": "The conclusion of the Ōnin War, resulting in widespread devastation in Kyoto and the further weakening of the Ashikaga shogunate."
+              "description_long": "By 1477, a decade of intermittent fighting between the coalitions of Hosokawa Katsumoto and Yamana Sōzen had left much of Kyōto burned, looted, or abandoned. Both leaders had died in 1473, but their followers continued to fight, and the quarrels over family succession and provincial offices that had drawn warriors to the capital were not simply resolved by their deaths.\n\nShogun Ashikaga Yoshimasa had retired in 1473 in favor of his young son Yoshihisa, while the rival claims and alliances around the shogunate continued to shift. In 1477 Ōuchi Masahiro, a major supporter of the Western coalition, withdrew from Kyōto to his western domains. The departure of provincial forces brought the capital's war to a close without a comprehensive peace or a decisive settlement of every underlying dispute.\n\nKyōto's residents faced the work of rebuilding homes, temples, and livelihoods, while warriors returned to regions where local rivalries persisted. The Ashikaga shogunate remained in existence, but its capacity to command provincial lords was weakened; the decades that followed saw the growth of competing regional powers. The war's ending therefore marks a transition into continuing Sengoku conflicts, not an immediate collapse of all central authority."
             },
             {
               "id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
               "name": "Battle of Okehazama",
               "index": 3,
               "timeframe": "1560 CE",
-              "description_long": "The Battle of Okehazama, where Oda Nobunaga achieved a decisive victory against Imagawa Yoshimoto, marking a significant turning point in the Sengoku period."
+              "description_long": "In 1560, Oda Nobunaga was consolidating his position in Owari while Imagawa Yoshimoto commanded a powerful domain to the east. Yoshimoto's army advanced into Owari through territory contested by the two houses. Among the Imagawa's subordinate commanders was Matsudaira Motoyasu, the future Tokugawa Ieyasu, whose family lands lay in neighboring Mikawa.\n\nAt Okehazama, Nobunaga struck Yoshimoto's forces with a much smaller army. The attack took place amid a sudden rainstorm, and Yoshimoto was killed in the fighting. The precise course of the action is debated, but the loss of the Imagawa leader transformed the balance of power in the region.\n\nMotoyasu returned to Mikawa and began to establish his independence from the Imagawa, eventually allying with Nobunaga. Nobunaga gained room to expand beyond Owari and, in 1568, entered Kyōto in support of Ashikaga Yoshiaki. Okehazama was a major step in his rise, not the completion of unification: Nobunaga died in 1582, and subsequent campaigns by Toyotomi Hideyoshi and Tokugawa Ieyasu reshaped Japan further."
             },
             {
               "id": "5fbaab78-c0a2-481d-8793-f9367d002617",
               "name": "Battle of Nagashino",
               "index": 4,
               "timeframe": "1575 CE",
-              "description_long": "The Battle of Nagashino, where Oda Nobunaga and Tokugawa Ieyasu defeated Takeda Katsuyori, showcasing the effective use of firearms in Japanese warfare."
+              "description_long": "In 1575, Takeda Katsuyori advanced into Mikawa and besieged Nagashino Castle, a Tokugawa stronghold. Tokugawa Ieyasu appealed to his ally Oda Nobunaga, and their combined forces came to relieve the garrison. The campaign followed years of competition between the Takeda and Tokugawa for influence and territory in central Japan.\n\nThe allied army met the Takeda near Shitaragahara, where terrain and wooden barriers helped protect its position. Matchlock firearms, used alongside other weapons and troops, contributed to the defeat of Katsuyori's attacking forces. Popular accounts often present the battle as a simple victory of guns over cavalry, but the details of troop deployment and the famous story of rotating volleys remain debated.\n\nThe defeat cost the Takeda many experienced retainers and weakened Katsuyori's position, although his house survived and continued to campaign for several years. In 1582 Oda and Tokugawa forces destroyed the Takeda domain. Nagashino illustrates both the growing importance of firearms and the continuing importance of fortifications, alliances, and coordinated armies in Sengoku warfare."
             },
             {
               "id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
               "name": "Battle of Sekigahara",
               "index": 5,
               "timeframe": "1600 CE",
-              "description_long": "The Battle of Sekigahara, a decisive conflict that led to the establishment of the Tokugawa shogunate and the beginning of the Edo period."
+              "description_long": "After Toyotomi Hideyoshi's death in 1598, his young heir Hideyori depended on a group of powerful regents and administrators to preserve his inheritance. Tensions grew as Tokugawa Ieyasu built alliances and other leaders feared his growing influence. Ishida Mitsunari helped organize a coalition against him, drawing together lords with differing interests and loyalties.\n\nIn 1600 the opposing armies met at Sekigahara in central Japan. Ieyasu's Eastern coalition fought forces associated with the Western coalition, though neither side was exclusively eastern or western. During the battle Kobayakawa Hideaki turned against the Western forces, while other contingents did not commit fully; the Western army broke, and Mitsunari was subsequently captured and executed.\n\nVictory allowed Ieyasu to reward allies and reduce, transfer, or dispossess opponents, creating a more favorable political order. He became shogun in 1603, beginning the Tokugawa or Edo period, but Hideyori and the Toyotomi household remained at Ōsaka. Their final defeat came in the Ōsaka campaigns of 1614–1615, after which Tokugawa rule continued until the nineteenth century."
             },
             {
               "id": "56e10b9e-7816-472d-903f-dbdc219a0da2",
               "name": "Siege of Osaka",
               "index": 6,
               "timeframe": "1614-1615 CE",
-              "description_long": "The Siege of Osaka, where Tokugawa Ieyasu eliminated the Toyotomi clan, solidifying the Tokugawa shogunate's control over Japan. Tokugawa Ieyasu's victory marked the end of major military opposition to his rule, and would last until the Meiji Restoration in 1868."
+              "description_long": "After Sekigahara and the establishment of the Tokugawa shogunate in 1603, Toyotomi Hideyori and his mother Yodo-dono remained at the formidable Ōsaka Castle. Their household retained prestige and wealth as the legacy of Hideyori's father, Toyotomi Hideyoshi. Relations with retired shogun Tokugawa Ieyasu deteriorated, and the gathering of many masterless warriors at Ōsaka added to the tension.\n\nIn the winter of 1614, forces led by Ieyasu and shogun Tokugawa Hidetada surrounded the castle. Its defenders, including Sanada Nobushige, resisted the attacks, and a negotiated settlement ended the winter campaign; the castle's outer defenses were then dismantled and its moats filled. Fighting resumed in the summer of 1615, when Tokugawa armies defeated the defenders and Ōsaka Castle fell. Hideyori and Yodo-dono died as the castle was destroyed.\n\nThe fall of Ōsaka ended the Toyotomi house as a rival center of national power and removed a major focus of armed opposition to the Tokugawa. The shogunate went on to regulate the warrior lords and maintain a more durable political order, though its peace did not mean an end to every form of unrest. Tokugawa government lasted until the political upheavals of 1867–1868 and the Meiji Restoration."
             }
           ]
         }
@@ -126171,15 +126171,15 @@
       "layer_instances": [],
       "node_instances": []
     },
-    "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/32c4c5a5-9d7b-46af-a34f-e39048f7a124/instances": {
-      "layer_instances": [],
-      "node_instances": []
-    },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/5fbaab78-c0a2-481d-8793-f9367d002617/instances": {
       "layer_instances": [],
       "node_instances": []
     },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/6cea2fd2-91a0-497f-89ac-940c401de7ae/instances": {
+      "layer_instances": [],
+      "node_instances": []
+    },
+    "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/32c4c5a5-9d7b-46af-a34f-e39048f7a124/instances": {
       "layer_instances": [],
       "node_instances": []
     },

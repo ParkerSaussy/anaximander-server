@@ -122,6 +122,15 @@ test('clan descriptions distinguish historical overviews from the 1467 view', ()
     }
 });
 
+test('view descriptions provide substantial event context in three or four paragraphs', () => {
+    const views = require('../seed-data/view.json');
+    for (const view of views) {
+        const paragraphs = view.description_long.split(/\n\s*\n/);
+        assert.ok(paragraphs.length >= 3 && paragraphs.length <= 4, view.slug);
+        assert.ok(paragraphs.every((paragraph) => paragraph.trim().length >= 100), view.slug);
+    }
+});
+
 test('conflicts roll back earlier inserts instead of overwriting existing data', async () => {
     const db = fakeDatabase();
     const data = fixture();

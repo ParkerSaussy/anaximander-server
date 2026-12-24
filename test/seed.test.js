@@ -101,6 +101,27 @@ test('layer seeds have distinct hex colors inherited by their instances', () => 
     for (const instance of instances) assert.equal(instance.color, colors.get(instance.layer_id), instance.slug);
 });
 
+test('clan descriptions distinguish historical overviews from the 1467 view', () => {
+    const layers = require('../seed-data/layer.json');
+    const instances = require('../seed-data/layer-instance.json');
+    const views = require('../seed-data/view.json');
+    const layersById = new Map(layers.map((layer) => [layer.id, layer]));
+    const outbreak = views.find((view) => view.slug === 'onin-war-outbreak');
+    for (const layer of layers) {
+        const paragraphs = layer.description.split(/\n\s*\n/);
+        assert.ok(paragraphs.length >= 2 && paragraphs.length <= 3, layer.slug);
+        assert.ok(paragraphs.every((paragraph) => paragraph.trim()), layer.slug);
+    }
+    for (const instance of instances.filter((item) => item.view_id === outbreak.id)) {
+        const layer = layersById.get(instance.layer_id);
+        assert.ok(layer && instance.description_long.trim(), instance.slug);
+        assert.notEqual(instance.description_long, layer.description, instance.slug);
+        for (const year of instance.description_long.matchAll(/\b(?:1[5-9]\d{2}|14[7-9]\d|146[8-9])\b/g)) {
+            assert.fail(`${instance.slug} contains post-1467 date ${year[0]}`);
+        }
+    }
+});
+
 test('conflicts roll back earlier inserts instead of overwriting existing data', async () => {
     const db = fakeDatabase();
     const data = fixture();

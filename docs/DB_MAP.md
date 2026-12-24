@@ -123,6 +123,17 @@ optionally `Node`; many-to-many with `LayerInstance` via
 A layer definition, including optional GeoJSON data. **Links to:**
 optionally `LayerType`; parent of `LayerInstance`.
 
+For the seeded clan layers, the description is a concise overview of the
+family's history, with emphasis on the Sengoku period. The seed field
+`description` maps to the model's `description_long`.
+Background references consulted include Britannica's
+[Ōnin War](https://www.britannica.com/event/Onin-War), the accounts of the
+[Kyōtoku conflict](https://en.wikipedia.org/wiki/Ky%C5%8Dtoku_incident),
+[Ōuchi](https://en.wikipedia.org/wiki/%C5%8Cuchi_clan), and
+[Nanbu](https://en.wikipedia.org/wiki/Nanbu_clan). These do not individually
+verify every clan entry; further source review is needed, especially for the
+regional situations of 1467.
+
 | Field | Type | Req | Description |
 |---|---|---|---|
 | `id` | uuid PK | Yes | Layer identifier. |
@@ -154,7 +165,9 @@ A layer classification. **Links to:** parent of `Layer`.
 
 An instance of a layer associated with a view. Both associations are optional.
 **Links to:** `Layer`, `View`, and many `NodeInstance` records through
-`LayerInstance_NodeInstance`.
+`LayerInstance_NodeInstance`. Seeded clan-instance descriptions supplement
+the base history with information relevant to the associated view's date;
+they do not imply participation in a battle where that is not established.
 
 | Field | Type | Req | Description |
 |---|---|---|---|

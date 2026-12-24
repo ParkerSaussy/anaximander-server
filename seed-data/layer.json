@@ -5,7 +5,7 @@
         "color": "#cd1446",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/ashikaga.svg",
         "slug": "ashikaga-clan",
-        "description": "A powerful daimyo clan during the Sengoku period in Japan.",
+        "description": "The Ashikaga were a warrior house descended from the Minamoto. Ashikaga Takauji established the Muromachi shogunate in 1336–1338, and his descendants governed from Kyōto through a network of provincial military governors. Under Yoshimitsu, the rival Northern and Southern Courts were reunited in 1392.\n\nThe Ōnin War exposed the weakness of shogunal authority and accelerated struggles among regional lords. The shogunate survived the war, but its power contracted during the Sengoku period; Oda Nobunaga expelled the last shogun, Ashikaga Yoshiaki, from Kyōto in 1573.",
         "layer_type_id": 1
     },
     {
@@ -14,7 +14,7 @@
         "color": "#765e0b",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/ando.svg",
         "slug": "ando-clan",
-        "description": "An Abe-descended clan that once served as 'Presiding Governors of Ezo'; after losing Tsugaru to the Nanbu, its Hinoyama and Minato lines ruled Dewa Province's Akita region and later became the Akita clan.",
+        "description": "The northern Andō were a family associated with Tsugaru, maritime routes to Ezo, and the administration of Japan's northern frontier. They claimed descent from the Abe and built influence through trade and relations with communities around the Sea of Japan.\n\nIn the Sengoku era, pressure from the Nanbu and divisions among Andō branches reshaped the family's position in northern Honshū. Branches held power in the Akita area of Dewa, and the family later used the name Akita; its descendants became Edo-period lords at Miharu.",
         "layer_type_id": 1
     },
     {
@@ -23,7 +23,7 @@
         "color": "#341fd5",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/ashina.svg",
         "slug": "ashina-clan",
-        "description": "An Aizu-based branch of the Taira-descended Miura clan, founded when ancestor Sawara Yoshitsura received Aizu after the 1189 Ōshū campaign; ruled as Aizu's shugo until Date Masamune defeated them in 1589.",
+        "description": "The Ashina were a branch of the Miura warrior family whose power centered on Aizu in southern Mutsu. From their base at Kurokawa, they built a regional lordship and competed and negotiated with other northeastern houses.\n\nDuring the Sengoku period Ashina Moriuji expanded the family's influence, but succession struggles and pressure from the Date weakened it. Date Masamune defeated Ashina forces at Suriagehara in 1589, ending the family's rule over Aizu.",
         "layer_type_id": 1
     },
     {
@@ -32,7 +32,7 @@
         "color": "#117e5c",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/date.svg",
         "slug": "date-clan",
-        "description": "Founded by Isa Tomomune after Minamoto no Yoritomo granted him Mutsu Province's Date District in 1189; in 1483 Date Narimune traveled to Kyoto to present gold, swords, and horses to the shogun.",
+        "description": "The Date took their name from the Date district of Mutsu, where their ancestor Isa Tomomune received lands after Minamoto no Yoritomo's northern campaign. Over succeeding generations they developed a regional power base in southern Tōhoku.\n\nDuring the Sengoku period the family expanded through warfare and alliances, but the Tenbun conflict of 1542–1548 divided it internally. Date Masamune later defeated the Ashina and became a major northeastern lord; his descendants ruled the Sendai domain in the Edo period.",
         "layer_type_id": 1
     },
     {
@@ -41,7 +41,7 @@
         "color": "#5a1ea6",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/hatakeyama.svg",
         "slug": "hatakeyama-clan",
-        "description": "An Ashikaga cadet branch that supplied shogunal deputies (kanrei) and held shugo posts in Kii, Kawachi, and Etchū provinces; a succession dispute between Yoshinari and Masanaga helped ignite the Ōnin War.",
+        "description": "The Hatakeyama were an Ashikaga-related house whose members served as shogunal deputies, or kanrei, and held governorships in several provinces. Their authority depended on regional retainers as well as standing at the shogunal court.\n\nA succession dispute between Hatakeyama Masanaga and Yoshinari helped draw competing coalitions into the Ōnin War. Fighting between Hatakeyama factions continued after the war, while provincial rivals and their own retainers steadily weakened the family's principal branches.",
         "layer_type_id": 1
     },
     {
@@ -50,7 +50,7 @@
         "color": "#84993c",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/hosokawa.svg",
         "slug": "hosokawa-clan",
-        "description": "A Kyoto power descended from the Ashikaga, led by kanrei Hosokawa Katsumoto, who held shugo posts across Settsu, Tanba, Sanuki, and Tosa and commanded the Eastern Army during the Ōnin War.",
+        "description": "The Hosokawa were an Ashikaga-related warrior house whose leading branch supplied shogunal deputies and exercised influence in Kyōto and western Japan. Provincial offices and networks of retainers supported their political position.\n\nHosokawa Katsumoto headed the Eastern coalition during the Ōnin War. His successors remained prominent in shogunal politics, but succession disputes and powerful retainers eroded the main line's authority; another Hosokawa line later became lords of Kumamoto.",
         "layer_type_id": 1
     },
     {
@@ -59,7 +59,7 @@
         "color": "#8cf6f8",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/imagawa.svg",
         "slug": "imagawa-clan",
-        "description": "An Ashikaga branch named for Imagawa in Mikawa Province and shugo of Suruga and Tōtōmi, so prestigious that a saying ranked it as a backup line for shogunal succession after the Kira clan.",
+        "description": "The Imagawa were an Ashikaga-related family that held the military governorship of Suruga and developed a strong base along the Tōkaidō. Their connections to the shogunate gave them a role in both central and eastern Japanese politics.\n\nImagawa Ujichika consolidated the house in the early Sengoku era, and Yoshimoto extended its influence into Tōtōmi and Mikawa. Yoshimoto's death at Okehazama in 1560 was followed by the loss of the family's territorial power to its rivals.",
         "layer_type_id": 1
     },
     {
@@ -68,7 +68,7 @@
         "color": "#6c59d2",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/isshiki.svg",
         "slug": "isshiki-clan",
-        "description": "An Ashikaga branch founded by Isshiki Kōshin and named for Isshiki in Mikawa Province; one of only four clans entitled to head the shogunate's military police office, and shugo of Tango from 1336.",
+        "description": "The Isshiki were an Ashikaga-related house whose members served the Muromachi shogunate in military and administrative offices, including the samurai-dokoro. They held the governorship of Tango and at times played a prominent role in Kyūshū.\n\nIsshiki leaders joined the Western coalition in the Ōnin War. Their Tango power weakened over the following century, and the remaining regional house was overcome during the campaigns of Oda Nobunaga's generals.",
         "layer_type_id": 1
     },
     {
@@ -77,7 +77,7 @@
         "color": "#a485df",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/kikuchi.svg",
         "slug": "kikuchi-clan",
-        "description": "A Higo Province family of claimed Fujiwara descent, renowned for loyalist military service: Kikuchi Takefusa helped repel the Mongol invasions, and the clan later supported Emperor Go-Daigo's Kenmu Restoration.",
+        "description": "The Kikuchi were a warrior house rooted in Higo in central Kyūshū. Their members fought against the Mongol invasions and later supported the Southern Court in the fourteenth-century civil wars.\n\nDuring the Sengoku period, internal disputes and pressure from stronger Kyūshū rivals weakened the family. The Ōtomo eventually intervened in Kikuchi succession, and the family's independent territorial power disappeared in the sixteenth century.",
         "layer_type_id": 1
     },
     {
@@ -86,7 +86,7 @@
         "color": "#fd7cf3",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/kono.svg",
         "slug": "kono-clan",
-        "description": "Lords of Iyo Province based at Yuzuki Castle who commanded a notable naval force; during the Ōnin War, head Kōno Norimichi fought a cadet rival amid wider Hosokawa–Ōuchi rivalry to secure the Iyo shugo post.",
+        "description": "The Kōno were an Iyo warrior family whose power was centered on Yuzuki and the maritime networks of the Inland Sea. Their position depended on local alliances and access to naval forces as well as recognition by the shogunate.\n\nRival Kōno branches and outside powers contested authority in Iyo during the Sengoku era. The family's independence ended amid Toyotomi Hideyoshi's 1585 campaign in Shikoku, after which Kōno Michinao surrendered to Hideyoshi's commanders.",
         "layer_type_id": 1
     },
     {
@@ -95,7 +95,7 @@
         "color": "#b66ce1",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/kyogoku.svg",
         "slug": "kyogoku-clan",
-        "description": "A branch of the Uda Genji Sasaki clan named for Kyoto's Kyōgoku quarter, holding shugo posts in Ōmi, Hida, Izumo, and Oki provinces before the Ōnin War; later became Edo-period daimyō at Matsue and Marugame.",
+        "description": "The Kyōgoku were a branch of the Sasaki family and held military governorships in several provinces, including northern Ōmi and areas on the Sea of Japan. Their influence rested on both shogunal office and provincial retainers.\n\nThe family supported the Eastern coalition in the Ōnin War but later lost ground to regional retainers, including the Amago in Izumo. Kyōgoku lines nevertheless survived the Sengoku conflicts and became Edo-period daimyō.",
         "layer_type_id": 1
     },
     {
@@ -104,7 +104,7 @@
         "color": "#5242ce",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/mogami.svg",
         "slug": "mogami-clan",
-        "description": "A branch of the Shiba clan founded when Shiba Kaneyori entered the Yamagata basin in 1356 to fight the Southern Court and built Yamagata Castle; later ruled Dewa Province as daimyō under Mogami Yoshiaki.",
+        "description": "The Mogami were a branch of the Shiba that established itself in the Yamagata basin of Dewa during the fourteenth century. Their position was shaped by rival local families and by relationships with the neighboring Date.\n\nMogami Yoshiaki greatly expanded the family's power in the late Sengoku era and supported Tokugawa Ieyasu during the Sekigahara campaign. A later succession dispute led the Tokugawa shogunate to confiscate the family's domain in 1622.",
         "layer_type_id": 1
     },
     {
@@ -113,7 +113,7 @@
         "color": "#aa7702",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/namioka.svg",
         "slug": "namioka-clan",
-        "description": "Lords of Namioka Castle in Tsugaru styled the 'Namioka Gosho,' traditionally tracing descent from the Kitabatake court nobles and rare among provincial families in holding court rank, until Ōura Tamenobu seized their castle.",
+        "description": "The Namioka, often associated with the Kitabatake family, were a court-connected house based at Namioka in Tsugaru. Known as the Namioka Gosho, they combined provincial lordship with claims to elite court status and maintained connections with Kyōto.\n\nIn the Sengoku period internal fighting weakened the house. Ōura Tamenobu captured Namioka Castle in 1578 as he built a regional power that became the Tsugaru domain.",
         "layer_type_id": 1
     },
     {
@@ -122,7 +122,7 @@
         "color": "#7c8487",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/nanbu.svg",
         "slug": "nanbu-clan",
-        "description": "A Seiwa Genji family from Kai Province granted land in northeastern Mutsu after Yoritomo's 1189 conquest; grew wealthy from horse ranching and drove the rival Andō clan out of Tsugaru during the 1400s.",
+        "description": "The Nanbu traced their lineage to a warrior family from Kai and established themselves in northern Mutsu. Their regional power grew through landholding, alliances among related houses, and horse breeding.\n\nThe clan remained an influential but internally divided northeastern power through the Sengoku period. Ōura Tamenobu broke away in Tsugaru, while the Nanbu retained a northeastern domain later administered from Morioka under the Tokugawa.",
         "layer_type_id": 1
     },
     {
@@ -131,7 +131,7 @@
         "color": "#1bff54",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/ochi.svg",
         "slug": "ochi-clan",
-        "description": "Leaders of Yamato Province's Takaichi District claiming descent from Minamoto no Yorichika; during the Ōnin War they backed Hatakeyama Yoshinari, expelled the rival Tsutsui clan, and reached the height of their regional power.",
+        "description": "The Ochi were a warrior family of Yamato, with a regional base in the Takaichi area and at Takatori. They competed with the Tsutsui and other local powers while responding to the claims of larger shogunal houses.\n\nDuring and after the Ōnin War the Ochi benefited from their relationship with a Hatakeyama faction and gained influence in Yamato. Their fortunes later fluctuated in renewed struggles with the Tsutsui and other rivals.",
         "layer_type_id": 1
     },
     {
@@ -140,7 +140,7 @@
         "color": "#b186fa",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/ogasawara.svg",
         "slug": "ogasawara-clan",
-        "description": "Shinano Province shugo descended from the Seiwa Genji through Takeda Yoshikiyo, founders of the Ogasawara-ryū schools of etiquette and archery, with related branches also holding Awa, Bizen, Mikawa, and Tōtōmi provinces.",
+        "description": "The Ogasawara were a warrior house with important branches in Shinano and elsewhere. Members served as military governors and became associated with Ogasawara traditions of mounted archery and warrior etiquette.\n\nSengoku fighting divided the family's Shinano lands, and Takeda Shingen displaced Ogasawara Nagatoki in the mid-sixteenth century. Ogasawara descendants later recovered positions in Shinano and held domains under the Tokugawa.",
         "layer_type_id": 1
     },
     {
@@ -149,7 +149,7 @@
         "color": "#957c27",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/otomo.svg",
         "slug": "otomo-clan",
-        "description": "A Kyūshū family claiming Seiwa Genji descent, hereditary shugo of Bungo and Buzen provinces since Ōtomo Yoshinao and later of Chikugo as well, expanding to control six provinces under Ōtomo Yoshishige.",
+        "description": "The Ōtomo were a major Kyūshū warrior house based in Bungo. Through shogunal offices, alliances, and warfare they built influence across the island and participated in Japan's overseas contacts.\n\nUnder Ōtomo Sōrin in the sixteenth century, the family expanded its power and supported Christian missions and overseas trade. Defeats by the Shimazu weakened it, and Sōrin's successor lost the domain under Toyotomi Hideyoshi.",
         "layer_type_id": 1
     },
     {
@@ -158,7 +158,7 @@
         "color": "#fbdbb8",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/ouchi.svg",
         "slug": "ouchi-clan",
-        "description": "A Suō Province house claiming descent from a Paekche prince, ruling six provinces from Yamaguchi and growing wealthy through trade with Ming China and Joseon Korea, before the Mōri clan eclipsed them in the 1550s.",
+        "description": "The Ōuchi built a powerful western Japanese lordship from Suō and their center at Yamaguchi. They maintained important commercial and diplomatic links with Ming China and Joseon Korea, while asserting a tradition of descent from the Korean kingdom of Paekche.\n\nThe family played a major part in the Ōnin War and later in Kyōto politics. A retainer's coup in 1551 and the rise of the Mōri brought the Ōuchi house to an end in 1557.",
         "layer_type_id": 1
     },
     {
@@ -167,7 +167,7 @@
         "color": "#d6768c",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/satake.svg",
         "slug": "satake-clan",
-        "description": "Hitachi Province shugo claiming descent from Minamoto no Yoshimitsu, subdued by Minamoto no Yoritomo in 1180 before becoming his vassals; relocated after the 1600 Battle of Sekigahara to Dewa as daimyō of Kubota.",
+        "description": "The Satake were a Minamoto-descended warrior house rooted in Hitachi. From their provincial base they built alliances and fought rival lords throughout the Kantō region.\n\nDuring the Sengoku period the Satake expanded under leaders including Yoshishige and opposed the Later Hōjō. After the Sekigahara campaign, the Tokugawa transferred the family from Hitachi to Kubota in Dewa, where it remained a domain lord.",
         "layer_type_id": 1
     },
     {
@@ -176,7 +176,7 @@
         "color": "#a272e6",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/satomi.svg",
         "slug": "satomi-clan",
-        "description": "A Nitta-descended Seiwa Genji family that conquered Awa Province after landing at Shirahama under Satomi Yoshizane, reportedly dispatched by the Kantō kubō, later becoming a naval power along the Kantō coast.",
+        "description": "The Satomi were a warrior house associated with Awa on the Bōsō peninsula. Traditions link the Awa branch to Satomi Yoshizane, whose family established a regional base amid the conflicts of eastern Japan.\n\nThe Satomi became an important coastal power and fought the Later Hōjō during the Sengoku period. They retained Awa under the early Tokugawa but were eventually dispossessed, ending their rule as daimyō.",
         "layer_type_id": 1
     },
     {
@@ -185,7 +185,7 @@
         "color": "#b3ae67",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/shiba.svg",
         "slug": "shiba-clan",
-        "description": "An Ashikaga cadet branch that supplied shogunal deputies (kanrei) and governed Echizen and Owari provinces; an internal succession dispute fed into the Ōnin War, and Echizen fell to retainer Asakura Toshikage soon after.",
+        "description": "The Shiba were an Ashikaga-related family eligible to supply shogunal deputies and held governorships including Echizen and Owari. Their authority depended heavily on deputy governors and provincial retainers.\n\nA succession dispute within the house fed into the Ōnin War. Over the Sengoku period powerful subordinates displaced the Shiba in their provinces: the Asakura established themselves in Echizen, while Oda branches gained power in Owari.",
         "layer_type_id": 1
     },
     {
@@ -194,7 +194,7 @@
         "color": "#269722",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/shimazu.svg",
         "slug": "shimazu-clan",
-        "description": "Seiwa Genji claimants founded by Shimazu Tadahisa, traditionally said to be a son of Minamoto no Yoritomo and shugo of Satsuma from 1186, also holding Ōsumi and Hyūga provinces before later invading the Ryūkyū Kingdom.",
+        "description": "The Shimazu established a long-lived power base in southern Kyūshū, particularly Satsuma and Ōsumi. The family traced its origins to Shimazu Tadahisa and held military offices while contending with local rivals and its own branches.\n\nIn the late Sengoku period the Shimazu expanded across much of Kyūshū before submitting to Toyotomi Hideyoshi in 1587. They retained a major southern domain under the Tokugawa and invaded the Ryūkyū Kingdom in 1609.",
         "layer_type_id": 1
     },
     {
@@ -203,7 +203,7 @@
         "color": "#6eb0d3",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/shoni.svg",
         "slug": "shoni-clan",
-        "description": "A Fujiwara-descended Mutō family named for a Dazaifu title, which directed Japan's defense against the Mongol invasions of 1274 and 1281 before repeated defeats by the Ōuchi clan led to its destruction by the Ryūzōji.",
+        "description": "The Shōni developed from a family associated with the Dazaifu administration in Kyūshū. Their members helped organize defense against the Mongol invasions and later competed with other powerful regional houses.\n\nRepeated conflict with the Ōuchi weakened the Shōni during the Muromachi and Sengoku eras. In the sixteenth century the rising Ryūzōji displaced the remaining Shōni leadership in northern Kyūshū.",
         "layer_type_id": 1
     },
     {
@@ -212,7 +212,7 @@
         "color": "#0dae3a",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/takeda.svg",
         "slug": "takeda-clan",
-        "description": "A Seiwa Genji family founded by Takeda Yoshikiyo in Kai Province; its Wakasa branch under Takeda Nobukata joined the Eastern Army and invaded Tango during the Ōnin War, while its Aki branch sided with the Western Army.",
+        "description": "The Takeda were a Minamoto-descended family with several regional branches, including the houses of Kai, Wakasa, and Aki. These branches had distinct interests and did not always support the same side in conflict.\n\nThe Kai Takeda became a major Sengoku power under Shingen, who expanded into Shinano and fought Uesugi Kenshin. Under his successor Katsuyori the house lost its lands to the Oda and Tokugawa in 1582; other Takeda branches followed different trajectories.",
         "layer_type_id": 1
     },
     {
@@ -221,7 +221,7 @@
         "color": "#f700af",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/toki.svg",
         "slug": "toki-clan",
-        "description": "Mino Province shugo descended from Minamoto no Yorimitsu; head Toki Shigeyori sided with the Yamana clan in the Ōnin War, and the family was later ousted from Mino by retainer Saitō Dōsan in 1542.",
+        "description": "The Toki were a Minamoto-descended warrior house that held the military governorship of Mino. They exercised influence through provincial retainers, particularly the Saitō, and participated in Muromachi political struggles.\n\nToki Shigeyori supported the Western coalition in the Ōnin War. In the following century the main line lost effective control of Mino to Saitō Dōsan, though Toki descendants survived as later domain lords.",
         "layer_type_id": 1
     },
     {
@@ -230,7 +230,7 @@
         "color": "#5818fd",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/uesugi.svg",
         "slug": "uesugi-clan",
-        "description": "Fujiwara-descended hereditary Kantō kanrei split into three branches (Yamanouchi, Ōgigayatsu, and Inukake) that dominated the Kantō region after expelling Ashikaga Shigeuji from Kamakura; its best-known later heir was Uesugi Kenshin.",
+        "description": "The Uesugi were a powerful family of shogunal deputies in the Kantō, divided into branches including the Yamanouchi and Ōgigayatsu. Their competition with Ashikaga representatives and other warrior houses shaped eastern Japanese politics.\n\nSengoku rivalries weakened the older Kantō branches. The Echigo lord Nagao Kagetora inherited the Uesugi name as Uesugi Kenshin; his successor Kagekatsu later ruled a reduced domain at Yonezawa under the Tokugawa.",
         "layer_type_id": 1
     },
     {
@@ -239,7 +239,7 @@
         "color": "#64563b",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/utsunomiya.svg",
         "slug": "utsunomiya-clan",
-        "description": "Lords of Shimotsuke Province for twenty-two generations and hereditary heads of the Utsunomiya Futarasan Shrine; fifth head Utsunomiya Yoritsuna's circle in Kyoto with poet Fujiwara no Teika is credited with originating the Ogura Hyakunin Isshu.",
+        "description": "The Utsunomiya were a warrior house based in Shimotsuke, with longstanding ties to the Utsunomiya Futarasan Shrine. Their position depended on regional alliances and participation in the politics of the Kantō.\n\nDuring the Sengoku period they fought neighboring powers and navigated the competing claims of regional overlords. Toyotomi Hideyoshi dispossessed Utsunomiya Kunitsuna in 1597, ending the family's rule over its ancestral domain.",
         "layer_type_id": 1
     },
     {
@@ -248,7 +248,7 @@
         "color": "#a4fdc1",
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/yamana.svg",
         "slug": "yamana-clan",
-        "description": "A Seiwa Genji family from Kōzuke Province that once held eleven provinces, was sharply reduced after the 1391 Meitoku Rebellion, then rebuilt its holdings under Yamana Sōzen, who led the Western Army against the Hosokawa.",
+        "description": "The Yamana were a Minamoto-descended warrior family that acquired numerous provincial governorships under the Muromachi shogunate. Their power was reduced after the 1391 Meitoku conflict but later revived through control of western provinces and alliances.\n\nYamana Sōzen headed the Western coalition during the Ōnin War. Over the Sengoku period the family's provincial authority declined under pressure from local rivals and the expanding powers of western Japan, though Yamana descendants survived.",
         "layer_type_id": 1
     }
 ]

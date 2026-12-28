@@ -14,7 +14,10 @@ function setOfflineSnapshot(value) {
         for (const context of value.responses['/api/contexts'].contexts) {
             for (const view of context.views) {
                 const response = value.responses[`/api/contexts/${context.id}/views/${view.id}/instances`];
-                if (!Array.isArray(response?.layer_instances) || !Array.isArray(response?.node_instances)) {
+                if (!Array.isArray(response?.layer_instances) || !Array.isArray(response?.node_instances)
+                    || (response.direct_node_instance_ids !== undefined
+                        && (!Array.isArray(response.direct_node_instance_ids)
+                            || response.direct_node_instance_ids.some((id) => typeof id !== 'string' || !id)))) {
                     throw new Error(`Offline snapshot is missing view ${view.id}`);
                 }
             }

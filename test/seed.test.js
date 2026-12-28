@@ -18,6 +18,7 @@ function fixture() {
         node: [{ id: 1, slug: 'castle-a', name: 'Castle A', lat: 35, long: 135, size: 1, node_type_id: 1 }],
         'node-instance': [{ id: 1, slug: 'castle-a', name: 'Castle A', node_id: 1, alternate_spellings: ['Castle'] }],
         'layer-instance-node-instance': [{ layer_instance_id: 1, node_instance_id: 1 }],
+        'view-node-instance': [{ view_id: 1, node_instance_id: 1 }],
     };
 }
 
@@ -48,6 +49,14 @@ function fakeDatabase() {
         async findAll({ where }) {
             return this.rows.filter((row) => where[Op.or].some((pair) =>
                 pair.layer_instance_id === row.layer_instance_id && pair.node_instance_id === row.node_instance_id));
+        },
+        async bulkCreate(rows) { this.rows.push(...structuredClone(rows)); },
+    };
+    models.ViewNodeInstance = {
+        rows: [],
+        async findAll({ where }) {
+            return this.rows.filter((row) => where[Op.or].some((pair) =>
+                pair.view_id === row.view_id && pair.node_instance_id === row.node_instance_id));
         },
         async bulkCreate(rows) { this.rows.push(...structuredClone(rows)); },
     };
@@ -82,6 +91,10 @@ test('seeding maps references, preserves metadata and can be verified or repeate
         layer_instance_id: db.models.LayerInstance.rows[0].id,
         node_instance_id: db.models.NodeInstance.rows[0].id,
     });
+    assert.deepEqual(db.models.ViewNodeInstance.rows[0], {
+        view_id: db.models.View.rows[0].id,
+        node_instance_id: db.models.NodeInstance.rows[0].id,
+    });
 
     assert.deepEqual(db.models.LayerInstance.rows[0].geojson, data['layer-instance'][0].geojson);
     db.models.Context.rows[0].center_lat = Math.fround(data.context[0].center_lat);
@@ -89,7 +102,25 @@ test('seeding maps references, preserves metadata and can be verified or repeate
     assert.deepEqual(verified.Node, { created: 0, matched: 1 });
     const second = await seedDatabase(db, data);
     assert.deepEqual(second.LayerInstanceNodeInstance, { created: 0, matched: 1 });
+    assert.deepEqual(second.ViewNodeInstance, { created: 0, matched: 1 });
     assert.equal(db.models.Node.rows.length, 1);
+});
+
+test('direct view links validate references, duplicates and verify-only state', async () => {
+    const db = fakeDatabase();
+    const data = fixture();
+    data['view-node-instance'][0].unexpected = true;
+    await assert.rejects(seedDatabase(db, data), /Unknown view-node seed field/);
+    delete data['view-node-instance'][0].unexpected;
+    data['view-node-instance'].push({ view_id: 1, node_instance_id: 1 });
+    await assert.rejects(seedDatabase(db, data), /Duplicate view-node seed reference/);
+    data['view-node-instance'].pop();
+    data['view-node-instance'][0].view_id = 99;
+    await assert.rejects(seedDatabase(db, data), /Missing view-node seed reference/);
+    data['view-node-instance'][0].view_id = 1;
+    await seedDatabase(db, data);
+    db.models.ViewNodeInstance.rows.length = 0;
+    await assert.rejects(seedDatabase(db, data, { verifyOnly: true }), /Missing 1 view-node seed links/);
 });
 
 test('layer seeds have distinct hex colors inherited by their instances', () => {

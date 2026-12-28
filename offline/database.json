@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-28T07:24:59.098Z",
+  "exportedAt": "2026-12-28T20:43:30.377Z",
   "tables": {
     "Context": [
       {
@@ -63544,19 +63544,20 @@
         "createdAt": "2026-12-21T19:42:42.544Z",
         "updatedAt": "2026-12-21T19:42:42.544Z"
       }
-    ]
+    ],
+    "View_NodeInstance": []
   },
   "responses": {
     "/": "Anaximander server is running",
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-28T07:24:59.098Z"
+      "snapshot_exported_at": "2026-12-28T20:43:30.377Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-28T07:24:59.098Z",
+      "snapshot_exported_at": "2026-12-28T20:43:30.377Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -126721,27 +126722,33 @@
             }
           }
         }
-      ]
+      ],
+      "direct_node_instance_ids": []
     },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/5e8f8dc1-2bea-46d0-ba15-f1a324473586/instances": {
       "layer_instances": [],
-      "node_instances": []
+      "node_instances": [],
+      "direct_node_instance_ids": []
     },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/5fbaab78-c0a2-481d-8793-f9367d002617/instances": {
       "layer_instances": [],
-      "node_instances": []
+      "node_instances": [],
+      "direct_node_instance_ids": []
     },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/6cea2fd2-91a0-497f-89ac-940c401de7ae/instances": {
       "layer_instances": [],
-      "node_instances": []
+      "node_instances": [],
+      "direct_node_instance_ids": []
     },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/32c4c5a5-9d7b-46af-a34f-e39048f7a124/instances": {
       "layer_instances": [],
-      "node_instances": []
+      "node_instances": [],
+      "direct_node_instance_ids": []
     },
     "/api/contexts/e267b462-6b6b-4558-8a8d-fa1584889c9a/views/56e10b9e-7816-472d-903f-dbdc219a0da2/instances": {
       "layer_instances": [],
-      "node_instances": []
+      "node_instances": [],
+      "direct_node_instance_ids": []
     }
   }
 }

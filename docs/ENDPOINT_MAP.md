@@ -46,7 +46,7 @@ Relevant models: `Context`, `ContextType`, `View`, `ViewType`.
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
 | GET | `/api/contexts` | Public | — → `{ "contexts": [context, ...] }` | Each context contains `id`, `name`, `slug`, `time_range`, `description_long`, `center_lat`, `center_lng`, `zoom`, `createdAt`, `updatedAt`, and `views: [{ "id": "uuid", "name": "...", "index": 1, "timeframe": "..." }]`. A view's `index` and `timeframe` may be null. Contexts with no views have an empty `views` array. No other association data is returned. Database failures return `500` with `{ "error": "Failed to load contexts" }`. |
-| GET | `/api/contexts/:contextId/views/:viewId/instances` | Public | — → `{ "layer_instances": [layerInstance, ...], "node_instances": [nodeInstance, ...] }` | Both IDs must be UUIDs. Returns all instance fields; each layer instance also has its nullable base `layer` and `node_instance_ids` identifying its linked node instances. Each node instance includes its nullable base `node`, including coordinates and size. Nodes shared by layers appear only once in `node_instances`; layers without nodes remain included. A view without layers returns two empty arrays. Nodes without a layer-instance link to this view cannot be included. Invalid UUIDs return `400`; a missing view or one belonging to a different context returns `404`; database failures return `500`. Errors use `{ "error": "..." }`. |
+| GET | `/api/contexts/:contextId/views/:viewId/instances` | Public | — → `{ "layer_instances": [layerInstance, ...], "node_instances": [nodeInstance, ...], "direct_node_instance_ids": [uuid, ...] }` | Both IDs must be UUIDs. Each layer instance includes its nullable base `layer` and `node_instance_ids`. The direct IDs identify nodes associated with the view independently of any layer. The deduplicated `node_instances` contains the union of layer-linked and direct nodes, each with its nullable base `node` and node type. A view with no layers can still have direct nodes. Invalid UUIDs return `400`; a missing view or one belonging to a different context returns `404`; database failures return `500`. Errors use `{ "error": "..." }`. Older snapshots may omit the direct IDs. |
 | TBD | TBD | TBD | TBD | Define remaining context and view discovery, details, and any editing operations. |
 
 ---
@@ -80,6 +80,7 @@ and an optional type; instances can provide names and descriptive overrides.
 Drives: determining which node instances appear in a layer instance.
 
 Relevant model: `LayerInstance_NodeInstance`, the many-to-many join table.
+`View_NodeInstance` also connects nodes directly to a view, independently of layers.
 
 | Method | Path | Who | Request → Response | Notes |
 |---|---|---|---|---|
@@ -120,5 +121,4 @@ separately from HTTP endpoints.
 - Authentication, authorization, and public versus restricted operations.
 - Error responses, pagination, filtering, and sorting conventions.
 - Read-only versus editing capabilities and import/export scope.
-- How to represent view-specific nodes without a layer association; the current
-  schema does not automatically filter nodes by date.
+- The current schema does not automatically filter nodes by date.

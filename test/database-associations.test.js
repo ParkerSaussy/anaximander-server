@@ -14,7 +14,7 @@ test('table registry defines models on the supplied Sequelize instance', async (
     const otherModels = defineTables(second);
     assert.deepEqual(Object.keys(models).sort(), [
       'Context', 'ContextType', 'Layer', 'LayerInstance', 'LayerInstanceNodeInstance',
-      'LayerType', 'Node', 'NodeInstance', 'NodeType', 'View', 'ViewType',
+      'LayerType', 'Node', 'NodeInstance', 'NodeType', 'View', 'ViewNodeInstance', 'ViewType',
     ]);
     for (const name of Object.keys(models)) {
       assert.equal(models[name].sequelize, first);
@@ -52,6 +52,18 @@ test('registers model associations before database initialization', async (t) =>
     const attributes = db.models.LayerInstanceNodeInstance.getAttributes();
     assert.equal(attributes.layer_instance_id.primaryKey, true);
     assert.equal(attributes.node_instance_id.primaryKey, true);
+    const direct = db.models.View.associations.NodeInstances;
+    const views = db.models.NodeInstance.associations.Views;
+    assert.equal(direct.through.model, db.models.ViewNodeInstance);
+    assert.equal(views.through.model, db.models.ViewNodeInstance);
+    assert.equal(direct.foreignKey, 'view_id');
+    assert.equal(direct.otherKey, 'node_instance_id');
+    assert.equal(views.foreignKey, 'node_instance_id');
+    assert.equal(views.otherKey, 'view_id');
+    assert.equal(db.models.ViewNodeInstance.getTableName(), 'View_NodeInstance');
+    const directAttributes = db.models.ViewNodeInstance.getAttributes();
+    assert.equal(directAttributes.view_id.primaryKey, true);
+    assert.equal(directAttributes.node_instance_id.primaryKey, true);
     assert.equal(db.models.Layer.associations.NodeInstances, undefined);
     assert.equal(db.sequelize.models.LayerNodeInstance, undefined);
   } finally {
@@ -77,6 +89,35 @@ test('view instance query resolves nested base layer and node associations', asy
       return null;
     });
     assert.equal(await getViewInstances('context', 'view'), null);
+  } finally {
+    await db.close();
+  }
+});
+
+test('direct node query resolves base node types and uses the snapshot transaction', async (t) => {
+  t.mock.method(Database.prototype, 'initialize', async () => {});
+  const db = new Database('postgres://localhost/test');
+  const transaction = {};
+  try {
+    await db.ready;
+    t.mock.method(db.models.View, 'findOne', async (options) => {
+      assert.equal(options.transaction, transaction);
+      return {
+        get: () => ({ LayerInstances: [] }),
+        getNodeInstances: async (query) => {
+          assert.equal(query.transaction, transaction);
+          assert.deepEqual(query.joinTableAttributes, []);
+          db.models.NodeInstance._conformIncludes(query, db.models.NodeInstance);
+          db.models.NodeInstance._validateIncludedElements(query);
+          assert.equal(query.include[0].model, db.models.Node);
+          assert.equal(query.include[0].include[0].model, db.models.NodeType);
+          return [{ get: () => ({ id: 'direct', Node: { id: 'base', NodeType: { id: 'type' } } }) }];
+        },
+      };
+    });
+    const result = await getViewInstances('context', 'view', db, transaction);
+    assert.deepEqual(result.direct_node_instance_ids, ['direct']);
+    assert.equal(result.node_instances[0].node.node_type.id, 'type');
   } finally {
     await db.close();
   }

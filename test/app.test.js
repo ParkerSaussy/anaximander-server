@@ -179,8 +179,10 @@ test('view instances are scoped to a context and retain layer-node links', async
   const nodeA = { id: 'node-a', name: 'A', node_id: 'base-a', Node: { id: 'base-a', lat: 38, long: 137, size: 2, NodeType: nodeType } };
   const nodeB = { id: 'node-b', name: 'B', node_id: 'base-b', Node: null };
   const nodeC = { id: 'node-c', name: 'C', node_id: 'base-c', Node: { id: 'base-c', lat: 39, long: 138, size: 1, NodeType: null } };
+  const nodeD = { id: 'node-d', name: 'D', node_id: 'base-d', Node: { id: 'base-d', lat: 40, long: 139, size: 1, NodeType: null } };
   const baseLayer = { id: 'base-layer', geojson: { type: 'FeatureCollection', features: [] } };
   let queries = [];
+  let directNodes = [nodeA, nodeD];
   let layers = [
     { id: 'layer-a', view_id: viewId, color: '#123456', Layer: baseLayer, NodeInstances: [nodeA, nodeB, nodeC] },
     { id: 'layer-b', view_id: viewId, Layer: null, NodeInstances: [nodeA] },
@@ -190,7 +192,10 @@ test('view instances are scoped to a context and retain layer-node links', async
     findOne: async (query) => {
       queries.push(query);
       if (query.where.id !== viewId || query.where.context_id !== contextId) return null;
-      return { get: () => ({ LayerInstances: layers }) };
+      return {
+        get: () => ({ LayerInstances: layers }),
+        getNodeInstances: async () => directNodes.map((node) => ({ get: () => node })),
+      };
     },
   };
   setDatabase({ models: { View: viewModel } });
@@ -213,7 +218,9 @@ test('view instances are scoped to a context and retain layer-node links', async
       { id: 'node-a', name: 'A', node_id: 'base-a', node: { id: 'base-a', lat: 38, long: 137, size: 2, node_type: nodeType } },
       { id: 'node-b', name: 'B', node_id: 'base-b', node: null },
       { id: 'node-c', name: 'C', node_id: 'base-c', node: { id: 'base-c', lat: 39, long: 138, size: 1, node_type: null } },
+      { id: 'node-d', name: 'D', node_id: 'base-d', node: { id: 'base-d', lat: 40, long: 139, size: 1, node_type: null } },
     ],
+    direct_node_instance_ids: ['node-a', 'node-d'],
   });
   assert.deepEqual(queries[0], {
     attributes: ['id'],
@@ -229,7 +236,12 @@ test('view instances are scoped to a context and retain layer-node links', async
   });
 
   layers = [];
-  assert.deepEqual(await (await fetch(url)).json(), { layer_instances: [], node_instances: [] });
+  const directOnly = await (await fetch(url)).json();
+  assert.deepEqual(directOnly.layer_instances, []);
+  assert.deepEqual(directOnly.node_instances.map((node) => node.id), ['node-a', 'node-d']);
+  assert.deepEqual(directOnly.direct_node_instance_ids, ['node-a', 'node-d']);
+  directNodes = [];
+  assert.deepEqual(await (await fetch(url)).json(), { layer_instances: [], node_instances: [], direct_node_instance_ids: [] });
   const notFound = await fetch(`${base}/${otherContextId}/views/${viewId}/instances`);
   assert.equal(notFound.status, 404);
   assert.deepEqual(await notFound.json(), { error: 'View not found in context' });

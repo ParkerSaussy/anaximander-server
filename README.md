@@ -221,7 +221,9 @@ JSONB and an optional six-digit hex `color`. Seeded layer instances use their
 parent layer's color; the separate GeoJSON feature properties are unchanged.
 Views have optional `timeframe`, `convention`, and `index` fields.
 The `LayerInstance_NodeInstance` join table connects layer instances and node
-instances many-to-many. Associations and exact fields are defined in
+instances many-to-many; `View_NodeInstance` connects node instances directly to
+views without requiring a layer. Direct nodes remain visible when layers are
+hidden. Associations and exact fields are defined in
 [DB.js](./lib/database/DB.js) and [tables/](./lib/database/tables/); see the
 [database table map](./docs/DB_MAP.md) for field types, constraints, and
 relationships.
@@ -263,6 +265,8 @@ control; the Ashikaga links include rival Koga and Horikoshi branches. The
 data2 sites with later or uncertain 1467 associations are generally left
 unlinked; the battles and data3/data4 sites described below use different
 grouping criteria. These numeric references also require UUID mapping on import.
+The initially empty [view–node join seeds](./seed-data/view-node-instance.json)
+accept `{ "view_id": 1, "node_instance_id": 1 }` using the numeric seed IDs.
 
 The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
 clan associations reflect participants or a substantive historical connection

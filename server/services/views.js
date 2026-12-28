@@ -32,19 +32,39 @@ async function getViewInstances(contextId, viewId, db, transaction) {
 
     if (!view) return null;
 
+    const directNodes = await view.getNodeInstances({
+        ...(transaction && { transaction }),
+        joinTableAttributes: [],
+        include: [{
+            association: 'Node',
+            required: false,
+            include: [{ association: 'NodeType', required: false }],
+        }],
+    });
     const nodeInstances = new Map();
+    const addNode = ({ Node, ...node }) => {
+        const { NodeType, ...baseNode } = Node || {};
+        nodeInstances.set(node.id, {
+            ...node,
+            node: Node ? { ...baseNode, node_type: NodeType ?? null } : null,
+        });
+    };
     const layerInstances = view.get({ plain: true }).LayerInstances.map(({ NodeInstances, Layer, ...layer }) => {
-        for (const { Node, ...node } of NodeInstances) {
-            const { NodeType, ...baseNode } = Node || {};
-            nodeInstances.set(node.id, {
-                ...node,
-                node: Node ? { ...baseNode, node_type: NodeType ?? null } : null,
-            });
-        }
+        for (const node of NodeInstances) addNode(node);
         return { ...layer, layer: Layer, node_instance_ids: NodeInstances.map((node) => node.id) };
     });
+    const directNodeInstanceIds = [];
+    for (const instance of directNodes) {
+        const node = instance.get({ plain: true });
+        directNodeInstanceIds.push(node.id);
+        addNode(node);
+    }
 
-    return { layer_instances: layerInstances, node_instances: [...nodeInstances.values()] };
+    return {
+        layer_instances: layerInstances,
+        node_instances: [...nodeInstances.values()],
+        direct_node_instance_ids: directNodeInstanceIds,
+    };
 }
 
 module.exports = { getViewInstances };

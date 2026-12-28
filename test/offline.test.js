@@ -6,16 +6,32 @@ const { setOfflineSnapshot } = require('../server/offline');
 const { initializeData } = require('../server/initialize-data');
 const snapshot = require('../offline/database.json');
 
+test('offline snapshots accept optional direct IDs and reject malformed IDs', (t) => {
+  t.after(() => setOfflineSnapshot(undefined));
+  const copy = structuredClone(snapshot);
+  const context = copy.responses['/api/contexts'].contexts[0];
+  const route = `/api/contexts/${context.id}/views/${context.views[0].id}/instances`;
+  copy.responses[route].direct_node_instance_ids = ['direct-node'];
+  assert.doesNotThrow(() => setOfflineSnapshot(copy));
+  copy.responses[route].direct_node_instance_ids = [null];
+  assert.throws(() => setOfflineSnapshot(copy), /missing view/);
+});
+
 test('offline endpoints serve every exported route without touching the live database', async (t) => {
   const models = new Proxy({}, { get() { throw new Error('Offline requests must not access the database'); } });
   setDatabase({ models });
-  setOfflineSnapshot(snapshot);
+  const withDirectNode = structuredClone(snapshot);
+  const firstContext = withDirectNode.responses['/api/contexts'].contexts[0];
+  const directRoute = `/api/contexts/${firstContext.id}/views/${firstContext.views[0].id}/instances`;
+  const firstNode = withDirectNode.responses[directRoute].node_instances[0];
+  withDirectNode.responses[directRoute].direct_node_instance_ids = [firstNode.id];
+  setOfflineSnapshot(withDirectNode);
   t.after(() => setOfflineSnapshot(undefined));
   const server = app.listen(0, '127.0.0.1');
   t.after(() => new Promise((resolve, reject) => server.close((error) => error ? reject(error) : resolve())));
   await new Promise((resolve) => server.once('listening', resolve));
   const base = `http://127.0.0.1:${server.address().port}`;
-  for (const [route, expected] of Object.entries(snapshot.responses)) {
+  for (const [route, expected] of Object.entries(withDirectNode.responses)) {
     const response = await fetch(`${base}${route}`);
     assert.equal(response.status, 200, route);
     assert.deepEqual(typeof expected === 'string' ? await response.text() : await response.json(), expected, route);
@@ -23,7 +39,7 @@ test('offline endpoints serve every exported route without touching the live dat
   const context = snapshot.responses['/api/contexts'].contexts[0];
   const route = `/api/contexts/${context.id}/views/${context.views[0].id}/instances`;
   const uppercaseRoute = `/api/contexts/${context.id.toUpperCase()}/views/${context.views[0].id.toUpperCase()}/instances`;
-  assert.deepEqual(await (await fetch(`${base}${uppercaseRoute}`)).json(), snapshot.responses[route]);
+  assert.deepEqual(await (await fetch(`${base}${uppercaseRoute}`)).json(), withDirectNode.responses[route]);
   const missing = await fetch(`${base}/api/contexts/00000000-0000-0000-0000-000000000000/views/${context.views[0].id}/instances`);
   assert.equal(missing.status, 404);
   assert.deepEqual(await missing.json(), { error: 'View not found in context' });

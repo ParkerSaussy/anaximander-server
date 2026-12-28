@@ -19,7 +19,7 @@
             "Muromachi Palace",
             "Flower Palace"
         ],
-        "description_long": "At the outbreak of the Ōnin War in 1467, the Hana no Gosho was the residence of shogun Ashikaga Yoshimasa. Its position in Kyōto made the palace a political and strategic focus for the rival warrior coalitions; possession of the shogun gave the eastern camp an important claim to legitimacy."
+        "description_long": "At the outbreak of the Ōnin War in 1467, the Hana no Gosho was the residence of shogun Ashikaga Yoshimasa. Hosokawa Katsumoto's eastern coalition held the shogun and palace, giving its camp an important claim to legitimacy as rival forces fought across Kyōto."
     },
     {
         "id": 3,
@@ -27,7 +27,7 @@
         "name": "Sakai",
         "slug": "sakai",
         "alternate_spellings": [],
-        "description_long": "In 1467 Sakai lay in Izumi, where the Hosokawa held the office of shugo. Its port and merchants connected the province with traffic around Osaka Bay and the Inland Sea, although provincial office did not mean the clan directly controlled every commercial transaction."
+        "description_long": "In 1467 Sakai lay in Izumi, where a Hosokawa branch held shugo authority. Its merchants and port connected the capital region with Osaka Bay, the Inland Sea, and overseas trade; the town's commercial importance provides context for the Hosokawa network without implying that the clan directly managed every transaction."
     },
     {
         "id": 4,
@@ -38,7 +38,7 @@
             "Hyogo",
             "Hyōgo-no-tsu"
         ],
-        "description_long": "Hyōgo lay in Settsu, a province associated with Hosokawa shugo authority. During the Ōnin War the harbor was an important route into the capital region: Ōuchi Masahiro landed there with western reinforcements before advancing toward Kyōto."
+        "description_long": "Hyōgo lay in Settsu, a province associated with Hosokawa shugo authority. The harbor connected the capital region with western shipping routes and was contested in the Ōnin War: Ōuchi Masahiro used it to bring western reinforcements toward Kyōto, so it should not be treated as an exclusively Hosokawa-controlled landing place."
     },
     {
         "id": 5,
@@ -56,7 +56,7 @@
         "name": "Yagi Castle",
         "slug": "yagi-castle-tanba",
         "alternate_spellings": [],
-        "description_long": "Tanba was under Hosokawa shugo authority; the castle's precise occupation in 1467 requires verification."
+        "description_long": "Tanba was a Hosokawa shugo province, administered in part through Naitō deputies. Yagi is associated with that deputy-governor family, placing the site in the Hosokawa's regional network at the time of the Ōnin War, although its exact occupation and defenses in 1467 require further verification."
     },
     {
         "id": 7,
@@ -67,7 +67,7 @@
             "Matsuyama Castle",
             "Takahashi Castle"
         ],
-        "description_long": "Bitchū was associated with Hosokawa shugo authority, exercised in the province through local representatives. The mountain castle's later holders included the Shō and Mimura; their later possession should not be assumed to describe its precise occupation in 1467."
+        "description_long": "Bitchū was associated with Hosokawa shugo authority, exercised through local representatives rather than necessarily by direct occupation of every fortification. The castle overlooked the Takahashi valley, but its precise holder in 1467 needs verification; the later Shō and Mimura occupations do not establish its status at the outbreak of the Ōnin War."
     },
     {
         "id": 8,
@@ -283,7 +283,7 @@
         "name": "Yamaguchi",
         "slug": "yamaguchi",
         "alternate_spellings": [],
-        "description_long": "The Ōuchi governed from Yamaguchi in Suō and supported the Western Army during the Ōnin War."
+        "description_long": "In 1467 Yamaguchi was the Ōuchi's principal political center in Suō while Ōuchi Masahiro committed forces to the Western Army in Kyōto. The town's residences, temples, and commercial connections formed the western base behind that intervention. Its later role in attracting displaced cultural figures should not be assumed to have developed fully at the moment war began."
     },
     {
         "id": 31,
@@ -294,7 +294,7 @@
             "Konomine Castle",
             "Kōmine Castle"
         ],
-        "description_long": "An Ōuchi fortification built after 1467; it was not the family's Ōnin War seat."
+        "description_long": "Kōnomine is associated with the Ōuchi's later Yamaguchi defenses, but the mountain castle belongs to the 16th century. It was not the family's fortified refuge or seat at the outbreak of the Ōnin War in 1467; their Yamaguchi residence is the relevant contemporary site."
     },
     {
         "id": 32,
@@ -302,7 +302,7 @@
         "name": "Katsuyama Castle",
         "slug": "katsuyama-castle-nagato",
         "alternate_spellings": [],
-        "description_long": "A Nagato castle associated with the Ōuchi in the source list; its specific 1467 status is unverified."
+        "description_long": "The Ōuchi exercised authority in Nagato during the Ōnin War, but this particular Katsuyama site's occupation and relationship to them in 1467 remain unverified. The marker identifies the later residence area, not proof of a contemporary Ōuchi mountain garrison."
     },
     {
         "id": 33,
@@ -310,7 +310,7 @@
         "name": "Hakata",
         "slug": "hakata",
         "alternate_spellings": [],
-        "description_long": "Hakata was a major trading port on the northern Kyūshū coast, frequented by merchants engaged in exchange with the Asian mainland. In 1467 the Ōuchi held the shugo office in Chikuzen, but their provincial authority should not be mistaken for exclusive control of the contested port."
+        "description_long": "In 1467 the Ōuchi held shugo office in Chikuzen, and Hakata's merchants connected northern Kyūshū with exchange across East Asia. The port's wealth was relevant to the wider Ōuchi maritime network, but the Shōni and other powers contested the region; provincial office does not establish exclusive control of the port or a precise revenue source for Masahiro's campaign."
     },
     {
         "id": 34,
@@ -329,7 +329,7 @@
             "Shozuijo",
             "Shōzui-jō"
         ],
-        "description_long": "Awa was governed by a Hosokawa branch; Shōzui later became an important Hosokawa and Miyoshi center."
+        "description_long": "Awa was a Hosokawa shugo province at the outbreak of the Ōnin War, and Shōzui is associated with the Awa Hosokawa's regional administration. Its position near the Yoshino waterway illustrates the connection between their Shikoku base and routes toward the Kinai; the precise size of any contingent supplied from the residence in 1467 is not established here."
     },
     {
         "id": 36,
@@ -337,7 +337,7 @@
         "name": "Hiketa",
         "slug": "hiketa",
         "alternate_spellings": [],
-        "description_long": "A port in Sanuki, a province under Hosokawa shugo authority. The founding date of the nearby castle is uncertain."
+        "description_long": "Hiketa lay in Sanuki, a province under Hosokawa shugo authority, along the sea route linking eastern Shikoku and the Kinai. The marker is at the later castle site above the harbor; because the fortification's founding date is uncertain, it should not be assumed to have been a Hosokawa garrison in 1467."
     },
     {
         "id": 37,
@@ -347,7 +347,7 @@
         "alternate_spellings": [
             "Nakamura"
         ],
-        "description_long": "The court noble Ichijō Norifusa took refuge in Tosa around the Ōnin War; the Ichijō family's Nakamura center developed thereafter."
+        "description_long": "The court noble Ichijō Norifusa took refuge in Tosa around the Ōnin War, and the Ichijō family's Nakamura center developed thereafter. The evidence used here does not establish the settlement as a Hosokawa fortified headquarters in 1467."
     },
     {
         "id": 38,
@@ -963,7 +963,7 @@
             "Ōuchi clan residence",
             "Ouchi-shi Yakata"
         ],
-        "description_long": "An Ōuchi residence in their western capital at the time of the Ōnin War."
+        "description_long": "This residence was the Ōuchi's administrative center in Yamaguchi when Masahiro joined the Western Army in the Ōnin War. The moated complex represents the family's political base in Suō, distinct from later mountain defenses; its precise buildings and day-to-day administration in 1467 are not fully reconstructed."
     },
     {
         "id": 100,
@@ -985,7 +985,7 @@
             "Akama-ga-seki",
             "Shimonoseki"
         ],
-        "description_long": "Akamagaseki stood beside the strait connecting the Inland Sea with waters off northern Kyūshū. It lay in Nagato, within the Ōuchi's regional sphere, although their authority did not give them exclusive control of maritime commerce."
+        "description_long": "Akamagaseki lay in Nagato within the Ōuchi's regional sphere at the outbreak of the Ōnin War. Its position at the strait was relevant to movement between the family's western Honshū territories, northern Kyūshū, and the Inland Sea, although provincial authority did not give the Ōuchi exclusive control of all shipping or tolls."
     },
     {
         "id": 102,
@@ -1757,7 +1757,7 @@
             "Hofu",
             "Suō-Fuchū"
         ],
-        "description_long": "A settlement area in Suō associated with the ancient provincial capital and Hōfu Tenmangū. Coordinates use the shrine as a landmark, not the exact ancient government site.\n\nHōfu Tenmangū honors the scholar Sugawara no Michizane. The Ōuchi were major rulers in Suō during the late medieval period."
+        "description_long": "Hōfu and the shrine settlement of Miyaichi lay in Suō, the Ōuchi's home province, south of their Yamaguchi center. In the 1467 context they illustrate the religious and administrative landscape of the family's regional base; the form and importance of individual coastal facilities at that exact date need further verification."
     },
     {
         "id": 175,
@@ -2154,5 +2154,111 @@
             "Koori"
         ],
         "description_long": "Kōri lay in the Date family's home district and near a route through northern Mutsu. The nearby Kōri-Nishiyama Castle became a Date center in the 16th century, but its later importance and the extent to which local silver mining funded the family do not establish conditions in the 1467 view."
+    },
+    {
+        "id": 214,
+        "node_id": 214,
+        "name": "Itami Castle",
+        "slug": "itami-castle-settsu",
+        "alternate_spellings": [
+            "Arioka Castle",
+            "Itami-jō"
+        ],
+        "description_long": "In 1467 Itami Castle stood in Settsu, where the Hosokawa held shugo authority and depended on regional warrior families. It represents the Itami family's fortified position within that wider political landscape; the much larger Arioka complex belongs to a later rebuilding and should not be projected onto the outbreak of the Ōnin War."
+    },
+    {
+        "id": 215,
+        "node_id": 215,
+        "name": "Takamatsu Castle",
+        "slug": "takamatsu-castle-sanuki",
+        "alternate_spellings": [
+            "Tamamo Castle"
+        ],
+        "description_long": "The coastal castle at Takamatsu was begun in 1588, more than a century after the Ōnin War began. Although Sanuki was associated with Hosokawa shugo authority in 1467, this castle was not one of their contemporary strongholds."
+    },
+    {
+        "id": 216,
+        "node_id": 216,
+        "name": "Ōtakasaka",
+        "slug": "otakasaka-tosa",
+        "alternate_spellings": [
+            "Otakayama",
+            "Ōtakasaka Castle"
+        ],
+        "description_long": "The hill had an earlier fortification before the construction of Kōchi Castle, but its precise occupation and relationship to the Hosokawa in 1467 are not established here. Later Chōsokabe and Yamauchi works should not be treated as evidence of a Hosokawa headquarters at the outbreak of the Ōnin War."
+    },
+    {
+        "id": 217,
+        "node_id": 217,
+        "name": "Yoshida-Kōriyama Castle",
+        "slug": "yoshida-koriyama-castle-aki",
+        "alternate_spellings": [
+            "Aki-Kōriyama Castle",
+            "Koriyama Castle"
+        ],
+        "description_long": "This was a Mōri stronghold in Aki, a region where local families navigated competing powers during the Ōnin War. The Mōri's later alliance with the Ōuchi does not by itself establish the castle as an Ōuchi-controlled outpost at the war's outbreak in 1467."
+    },
+    {
+        "id": 218,
+        "node_id": 218,
+        "name": "Tachibanayama Castle",
+        "slug": "tachibanayama-castle-chikuzen",
+        "alternate_spellings": [
+            "Tachibana Castle",
+            "Rikka Castle"
+        ],
+        "description_long": "Tachibanayama overlooked Hakata in Chikuzen, where the Ōuchi held shugo office in 1467. Its later history includes struggles involving the Ōuchi and Ōtomo, but the castle's precise holder at the outbreak of the Ōnin War is not established here and should not be assumed from provincial office alone."
+    },
+    {
+        "id": 219,
+        "node_id": 219,
+        "name": "Amagasaki",
+        "slug": "amagasaki-settsu",
+        "alternate_spellings": [],
+        "description_long": "Amagasaki's harbor lay in Settsu, a province associated with Hosokawa shugo authority, near waterways leading into the Kinai. In the 1467 view it illustrates a maritime and riverine route toward the capital; the extent of direct Hosokawa control over the port and its individual merchants is not established here."
+    },
+    {
+        "id": 220,
+        "node_id": 220,
+        "name": "Kameoka",
+        "slug": "kameoka-tanba",
+        "alternate_spellings": [
+            "Kameyama (Tanba)"
+        ],
+        "description_long": "The Kameoka basin lay on routes between Kyōto and Tanba, where the Hosokawa held shugo authority and relied on regional deputies. The later Kameyama castle town and a specific 1467 supply depot cannot be assumed from that geographic relationship."
+    },
+    {
+        "id": 221,
+        "node_id": 221,
+        "name": "Utazu",
+        "slug": "utazu-sanuki",
+        "alternate_spellings": [],
+        "description_long": "Utazu lay on the Sanuki coast, within a province associated with Hosokawa shugo authority at the outbreak of the Ōnin War. Its position on the Inland Sea provides context for connections between Shikoku and Honshū; the precise location and status of a 1467 castle at Utazu are not established."
+    },
+    {
+        "id": 222,
+        "node_id": 222,
+        "name": "Muya",
+        "slug": "muya-awa",
+        "alternate_spellings": [
+            "Muya (Naruto)"
+        ],
+        "description_long": "The Muya area lay on the coast of Awa, where a Hosokawa branch held provincial authority in 1467. It illustrates the waterways connecting northeastern Shikoku with the Inland Sea, but the character and scale of a port at this exact location during the Ōnin War need further verification."
+    },
+    {
+        "id": 223,
+        "node_id": 223,
+        "name": "Tokushima",
+        "slug": "tokushima-awa",
+        "alternate_spellings": [],
+        "description_long": "The lower Yoshino plain lay within the Awa Hosokawa's provincial sphere in 1467, but Tokushima's castle town developed later. The modern city center should not be assumed to have been a major Hosokawa port or headquarters at the outbreak of the Ōnin War."
+    },
+    {
+        "id": 224,
+        "node_id": 224,
+        "name": "Onomichi",
+        "slug": "onomichi-bingo",
+        "alternate_spellings": [],
+        "description_long": "Onomichi was a Bingo port on the Inland Sea routes between the Ōuchi's western territories and central Japan. Its position makes it relevant to regional maritime traffic during the Ōnin War, but a specific Ōuchi-controlled facility or supply operation at the port in 1467 has not been established here."
     }
 ]

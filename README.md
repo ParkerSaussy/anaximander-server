@@ -268,6 +268,18 @@ grouping criteria. These numeric references also require UUID mapping on import.
 The initially empty [view–node join seeds](./seed-data/view-node-instance.json)
 accept `{ "view_id": 1, "node_instance_id": 1 }` using the numeric seed IDs.
 
+For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
+modern town-center coordinates are approximate. Later or insufficiently
+verified 1467 associations are left unassigned; in particular, Sanuki's
+Takamatsu Castle dates from 1588. The proposed Hosokawa residence, Koshiyama
+Castle, and Utazu Castle remain unidentified rather than receiving invented
+coordinates. Historical references include [Yagi Castle](https://ja.wikipedia.org/wiki/%E5%85%AB%E6%9C%A8%E5%9F%8E_(%E4%B8%B9%E6%B3%A2%E5%9B%BD)),
+[Shōzui Castle](https://en.wikipedia.org/wiki/Sh%C5%8Dzui_Castle),
+[Itami Castle](https://en.wikipedia.org/wiki/Itami_Castle),
+[Takamatsu Castle](https://en.wikipedia.org/wiki/Takamatsu_Castle_(Sanuki)),
+[Tachibanayama Castle](https://en.wikipedia.org/wiki/Tachibana_Castle), and
+[Yoshida-Kōriyama Castle](https://en.wikipedia.org/wiki/Yoshida-K%C5%8Driyama_Castle).
+
 The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
 clan associations reflect participants or a substantive historical connection
 to the event rather than the approximate polygon containing each marker.

@@ -662,5 +662,41 @@
     {
         "layer_instance_id": 4,
         "node_instance_id": 213
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 1
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 2
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 6
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 35
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 214
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 219
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 220
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 221
+    },
+    {
+        "layer_instance_id": 6,
+        "node_instance_id": 222
     }
 ]

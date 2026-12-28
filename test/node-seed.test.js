@@ -152,6 +152,46 @@ test('data5 Date towns reuse settlements and separate general and view histories
     assert.ok(!instances.find((instance) => instance.slug === 'yonezawa-dewa').alternate_spellings.includes('Nagai'));
 });
 
+test('data5 Hosokawa and Ōuchi sites reuse records and distinguish later or uncertain sites', () => {
+    const nodeBySlug = new Map(nodes.map((node) => [node.slug, node]));
+    const instanceByNode = new Map(instances.map((instance) => [instance.node_id, instance]));
+    const layerBySlug = new Map(layerInstances.map((layer) => [layer.slug, layer.id]));
+    const targetSlugs = [
+        'sakai', 'hyogo', 'yagi-castle-tanba', 'bitchu-matsuyama-castle', 'shozui-castle',
+        'hiketa', 'tosa-nakamura', 'yamaguchi', 'konomine-castle', 'katsuyama-castle-nagato',
+        'hakata', 'ouchi-shi-yakata', 'akamagaseki', 'hofu-suo', 'itami-castle-settsu',
+        'takamatsu-castle-sanuki', 'otakasaka-tosa', 'yoshida-koriyama-castle-aki',
+        'tachibanayama-castle-chikuzen', 'amagasaki-settsu', 'kameoka-tanba',
+        'utazu-sanuki', 'muya-awa', 'tokushima-awa', 'onomichi-bingo',
+    ];
+    for (const slug of targetSlugs) {
+        const node = nodeBySlug.get(slug);
+        assert.ok(node, slug);
+        const instance = instanceByNode.get(node.id);
+        assert.ok(instance, slug);
+        assert.equal(node.description_long.split('\n\n').length, 2, slug);
+        assert.ok(instance.description_long.split('\n\n').length <= 2, slug);
+        assert.notEqual(instance.description_long, node.description_long, slug);
+    }
+    const linked = (clan, slug) => layerNodes.some((link) =>
+        link.layer_instance_id === layerBySlug.get(clan) &&
+        link.node_instance_id === instanceByNode.get(nodeBySlug.get(slug).id).id);
+    for (const slug of ['yagi-castle-tanba', 'shozui-castle', 'itami-castle-settsu',
+        'amagasaki-settsu', 'kameoka-tanba', 'utazu-sanuki', 'muya-awa']) {
+        assert.ok(linked('hosokawa-clan', slug), slug);
+    }
+    for (const slug of ['yamaguchi', 'hakata', 'ouchi-shi-yakata', 'akamagaseki', 'hofu-suo']) {
+        assert.ok(linked('ouchi-clan', slug), slug);
+    }
+    for (const slug of ['konomine-castle', 'takamatsu-castle-sanuki', 'otakasaka-tosa',
+        'yoshida-koriyama-castle-aki', 'tachibanayama-castle-chikuzen', 'tokushima-awa', 'onomichi-bingo']) {
+        assert.ok(!layerNodes.some((link) => link.node_instance_id === instanceByNode.get(nodeBySlug.get(slug).id).id), slug);
+    }
+    assert.ok(linked('ashikaga-clan', 'hana-no-gosho'));
+    assert.ok(linked('hosokawa-clan', 'hana-no-gosho'));
+    assert.match(nodeBySlug.get('takamatsu-castle-sanuki').description_long, /1588/);
+});
+
 test('site descriptions do not describe internal clan links', () => {
     for (const instance of instances) {
         assert.doesNotMatch(instance.description_long, /\b(?:the|their|an?) (?:\w+ )?link\b|\b1467 view is not filtered\b/i, instance.slug);

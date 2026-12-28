@@ -87,6 +87,41 @@ test('layer-node seeds reference existing instances without duplicate pairs', ()
     }
 });
 
+test('data5 towns have separate histories and Uesugi view associations', () => {
+    const uesugi = layerInstances.find((layer) => layer.slug === 'uesugi-clan');
+    const townType = types.find((type) => type.slug === 'town-city-settlement');
+    const slugs = [
+        'kamakura-sagami', 'fuchu-echigo', 'fuchu-musashi', 'kawagoe-musashi',
+        'shinagawa-musashi', 'odawara-sagami', 'mishima-izu',
+    ];
+
+    for (const slug of slugs) {
+        const node = nodes.find((item) => item.slug === slug);
+        const instance = instances.find((item) => item.node_id === node?.id);
+        assert.ok(node && instance, slug);
+        assert.equal(node.node_type_id, townType.id, slug);
+        assert.equal(instance.slug, slug);
+        assert.equal(node.description_long.split('\n\n').length, 2, slug);
+        assert.ok(instance.description_long.split('\n\n').length <= 2, slug);
+        assert.ok(!instance.description_long.includes(node.description_long.split('\n\n')[0]), slug);
+        assert.match(instance.description_long, /Uesugi/, slug);
+        assert.deepEqual(
+            layerNodes.filter((link) => link.node_instance_id === instance.id)
+                .map((link) => link.layer_instance_id),
+            [uesugi.id],
+            slug
+        );
+    }
+
+    for (const [town, castle] of [
+        ['kawagoe-musashi', 'kawagoe-castle'],
+        ['odawara-sagami', 'odawara-castle'],
+    ]) {
+        assert.notEqual(nodes.find((node) => node.slug === town).id,
+            nodes.find((node) => node.slug === castle).id, town);
+    }
+});
+
 test('site descriptions do not describe internal clan links', () => {
     for (const instance of instances) {
         assert.doesNotMatch(instance.description_long, /\b(?:the|their|an?) (?:\w+ )?link\b|\b1467 view is not filtered\b/i, instance.slug);

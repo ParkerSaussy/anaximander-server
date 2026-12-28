@@ -2084,5 +2084,65 @@
             "Kawara Gosho"
         ],
         "description_long": "The presumed residence area of the Kawahara branch of the Namioka Kitabatake, south of the Namioka River. Its establishment date and status in 1467 are unknown.\n\nThe coordinates approximate a traditionally identified site. Aomori City notes that excavations there did not reveal the expected substantial remains and that the residence may instead have stood farther west. In 1562 a conflict between the Kawahara and Namioka branches weakened the family.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
+    },
+    {
+        "id": 206,
+        "node_id": 206,
+        "name": "Kamakura",
+        "slug": "kamakura-sagami",
+        "alternate_spellings": [],
+        "description_long": "Kamakura gave its name to the regional government in which the Uesugi served as Kantō kanrei. After Ashikaga Shigeuji had Uesugi Noritada killed in 1454, the resulting Kyōtoku conflict led Shigeuji to leave Kamakura for Koga. The Yamanouchi and Ōgigayatsu branches were named for Kamakura localities; their association with the city does not imply uncontested control throughout the conflict."
+    },
+    {
+        "id": 207,
+        "node_id": 207,
+        "name": "Fuchū (Echigo)",
+        "slug": "fuchu-echigo",
+        "alternate_spellings": [
+            "Fuchu (Echigo)"
+        ],
+        "description_long": "In the period of the Ōnin War, the Echigo Uesugi held provincial authority and the Nagao acted as their deputies. Fuchū's association with that administration places it in the family's Echigo sphere, separate from the Kantō struggles of the Yamanouchi and Ōgigayatsu branches. The nearby port of Naoetsu should not be treated as identical to Fuchū."
+    },
+    {
+        "id": 208,
+        "node_id": 208,
+        "name": "Fuchū (Musashi)",
+        "slug": "fuchu-musashi",
+        "alternate_spellings": [
+            "Fuchu (Musashi)"
+        ],
+        "description_long": "The former Musashi provincial center lay in the central Kantō, where Uesugi houses and their allies contested power with the Koga kubō during the Kyōtoku conflict. Its position near routes across Musashi makes it relevant to that wider struggle, but a specific Uesugi military headquarters or continuous control of the town in 1467 is not established here."
+    },
+    {
+        "id": 209,
+        "node_id": 209,
+        "name": "Kawagoe",
+        "slug": "kawagoe-musashi",
+        "alternate_spellings": [],
+        "description_long": "The Ōta, retainers of the Ōgigayatsu Uesugi, were associated with nearby Kawagoe Castle during the conflicts of the 15th-century Kantō. The castle gave the family a foothold in Musashi, but the scale of a surrounding castle town in 1467 is uncertain; its later commercial growth should not be projected back unchanged."
+    },
+    {
+        "id": 210,
+        "node_id": 210,
+        "name": "Shinagawa",
+        "slug": "shinagawa-musashi",
+        "alternate_spellings": [],
+        "description_long": "Shinagawa's harbor lay south of Edo, where Ōta Dōkan, a retainer of the Ōgigayatsu Uesugi, is associated with the 15th-century castle. The port provides maritime context for that regional network during the Kyōtoku conflict; its precise administration and relative commercial rank in 1467 are not established here."
+    },
+    {
+        "id": 211,
+        "node_id": 211,
+        "name": "Odawara",
+        "slug": "odawara-sagami",
+        "alternate_spellings": [],
+        "description_long": "In the 15th century Odawara was associated with the Ōmori, whose castle lay in western Sagami before the rise of the Later Hōjō. The town's connection to the Uesugi layer reflects the Ōmori's wider regional ties during the Kyōtoku conflict, not a claim that the Uesugi directly administered every part of the settlement in 1467."
+    },
+    {
+        "id": 212,
+        "node_id": 212,
+        "name": "Mishima",
+        "slug": "mishima-izu",
+        "alternate_spellings": [],
+        "description_long": "Mishima lay near Horigoe, where the shogunate-backed Ashikaga Masatomo established a rival eastern seat after Shigeuji withdrew to Koga. That proximity connects the town to the Uesugi's wider political struggle in the 1467 view, although direct Yamanouchi control of Mishima at that date is not established here."
     }
 ]

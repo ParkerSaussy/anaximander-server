@@ -338,6 +338,16 @@ and [Kawahara-date](https://www.library.city.aomori.aomori.jp/aomoricity_history
 an [estimated Kawahara coordinate](https://japancastlemap.com/castle/331249/),
 and [Hirosaki's history of northern trade](https://adeac.jp/hirosaki-lib/texthtml/d100010/mp000020-100010/ht030520).
 
+The seven [data5.txt](./data5.txt) towns are grouped under the Uesugi for the
+1467 view. Those associations include regional and political context, not
+necessarily direct control. Fuchū in Echigo and Musashi are separate places;
+Echigo's Fuchū is also distinct from the Naoetsu port. Markers use modern
+city-center or later landmark coordinates as approximations, not verified
+medieval settlement boundaries. Kawagoe and Odawara towns are separate from
+their castle nodes. Sources include the [Kyōtoku conflict](https://en.wikipedia.org/wiki/Ky%C5%8Dtoku_incident),
+[Kawagoe Castle](https://en.wikipedia.org/wiki/Kawagoe_Castle), and
+[Shinagawa's later post station](https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF).
+
 Run `npm run migrate` explicitly before starting a release that needs schema
 changes. Migration uses a PostgreSQL transaction and advisory lock, creating
 missing tables and adding missing columns with Sequelize

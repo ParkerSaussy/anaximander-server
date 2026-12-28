@@ -2346,5 +2346,89 @@
         "size": 1,
         "node_type_id": 5,
         "detail_url": "https://www.library.city.aomori.aomori.jp/aomoricity_history/joukanmap/j29.html"
+    },
+    {
+        "id": 206,
+        "name": "Kamakura",
+        "slug": "kamakura-sagami",
+        "lat": 35.31972,
+        "long": 139.5525,
+        "description_long": "Kamakura, in Sagami Province, became the seat of Japan's first warrior government under Minamoto no Yoritomo at the end of the 12th century. Its temples, shrines, and warrior residences made it a major political and religious center of eastern Japan.\n\nAfter the fall of the Kamakura shogunate in 1333, the city remained important as a seat of Muromachi government in the Kantō. Its historic monuments survive within the modern city; the marker uses a modern city-center coordinate rather than the boundaries of the medieval town.",
+        "founded": null,
+        "size": 3,
+        "node_type_id": 1,
+        "detail_url": "https://en.wikipedia.org/wiki/Kamakura"
+    },
+    {
+        "id": 207,
+        "name": "Fuchū (Echigo)",
+        "slug": "fuchu-echigo",
+        "lat": 37.147861,
+        "long": 138.236083,
+        "description_long": "Fuchū was the provincial administrative center of Echigo, in the area of present-day Jōetsu. The name refers to the vicinity of the provincial government, rather than to a single castle or port.\n\nThe wider region included the coastal harbor of Naoetsu and the mountain fortress of Kasugayama, each represented separately on the map. The marker uses the modern Jōetsu city-center coordinate as an approximate regional reference, not a surveyed location of the medieval settlement.",
+        "founded": null,
+        "size": 2,
+        "node_type_id": 1,
+        "detail_url": "https://en.wikipedia.org/wiki/J%C5%8Detsu,_Niigata"
+    },
+    {
+        "id": 208,
+        "name": "Fuchū (Musashi)",
+        "slug": "fuchu-musashi",
+        "lat": 35.668944,
+        "long": 139.477639,
+        "description_long": "Fuchū developed around the ancient provincial government of Musashi, near the Tama River in what is now western Tokyo. Ōkunitama Shrine was an important religious institution associated with the province.\n\nThe area retained its importance as a settlement and road junction after the ancient provincial administration changed. The marker uses the modern Fuchū city-center coordinate and does not define the extent of the medieval town.",
+        "founded": null,
+        "size": 2,
+        "node_type_id": 1,
+        "detail_url": "https://en.wikipedia.org/wiki/Fuch%C5%AB,_Tokyo"
+    },
+    {
+        "id": 209,
+        "name": "Kawagoe",
+        "slug": "kawagoe-musashi",
+        "lat": 35.925139,
+        "long": 139.485778,
+        "description_long": "Kawagoe was a settlement in Musashi Province associated with local religious institutions and the nearby castle. Kawagoe Castle, traditionally dated to 1457, is represented separately from the town.\n\nThe town grew as a regional center and later benefited from connections with Edo, including river transport. The marker indicates the modern city center, not a surveyed boundary of the 15th-century settlement.",
+        "founded": null,
+        "size": 2,
+        "node_type_id": 1,
+        "detail_url": "https://en.wikipedia.org/wiki/Kawagoe"
+    },
+    {
+        "id": 210,
+        "name": "Shinagawa",
+        "slug": "shinagawa-musashi",
+        "lat": 35.619974,
+        "long": 139.742148,
+        "description_long": "Shinagawa was a harbor settlement on the western shore of Edo Bay in Musashi Province. Its position connected coastal shipping with overland routes through the Kantō.\n\nIn the Edo period it became the first official post station on the Tōkaidō from Edo; that later institution should not be assumed to have existed in the same form in the 15th century. The marker uses the later post-station area as an approximate reference for the historic district.",
+        "founded": null,
+        "size": 2,
+        "node_type_id": 1,
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF"
+    },
+    {
+        "id": 211,
+        "name": "Odawara",
+        "slug": "odawara-sagami",
+        "lat": 35.255,
+        "long": 139.155,
+        "description_long": "Odawara lies in western Sagami near the routes across the Hakone mountains. Its settlement and nearby castle occupied an important position between the Kantō and the provinces to the west.\n\nThe town became a major center of the Later Hōjō and later a post town on the Tōkaidō. The marker uses an approximate modern town-center coordinate; Odawara Castle is represented separately.",
+        "founded": null,
+        "size": 2,
+        "node_type_id": 1,
+        "detail_url": "https://en.wikipedia.org/wiki/Odawara"
+    },
+    {
+        "id": 212,
+        "name": "Mishima",
+        "slug": "mishima-izu",
+        "lat": 35.1185,
+        "long": 138.918556,
+        "description_long": "Mishima developed in northern Izu near Mishima Taisha, an important shrine with a long history of patronage by warrior families. Its location connected the peninsula with routes over Hakone and along the Tōkaidō corridor.\n\nThe town later served as a post station on the Edo-period Tōkaidō. The marker uses the modern city-center coordinate rather than an exact boundary of the earlier shrine settlement.",
+        "founded": null,
+        "size": 2,
+        "node_type_id": 1,
+        "detail_url": "https://en.wikipedia.org/wiki/Mishima,_Shizuoka"
     }
 ]

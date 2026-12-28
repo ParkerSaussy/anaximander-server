@@ -74,7 +74,8 @@
         "description_long": "Bitchū Matsuyama Castle stands on a mountain above the Takahashi River in western Japan. The medieval fortification occupied a commanding position in Bitchū Province and was associated with successive local warrior families.\n\nThe surviving keep belongs to a much later phase of construction than the medieval stronghold. Later castle holders included the Shō and Mimura, whose histories should not be treated as identical to the castle's earliest occupation.",
         "founded": "Medieval period",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/bitchu%CC%84-matsuyama-castle.jpeg"
     },
     {
         "id": 8,
@@ -118,7 +119,8 @@
         "description_long": "Nanao Castle was a large mountain fortification above Nanao Bay in Noto Province. Its position overlooked the bay and the surrounding routes on the Noto peninsula.\n\nThe castle was a stronghold of the Noto branch of the Hatakeyama. Its surviving ruins are protected as a Japanese national historic site, preserving traces of a mountain fortress rather than an intact medieval keep.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/nanao-castle.jpeg"
     },
     {
         "id": 12,
@@ -184,7 +186,8 @@
         "description_long": "Gassantoda Castle was a mountain stronghold in eastern Izumo Province near present-day Yasugi. Its elevated position overlooked the surrounding valley and approaches to the coast.\n\nThe castle became the principal stronghold of the Amago, who had served as deputies to the Kyōgoku before establishing a more independent regional power. Its best-known history belongs to the conflicts of the 16th century.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/gassantoda-castle.jpeg"
     },
     {
         "id": 18,
@@ -250,7 +253,8 @@
         "description_long": "Konosumiyama Castle was a mountain fortification in Tajima Province, on the Sea of Japan side of western Honshū. Its site formed part of the region's network of castles and routes.\n\nThe castle is associated with the Yamana family and their administration of Tajima. Its role belonged to a network of regional power rather than the family's residences in the capital.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/konosumiyama-castle.jpeg"
     },
     {
         "id": 24,
@@ -261,7 +265,8 @@
         "description_long": "Takeda Castle stands on a mountain in Tajima Province, commanding views across the surrounding valleys. It is associated with the regional authority of the Yamana, not the unrelated Takeda house of Kai.\n\nThe dramatic stone walls visible today belong to later rebuilding of the fortification. They should not be assumed to reproduce the appearance of the earlier medieval castle.",
         "founded": "15th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/takeda-castle.jpeg"
     },
     {
         "id": 25,
@@ -371,7 +376,8 @@
         "description_long": "Yuzuki Castle was a moated residence and fortification near the Dōgo hot springs in Iyo Province. It served as a regional center of the Kōno family, whose interests extended across the Inland Sea.\n\nThe site preserves evidence of a medieval warrior residence rather than a later high stone keep. Its remains are protected as a Japanese national historic site in present-day Matsuyama.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yuzuki-castle.jpeg"
     },
     {
         "id": 35,
@@ -481,7 +487,8 @@
         "description_long": "A mountain castle complex near Matsumoto in Shinano Province associated with the Ogasawara family.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/hayashi-castle.jpeg"
     },
     {
         "id": 45,
@@ -492,7 +499,8 @@
         "description_long": "A mountain castle in Echigo Province associated with the Nagao deputy governors and later Uesugi Kenshin.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/katsugayama-castle.jpeg"
     },
     {
         "id": 46,
@@ -536,7 +544,8 @@
         "description_long": "A castle in Shimōsa Province and the seat of the Koga kubō, the eastern Kantō branch of the Ashikaga.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/koga-castle.jpeg"
     },
     {
         "id": 50,
@@ -569,7 +578,8 @@
         "description_long": "A castle in Musashi Province traditionally associated with Ōta Dōkan and his father Dōshin, retainers of the Ōgigayatsu Uesugi.",
         "founded": "1457 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/kawagoe-castle.jpeg"
     },
     {
         "id": 53,
@@ -580,7 +590,8 @@
         "description_long": "A fortified site in Musashi Province rebuilt by Ōta Dōkan in the 15th century; its vast stone-walled form belongs to the later Tokugawa period.",
         "founded": "1457 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/edo-castle.jpg"
     },
     {
         "id": 54,
@@ -591,7 +602,8 @@
         "description_long": "A castle in western Sagami Province, held by the Ōmori before becoming the stronghold of the Later Hōjō.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/odawara-castle.jpeg"
     },
     {
         "id": 55,
@@ -613,7 +625,8 @@
         "description_long": "A mountain castle in southern Mutsu Province associated with the Date family before their later relocations.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/ko%CC%84ri-nishiyama-castle.jpg"
     },
     {
         "id": 57,
@@ -624,7 +637,8 @@
         "description_long": "A castle site at Yanagawa in the Date district of Mutsu Province. Coordinates indicate the approximate Yanagawa area.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yanagawa-castle.jpeg"
     },
     {
         "id": 58,
@@ -822,7 +836,8 @@
         "description_long": "The principal Mogami castle at Yamagata in Dewa, traditionally founded by Shiba Kaneyori in the 1350s. The extensive later castle layout should not be projected back unchanged.",
         "founded": "14th century",
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yamagata-castle.jpeg"
     },
     {
         "id": 76,
@@ -833,7 +848,8 @@
         "description_long": "A castle on Mount Maizuru at Tendō in Dewa, associated with the Tendō branch of the Mogami. Its origin is traditionally placed in the 14th century.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tendo-castle.jpeg"
     },
     {
         "id": 77,
@@ -954,7 +970,8 @@
         "description_long": "A river-terrace fortification near the Kinugawa in Shimotsuke associated with the Haga family.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tobiyama-castle.jpeg"
     },
     {
         "id": 88,
@@ -987,7 +1004,8 @@
         "description_long": "A mountain fortification above Sunpu in Suruga associated with the Imagawa; its construction is commonly attributed to the early 15th century.",
         "founded": "Early 15th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/shizuhatayama-castle.webp"
     },
     {
         "id": 91,
@@ -1174,7 +1192,8 @@
         "description_long": "A castle near Iida associated with the Suzuoka Ogasawara, a branch distinct from their Matsuo relatives.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 3,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/suzuoka-castle.jpg"
     },
     {
         "id": 108,

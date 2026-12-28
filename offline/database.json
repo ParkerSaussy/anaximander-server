@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-24T23:25:11.044Z",
+  "exportedAt": "2026-12-28T06:28:21.959Z",
   "tables": {
     "Context": [
       {
@@ -57163,6 +57163,34 @@
       {
         "layer_instance_id": "591e2dc6-7c24-4862-9b6f-aba2994814a0",
         "node_instance_id": "f61488e3-464d-4cfa-aea5-c9c76d915209"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "d346d763-ca9c-481b-ad38-9da277a6ff51"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "cd2ae2d7-53cd-4cfd-a694-03d831baca51"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "af344508-b8ff-4874-b74b-b8ad0caead5a"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "b4065274-b93f-4211-8d4b-65d050ac65f6"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "716cccb4-adfb-4746-a968-fe6df2d5d833"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "5a8b7470-a121-470a-8aae-3413538b9413"
+      },
+      {
+        "layer_instance_id": "fb505b2e-86aa-46d3-b280-1bf7bd5dea90",
+        "node_instance_id": "298b7674-32a6-4f8e-94a7-3bede621b035"
       }
     ],
     "LayerType": [
@@ -57260,10 +57288,10 @@
         "description_long": "Bitchū Matsuyama Castle stands on a mountain above the Takahashi River in western Japan. The medieval fortification occupied a commanding position in Bitchū Province and was associated with successive local warrior families.\n\nThe surviving keep belongs to a much later phase of construction than the medieval stronghold. Later castle holders included the Shō and Mimura, whose histories should not be treated as identical to the castle's earliest occupation.",
         "founded": "Medieval period",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/bitchu%CC%84-matsuyama-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-24T23:25:00.912Z",
+        "updatedAt": "2026-12-28T04:10:11.295Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57320,10 +57348,10 @@
         "description_long": "Nanao Castle was a large mountain fortification above Nanao Bay in Noto Province. Its position overlooked the bay and the surrounding routes on the Noto peninsula.\n\nThe castle was a stronghold of the Noto branch of the Hatakeyama. Its surviving ruins are protected as a Japanese national historic site, preserving traces of a mountain fortress rather than an intact medieval keep.",
         "founded": null,
         "size": 2,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/nanao-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-24T23:25:01.257Z",
+        "updatedAt": "2026-12-28T04:10:11.327Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57410,10 +57438,10 @@
         "description_long": "Gassantoda Castle was a mountain stronghold in eastern Izumo Province near present-day Yasugi. Its elevated position overlooked the surrounding valley and approaches to the coast.\n\nThe castle became the principal stronghold of the Amago, who had served as deputies to the Kyōgoku before establishing a more independent regional power. Its best-known history belongs to the conflicts of the 16th century.",
         "founded": null,
         "size": 2,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/gassantoda-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-24T23:25:01.740Z",
+        "updatedAt": "2026-12-28T04:10:11.359Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57500,10 +57528,10 @@
         "description_long": "Konosumiyama Castle was a mountain fortification in Tajima Province, on the Sea of Japan side of western Honshū. Its site formed part of the region's network of castles and routes.\n\nThe castle is associated with the Yamana family and their administration of Tajima. Its role belonged to a network of regional power rather than the family's residences in the capital.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/konosumiyama-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-24T23:25:02.245Z",
+        "updatedAt": "2026-12-28T04:10:11.390Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57515,10 +57543,10 @@
         "description_long": "Takeda Castle stands on a mountain in Tajima Province, commanding views across the surrounding valleys. It is associated with the regional authority of the Yamana, not the unrelated Takeda house of Kai.\n\nThe dramatic stone walls visible today belong to later rebuilding of the fortification. They should not be assumed to reproduce the appearance of the earlier medieval castle.",
         "founded": "15th century",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/takeda-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-24T23:25:02.328Z",
+        "updatedAt": "2026-12-28T04:10:11.418Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57665,10 +57693,10 @@
         "description_long": "Yuzuki Castle was a moated residence and fortification near the Dōgo hot springs in Iyo Province. It served as a regional center of the Kōno family, whose interests extended across the Inland Sea.\n\nThe site preserves evidence of a medieval warrior residence rather than a later high stone keep. Its remains are protected as a Japanese national historic site in present-day Matsuyama.",
         "founded": "14th century",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yuzuki-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-24T23:25:03.149Z",
+        "updatedAt": "2026-12-28T04:10:11.448Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57815,10 +57843,10 @@
         "description_long": "A mountain castle complex near Matsumoto in Shinano Province associated with the Ogasawara family.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/hayashi-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.476Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57830,10 +57858,10 @@
         "description_long": "A mountain castle in Echigo Province associated with the Nagao deputy governors and later Uesugi Kenshin.",
         "founded": null,
         "size": 2,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/katsugayama-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.504Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57890,10 +57918,10 @@
         "description_long": "A castle in Shimōsa Province and the seat of the Koga kubō, the eastern Kantō branch of the Ashikaga.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/koga-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.532Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57935,10 +57963,10 @@
         "description_long": "A castle in Musashi Province traditionally associated with Ōta Dōkan and his father Dōshin, retainers of the Ōgigayatsu Uesugi.",
         "founded": "1457 CE",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/kawagoe-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.561Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57950,10 +57978,10 @@
         "description_long": "A fortified site in Musashi Province rebuilt by Ōta Dōkan in the 15th century; its vast stone-walled form belongs to the later Tokugawa period.",
         "founded": "1457 CE",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/edo-castle.jpg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.588Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57965,10 +57993,10 @@
         "description_long": "A castle in western Sagami Province, held by the Ōmori before becoming the stronghold of the Later Hōjō.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/odawara-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.616Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -57995,10 +58023,10 @@
         "description_long": "A mountain castle in southern Mutsu Province associated with the Date family before their later relocations.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/ko%CC%84ri-nishiyama-castle.jpg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.644Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -58010,10 +58038,10 @@
         "description_long": "A castle site at Yanagawa in the Date district of Mutsu Province. Coordinates indicate the approximate Yanagawa area.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yanagawa-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.672Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -58280,10 +58308,10 @@
         "description_long": "The principal Mogami castle at Yamagata in Dewa, traditionally founded by Shiba Kaneyori in the 1350s. The extensive later castle layout should not be projected back unchanged.",
         "founded": "14th century",
         "size": 2,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yamagata-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.701Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -58295,10 +58323,10 @@
         "description_long": "A castle on Mount Maizuru at Tendō in Dewa, associated with the Tendō branch of the Mogami. Its origin is traditionally placed in the 14th century.",
         "founded": "14th century",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tendo-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.728Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -58445,10 +58473,10 @@
         "description_long": "A river-terrace fortification near the Kinugawa in Shimotsuke associated with the Haga family.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tobiyama-castle.jpeg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.756Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -58490,10 +58518,10 @@
         "description_long": "A mountain fortification above Sunpu in Suruga associated with the Imagawa; its construction is commonly attributed to the early 15th century.",
         "founded": "Early 15th century",
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/shizuhatayama-castle.webp",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.788Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -58745,10 +58773,10 @@
         "description_long": "A castle near Iida associated with the Suzuoka Ogasawara, a branch distinct from their Matsuo relatives.",
         "founded": null,
         "size": 1,
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/suzuoka-castle.jpg",
         "detail_url": null,
         "createdAt": "2026-12-21T19:42:43.328Z",
-        "updatedAt": "2026-12-21T19:42:43.328Z",
+        "updatedAt": "2026-12-28T04:10:11.816Z",
         "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd"
       },
       {
@@ -60250,6 +60278,111 @@
         "createdAt": "2026-12-22T09:36:57.804Z",
         "updatedAt": "2026-12-22T09:36:57.804Z",
         "node_type_id": "3c482d3e-1cd7-4f8f-96af-a7da2944de30"
+      },
+      {
+        "id": "dcd3f4a8-2c03-4116-b334-0218d10f4c6f",
+        "slug": "kamakura-sagami",
+        "name": "Kamakura",
+        "lat": 35.31972,
+        "long": 139.5525,
+        "description_long": "Kamakura, in Sagami Province, became the seat of Japan's first warrior government under Minamoto no Yoritomo at the end of the 12th century. Its temples, shrines, and warrior residences made it a major political and religious center of eastern Japan.\n\nAfter the fall of the Kamakura shogunate in 1333, the city remained important as a seat of Muromachi government in the Kantō. Its historic monuments survive within the modern city; the marker uses a modern city-center coordinate rather than the boundaries of the medieval town.",
+        "founded": null,
+        "size": 3,
+        "image_url": null,
+        "detail_url": "https://en.wikipedia.org/wiki/Kamakura",
+        "createdAt": "2026-12-28T06:28:10.824Z",
+        "updatedAt": "2026-12-28T06:28:10.824Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
+      },
+      {
+        "id": "30288aa6-ef28-4688-b588-93232dd30627",
+        "slug": "fuchu-echigo",
+        "name": "Fuchū (Echigo)",
+        "lat": 37.147861,
+        "long": 138.236083,
+        "description_long": "Fuchū was the provincial administrative center of Echigo, in the area of present-day Jōetsu. The name refers to the vicinity of the provincial government, rather than to a single castle or port.\n\nThe wider region included the coastal harbor of Naoetsu and the mountain fortress of Kasugayama, each represented separately on the map. The marker uses the modern Jōetsu city-center coordinate as an approximate regional reference, not a surveyed location of the medieval settlement.",
+        "founded": null,
+        "size": 2,
+        "image_url": null,
+        "detail_url": "https://en.wikipedia.org/wiki/J%C5%8Detsu,_Niigata",
+        "createdAt": "2026-12-28T06:28:11.011Z",
+        "updatedAt": "2026-12-28T06:28:11.011Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
+      },
+      {
+        "id": "c086dd7b-1ca7-4bb4-8ace-f6e868afa8d1",
+        "slug": "fuchu-musashi",
+        "name": "Fuchū (Musashi)",
+        "lat": 35.668944,
+        "long": 139.477639,
+        "description_long": "Fuchū developed around the ancient provincial government of Musashi, near the Tama River in what is now western Tokyo. Ōkunitama Shrine was an important religious institution associated with the province.\n\nThe area retained its importance as a settlement and road junction after the ancient provincial administration changed. The marker uses the modern Fuchū city-center coordinate and does not define the extent of the medieval town.",
+        "founded": null,
+        "size": 2,
+        "image_url": null,
+        "detail_url": "https://en.wikipedia.org/wiki/Fuch%C5%AB,_Tokyo",
+        "createdAt": "2026-12-28T06:28:11.193Z",
+        "updatedAt": "2026-12-28T06:28:11.193Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
+      },
+      {
+        "id": "91db813c-057d-43be-a5c1-ab932ae5f44c",
+        "slug": "kawagoe-musashi",
+        "name": "Kawagoe",
+        "lat": 35.925139,
+        "long": 139.485778,
+        "description_long": "Kawagoe was a settlement in Musashi Province associated with local religious institutions and the nearby castle. Kawagoe Castle, traditionally dated to 1457, is represented separately from the town.\n\nThe town grew as a regional center and later benefited from connections with Edo, including river transport. The marker indicates the modern city center, not a surveyed boundary of the 15th-century settlement.",
+        "founded": null,
+        "size": 2,
+        "image_url": null,
+        "detail_url": "https://en.wikipedia.org/wiki/Kawagoe",
+        "createdAt": "2026-12-28T06:28:11.365Z",
+        "updatedAt": "2026-12-28T06:28:11.365Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
+      },
+      {
+        "id": "927b41ec-a931-4b13-b85b-cff52bdd83de",
+        "slug": "shinagawa-musashi",
+        "name": "Shinagawa",
+        "lat": 35.619974,
+        "long": 139.742148,
+        "description_long": "Shinagawa was a harbor settlement on the western shore of Edo Bay in Musashi Province. Its position connected coastal shipping with overland routes through the Kantō.\n\nIn the Edo period it became the first official post station on the Tōkaidō from Edo; that later institution should not be assumed to have existed in the same form in the 15th century. The marker uses the later post-station area as an approximate reference for the historic district.",
+        "founded": null,
+        "size": 2,
+        "image_url": null,
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF",
+        "createdAt": "2026-12-28T06:28:11.540Z",
+        "updatedAt": "2026-12-28T06:28:11.540Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
+      },
+      {
+        "id": "d20759d8-6dcd-4bfa-925d-5845f80d2ef7",
+        "slug": "odawara-sagami",
+        "name": "Odawara",
+        "lat": 35.255,
+        "long": 139.155,
+        "description_long": "Odawara lies in western Sagami near the routes across the Hakone mountains. Its settlement and nearby castle occupied an important position between the Kantō and the provinces to the west.\n\nThe town became a major center of the Later Hōjō and later a post town on the Tōkaidō. The marker uses an approximate modern town-center coordinate; Odawara Castle is represented separately.",
+        "founded": null,
+        "size": 2,
+        "image_url": null,
+        "detail_url": "https://en.wikipedia.org/wiki/Odawara",
+        "createdAt": "2026-12-28T06:28:11.709Z",
+        "updatedAt": "2026-12-28T06:28:11.709Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
+      },
+      {
+        "id": "78f04c99-18c3-4a9b-8858-4e553444e18a",
+        "slug": "mishima-izu",
+        "name": "Mishima",
+        "lat": 35.1185,
+        "long": 138.918556,
+        "description_long": "Mishima developed in northern Izu near Mishima Taisha, an important shrine with a long history of patronage by warrior families. Its location connected the peninsula with routes over Hakone and along the Tōkaidō corridor.\n\nThe town later served as a post station on the Edo-period Tōkaidō. The marker uses the modern city-center coordinate rather than an exact boundary of the earlier shrine settlement.",
+        "founded": null,
+        "size": 2,
+        "image_url": null,
+        "detail_url": "https://en.wikipedia.org/wiki/Mishima,_Shizuoka",
+        "createdAt": "2026-12-28T06:28:11.874Z",
+        "updatedAt": "2026-12-28T06:28:11.874Z",
+        "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac"
       }
     ],
     "NodeInstance": [
@@ -63158,6 +63291,94 @@
         "createdAt": "2026-12-22T06:58:08.574Z",
         "updatedAt": "2026-12-24T22:50:20.841Z",
         "node_id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35"
+      },
+      {
+        "id": "d346d763-ca9c-481b-ad38-9da277a6ff51",
+        "slug": "kamakura-sagami",
+        "name": "Kamakura",
+        "description_long": "Kamakura gave its name to the regional government in which the Uesugi served as Kantō kanrei. After Ashikaga Shigeuji had Uesugi Noritada killed in 1454, the resulting Kyōtoku conflict led Shigeuji to leave Kamakura for Koga. The Yamanouchi and Ōgigayatsu branches were named for Kamakura localities; their association with the city does not imply uncontested control throughout the conflict.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [],
+        "createdAt": "2026-12-28T06:28:10.860Z",
+        "updatedAt": "2026-12-28T06:28:10.860Z",
+        "node_id": "dcd3f4a8-2c03-4116-b334-0218d10f4c6f"
+      },
+      {
+        "id": "cd2ae2d7-53cd-4cfd-a694-03d831baca51",
+        "slug": "fuchu-echigo",
+        "name": "Fuchū (Echigo)",
+        "description_long": "In the period of the Ōnin War, the Echigo Uesugi held provincial authority and the Nagao acted as their deputies. Fuchū's association with that administration places it in the family's Echigo sphere, separate from the Kantō struggles of the Yamanouchi and Ōgigayatsu branches. The nearby port of Naoetsu should not be treated as identical to Fuchū.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [
+          "Fuchu (Echigo)"
+        ],
+        "createdAt": "2026-12-28T06:28:11.037Z",
+        "updatedAt": "2026-12-28T06:28:11.037Z",
+        "node_id": "30288aa6-ef28-4688-b588-93232dd30627"
+      },
+      {
+        "id": "af344508-b8ff-4874-b74b-b8ad0caead5a",
+        "slug": "fuchu-musashi",
+        "name": "Fuchū (Musashi)",
+        "description_long": "The former Musashi provincial center lay in the central Kantō, where Uesugi houses and their allies contested power with the Koga kubō during the Kyōtoku conflict. Its position near routes across Musashi makes it relevant to that wider struggle, but a specific Uesugi military headquarters or continuous control of the town in 1467 is not established here.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [
+          "Fuchu (Musashi)"
+        ],
+        "createdAt": "2026-12-28T06:28:11.221Z",
+        "updatedAt": "2026-12-28T06:28:11.221Z",
+        "node_id": "c086dd7b-1ca7-4bb4-8ace-f6e868afa8d1"
+      },
+      {
+        "id": "b4065274-b93f-4211-8d4b-65d050ac65f6",
+        "slug": "kawagoe-musashi",
+        "name": "Kawagoe",
+        "description_long": "The Ōta, retainers of the Ōgigayatsu Uesugi, were associated with nearby Kawagoe Castle during the conflicts of the 15th-century Kantō. The castle gave the family a foothold in Musashi, but the scale of a surrounding castle town in 1467 is uncertain; its later commercial growth should not be projected back unchanged.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [],
+        "createdAt": "2026-12-28T06:28:11.396Z",
+        "updatedAt": "2026-12-28T06:28:11.396Z",
+        "node_id": "91db813c-057d-43be-a5c1-ab932ae5f44c"
+      },
+      {
+        "id": "716cccb4-adfb-4746-a968-fe6df2d5d833",
+        "slug": "shinagawa-musashi",
+        "name": "Shinagawa",
+        "description_long": "Shinagawa's harbor lay south of Edo, where Ōta Dōkan, a retainer of the Ōgigayatsu Uesugi, is associated with the 15th-century castle. The port provides maritime context for that regional network during the Kyōtoku conflict; its precise administration and relative commercial rank in 1467 are not established here.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [],
+        "createdAt": "2026-12-28T06:28:11.570Z",
+        "updatedAt": "2026-12-28T06:28:11.570Z",
+        "node_id": "927b41ec-a931-4b13-b85b-cff52bdd83de"
+      },
+      {
+        "id": "5a8b7470-a121-470a-8aae-3413538b9413",
+        "slug": "odawara-sagami",
+        "name": "Odawara",
+        "description_long": "In the 15th century Odawara was associated with the Ōmori, whose castle lay in western Sagami before the rise of the Later Hōjō. The town's connection to the Uesugi layer reflects the Ōmori's wider regional ties during the Kyōtoku conflict, not a claim that the Uesugi directly administered every part of the settlement in 1467.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [],
+        "createdAt": "2026-12-28T06:28:11.738Z",
+        "updatedAt": "2026-12-28T06:28:11.738Z",
+        "node_id": "d20759d8-6dcd-4bfa-925d-5845f80d2ef7"
+      },
+      {
+        "id": "298b7674-32a6-4f8e-94a7-3bede621b035",
+        "slug": "mishima-izu",
+        "name": "Mishima",
+        "description_long": "Mishima lay near Horigoe, where the shogunate-backed Ashikaga Masatomo established a rival eastern seat after Shigeuji withdrew to Koga. That proximity connects the town to the Uesugi's wider political struggle in the 1467 view, although direct Yamanouchi control of Mishima at that date is not established here.",
+        "image_url": null,
+        "detail_url": null,
+        "alternate_spellings": [],
+        "createdAt": "2026-12-28T06:28:11.904Z",
+        "updatedAt": "2026-12-28T06:28:11.904Z",
+        "node_id": "78f04c99-18c3-4a9b-8858-4e553444e18a"
       }
     ],
     "NodeType": [
@@ -63297,12 +63518,12 @@
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-24T23:25:11.044Z"
+      "snapshot_exported_at": "2026-12-28T06:28:21.959Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-24T23:25:11.044Z",
+      "snapshot_exported_at": "2026-12-28T06:28:21.959Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -114606,7 +114827,14 @@
             "517b195a-06c3-4472-90d9-9fa917731d2c",
             "50a6b2f5-3649-4790-bc36-e7619a6ccbb9",
             "ab6115c3-2e85-4059-ab96-3374800f8886",
-            "c2c283e3-d121-40ff-b72a-ada7e81ba38a"
+            "c2c283e3-d121-40ff-b72a-ada7e81ba38a",
+            "d346d763-ca9c-481b-ad38-9da277a6ff51",
+            "cd2ae2d7-53cd-4cfd-a694-03d831baca51",
+            "af344508-b8ff-4874-b74b-b8ad0caead5a",
+            "b4065274-b93f-4211-8d4b-65d050ac65f6",
+            "716cccb4-adfb-4746-a968-fe6df2d5d833",
+            "5a8b7470-a121-470a-8aae-3413538b9413",
+            "298b7674-32a6-4f8e-94a7-3bede621b035"
           ]
         },
         {
@@ -120230,10 +120458,10 @@
             "description_long": "A castle in Shimōsa Province and the seat of the Koga kubō, the eastern Kantō branch of the Ashikaga.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/koga-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.532Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -120966,10 +121194,10 @@
             "description_long": "A mountain castle in southern Mutsu Province associated with the Date family before their later relocations.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/ko%CC%84ri-nishiyama-castle.jpg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.644Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -121002,10 +121230,10 @@
             "description_long": "A castle site at Yanagawa in the Date district of Mutsu Province. Coordinates indicate the approximate Yanagawa area.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yanagawa-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.672Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -121265,10 +121493,10 @@
             "description_long": "Nanao Castle was a large mountain fortification above Nanao Bay in Noto Province. Its position overlooked the bay and the surrounding routes on the Noto peninsula.\n\nThe castle was a stronghold of the Noto branch of the Hatakeyama. Its surviving ruins are protected as a Japanese national historic site, preserving traces of a mountain fortress rather than an intact medieval keep.",
             "founded": null,
             "size": 2,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/nanao-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-24T23:25:01.257Z",
+            "updatedAt": "2026-12-28T04:10:11.327Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -121532,10 +121760,10 @@
             "description_long": "Bitchū Matsuyama Castle stands on a mountain above the Takahashi River in western Japan. The medieval fortification occupied a commanding position in Bitchū Province and was associated with successive local warrior families.\n\nThe surviving keep belongs to a much later phase of construction than the medieval stronghold. Later castle holders included the Shō and Mimura, whose histories should not be treated as identical to the castle's earliest occupation.",
             "founded": "Medieval period",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/bitchu%CC%84-matsuyama-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-24T23:25:00.912Z",
+            "updatedAt": "2026-12-28T04:10:11.295Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -121646,10 +121874,10 @@
             "description_long": "A mountain fortification above Sunpu in Suruga associated with the Imagawa; its construction is commonly attributed to the early 15th century.",
             "founded": "Early 15th century",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/shizuhatayama-castle.webp",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.788Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -122297,10 +122525,10 @@
             "description_long": "Yuzuki Castle was a moated residence and fortification near the Dōgo hot springs in Iyo Province. It served as a regional center of the Kōno family, whose interests extended across the Inland Sea.\n\nThe site preserves evidence of a medieval warrior residence rather than a later high stone keep. Its remains are protected as a Japanese national historic site in present-day Matsuyama.",
             "founded": "14th century",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yuzuki-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-24T23:25:03.149Z",
+            "updatedAt": "2026-12-28T04:10:11.448Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -122452,10 +122680,10 @@
             "description_long": "Gassantoda Castle was a mountain stronghold in eastern Izumo Province near present-day Yasugi. Its elevated position overlooked the surrounding valley and approaches to the coast.\n\nThe castle became the principal stronghold of the Amago, who had served as deputies to the Kyōgoku before establishing a more independent regional power. Its best-known history belongs to the conflicts of the 16th century.",
             "founded": null,
             "size": 2,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/gassantoda-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-24T23:25:01.740Z",
+            "updatedAt": "2026-12-28T04:10:11.359Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -122721,10 +122949,10 @@
             "description_long": "The principal Mogami castle at Yamagata in Dewa, traditionally founded by Shiba Kaneyori in the 1350s. The extensive later castle layout should not be projected back unchanged.",
             "founded": "14th century",
             "size": 2,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yamagata-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.701Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -122760,10 +122988,10 @@
             "description_long": "A castle on Mount Maizuru at Tendō in Dewa, associated with the Tendō branch of the Mogami. Its origin is traditionally placed in the 14th century.",
             "founded": "14th century",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tendo-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.728Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -123220,10 +123448,10 @@
             "description_long": "A mountain castle complex near Matsumoto in Shinano Province associated with the Ogasawara family.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/hayashi-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.476Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -123335,10 +123563,10 @@
             "description_long": "A castle near Iida associated with the Suzuoka Ogasawara, a branch distinct from their Matsuo relatives.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/suzuoka-castle.jpg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.816Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125204,10 +125432,10 @@
             "description_long": "A mountain castle in Echigo Province associated with the Nagao deputy governors and later Uesugi Kenshin.",
             "founded": null,
             "size": 2,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/katsugayama-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.504Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125312,10 +125540,10 @@
             "description_long": "A castle in Musashi Province traditionally associated with Ōta Dōkan and his father Dōshin, retainers of the Ōgigayatsu Uesugi.",
             "founded": "1457 CE",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/kawagoe-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.561Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125348,10 +125576,10 @@
             "description_long": "A fortified site in Musashi Province rebuilt by Ōta Dōkan in the 15th century; its vast stone-walled form belongs to the later Tokugawa period.",
             "founded": "1457 CE",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/edo-castle.jpg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.588Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125384,10 +125612,10 @@
             "description_long": "A castle in western Sagami Province, held by the Ōmori before becoming the stronghold of the Later Hōjō.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/odawara-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.616Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125460,10 +125688,10 @@
             "description_long": "A river-terrace fortification near the Kinugawa in Shimotsuke associated with the Haga family.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tobiyama-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-21T19:42:43.328Z",
+            "updatedAt": "2026-12-28T04:10:11.756Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125613,10 +125841,10 @@
             "description_long": "Konosumiyama Castle was a mountain fortification in Tajima Province, on the Sea of Japan side of western Honshū. Its site formed part of the region's network of castles and routes.\n\nThe castle is associated with the Yamana family and their administration of Tajima. Its role belonged to a network of regional power rather than the family's residences in the capital.",
             "founded": null,
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/konosumiyama-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-24T23:25:02.245Z",
+            "updatedAt": "2026-12-28T04:10:11.390Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -125649,10 +125877,10 @@
             "description_long": "Takeda Castle stands on a mountain in Tajima Province, commanding views across the surrounding valleys. It is associated with the regional authority of the Yamana, not the unrelated Takeda house of Kai.\n\nThe dramatic stone walls visible today belong to later rebuilding of the fortification. They should not be assumed to reproduce the appearance of the earlier medieval castle.",
             "founded": "15th century",
             "size": 1,
-            "image_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/takeda-castle.jpeg",
             "detail_url": null,
             "createdAt": "2026-12-21T19:42:43.328Z",
-            "updatedAt": "2026-12-24T23:25:02.328Z",
+            "updatedAt": "2026-12-28T04:10:11.418Z",
             "node_type_id": "efe70105-49cf-4987-8655-75d37c00b0bd",
             "node_type": {
               "id": "efe70105-49cf-4987-8655-75d37c00b0bd",
@@ -126153,6 +126381,262 @@
             "detail_url": "https://ja.wikipedia.org/wiki/%E8%AA%95%E7%94%9F%E5%AF%BA%20(%E9%B4%A8%E5%B7%9D%E5%B8%82)",
             "createdAt": "2026-12-22T08:39:08.448Z",
             "updatedAt": "2026-12-22T08:39:08.448Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "d346d763-ca9c-481b-ad38-9da277a6ff51",
+          "slug": "kamakura-sagami",
+          "name": "Kamakura",
+          "description_long": "Kamakura gave its name to the regional government in which the Uesugi served as Kantō kanrei. After Ashikaga Shigeuji had Uesugi Noritada killed in 1454, the resulting Kyōtoku conflict led Shigeuji to leave Kamakura for Koga. The Yamanouchi and Ōgigayatsu branches were named for Kamakura localities; their association with the city does not imply uncontested control throughout the conflict.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [],
+          "createdAt": "2026-12-28T06:28:10.860Z",
+          "updatedAt": "2026-12-28T06:28:10.860Z",
+          "node_id": "dcd3f4a8-2c03-4116-b334-0218d10f4c6f",
+          "node": {
+            "id": "dcd3f4a8-2c03-4116-b334-0218d10f4c6f",
+            "slug": "kamakura-sagami",
+            "name": "Kamakura",
+            "lat": 35.31972,
+            "long": 139.5525,
+            "description_long": "Kamakura, in Sagami Province, became the seat of Japan's first warrior government under Minamoto no Yoritomo at the end of the 12th century. Its temples, shrines, and warrior residences made it a major political and religious center of eastern Japan.\n\nAfter the fall of the Kamakura shogunate in 1333, the city remained important as a seat of Muromachi government in the Kantō. Its historic monuments survive within the modern city; the marker uses a modern city-center coordinate rather than the boundaries of the medieval town.",
+            "founded": null,
+            "size": 3,
+            "image_url": null,
+            "detail_url": "https://en.wikipedia.org/wiki/Kamakura",
+            "createdAt": "2026-12-28T06:28:10.824Z",
+            "updatedAt": "2026-12-28T06:28:10.824Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "cd2ae2d7-53cd-4cfd-a694-03d831baca51",
+          "slug": "fuchu-echigo",
+          "name": "Fuchū (Echigo)",
+          "description_long": "In the period of the Ōnin War, the Echigo Uesugi held provincial authority and the Nagao acted as their deputies. Fuchū's association with that administration places it in the family's Echigo sphere, separate from the Kantō struggles of the Yamanouchi and Ōgigayatsu branches. The nearby port of Naoetsu should not be treated as identical to Fuchū.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [
+            "Fuchu (Echigo)"
+          ],
+          "createdAt": "2026-12-28T06:28:11.037Z",
+          "updatedAt": "2026-12-28T06:28:11.037Z",
+          "node_id": "30288aa6-ef28-4688-b588-93232dd30627",
+          "node": {
+            "id": "30288aa6-ef28-4688-b588-93232dd30627",
+            "slug": "fuchu-echigo",
+            "name": "Fuchū (Echigo)",
+            "lat": 37.147861,
+            "long": 138.236083,
+            "description_long": "Fuchū was the provincial administrative center of Echigo, in the area of present-day Jōetsu. The name refers to the vicinity of the provincial government, rather than to a single castle or port.\n\nThe wider region included the coastal harbor of Naoetsu and the mountain fortress of Kasugayama, each represented separately on the map. The marker uses the modern Jōetsu city-center coordinate as an approximate regional reference, not a surveyed location of the medieval settlement.",
+            "founded": null,
+            "size": 2,
+            "image_url": null,
+            "detail_url": "https://en.wikipedia.org/wiki/J%C5%8Detsu,_Niigata",
+            "createdAt": "2026-12-28T06:28:11.011Z",
+            "updatedAt": "2026-12-28T06:28:11.011Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "af344508-b8ff-4874-b74b-b8ad0caead5a",
+          "slug": "fuchu-musashi",
+          "name": "Fuchū (Musashi)",
+          "description_long": "The former Musashi provincial center lay in the central Kantō, where Uesugi houses and their allies contested power with the Koga kubō during the Kyōtoku conflict. Its position near routes across Musashi makes it relevant to that wider struggle, but a specific Uesugi military headquarters or continuous control of the town in 1467 is not established here.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [
+            "Fuchu (Musashi)"
+          ],
+          "createdAt": "2026-12-28T06:28:11.221Z",
+          "updatedAt": "2026-12-28T06:28:11.221Z",
+          "node_id": "c086dd7b-1ca7-4bb4-8ace-f6e868afa8d1",
+          "node": {
+            "id": "c086dd7b-1ca7-4bb4-8ace-f6e868afa8d1",
+            "slug": "fuchu-musashi",
+            "name": "Fuchū (Musashi)",
+            "lat": 35.668944,
+            "long": 139.477639,
+            "description_long": "Fuchū developed around the ancient provincial government of Musashi, near the Tama River in what is now western Tokyo. Ōkunitama Shrine was an important religious institution associated with the province.\n\nThe area retained its importance as a settlement and road junction after the ancient provincial administration changed. The marker uses the modern Fuchū city-center coordinate and does not define the extent of the medieval town.",
+            "founded": null,
+            "size": 2,
+            "image_url": null,
+            "detail_url": "https://en.wikipedia.org/wiki/Fuch%C5%AB,_Tokyo",
+            "createdAt": "2026-12-28T06:28:11.193Z",
+            "updatedAt": "2026-12-28T06:28:11.193Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "b4065274-b93f-4211-8d4b-65d050ac65f6",
+          "slug": "kawagoe-musashi",
+          "name": "Kawagoe",
+          "description_long": "The Ōta, retainers of the Ōgigayatsu Uesugi, were associated with nearby Kawagoe Castle during the conflicts of the 15th-century Kantō. The castle gave the family a foothold in Musashi, but the scale of a surrounding castle town in 1467 is uncertain; its later commercial growth should not be projected back unchanged.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [],
+          "createdAt": "2026-12-28T06:28:11.396Z",
+          "updatedAt": "2026-12-28T06:28:11.396Z",
+          "node_id": "91db813c-057d-43be-a5c1-ab932ae5f44c",
+          "node": {
+            "id": "91db813c-057d-43be-a5c1-ab932ae5f44c",
+            "slug": "kawagoe-musashi",
+            "name": "Kawagoe",
+            "lat": 35.925139,
+            "long": 139.485778,
+            "description_long": "Kawagoe was a settlement in Musashi Province associated with local religious institutions and the nearby castle. Kawagoe Castle, traditionally dated to 1457, is represented separately from the town.\n\nThe town grew as a regional center and later benefited from connections with Edo, including river transport. The marker indicates the modern city center, not a surveyed boundary of the 15th-century settlement.",
+            "founded": null,
+            "size": 2,
+            "image_url": null,
+            "detail_url": "https://en.wikipedia.org/wiki/Kawagoe",
+            "createdAt": "2026-12-28T06:28:11.365Z",
+            "updatedAt": "2026-12-28T06:28:11.365Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "716cccb4-adfb-4746-a968-fe6df2d5d833",
+          "slug": "shinagawa-musashi",
+          "name": "Shinagawa",
+          "description_long": "Shinagawa's harbor lay south of Edo, where Ōta Dōkan, a retainer of the Ōgigayatsu Uesugi, is associated with the 15th-century castle. The port provides maritime context for that regional network during the Kyōtoku conflict; its precise administration and relative commercial rank in 1467 are not established here.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [],
+          "createdAt": "2026-12-28T06:28:11.570Z",
+          "updatedAt": "2026-12-28T06:28:11.570Z",
+          "node_id": "927b41ec-a931-4b13-b85b-cff52bdd83de",
+          "node": {
+            "id": "927b41ec-a931-4b13-b85b-cff52bdd83de",
+            "slug": "shinagawa-musashi",
+            "name": "Shinagawa",
+            "lat": 35.619974,
+            "long": 139.742148,
+            "description_long": "Shinagawa was a harbor settlement on the western shore of Edo Bay in Musashi Province. Its position connected coastal shipping with overland routes through the Kantō.\n\nIn the Edo period it became the first official post station on the Tōkaidō from Edo; that later institution should not be assumed to have existed in the same form in the 15th century. The marker uses the later post-station area as an approximate reference for the historic district.",
+            "founded": null,
+            "size": 2,
+            "image_url": null,
+            "detail_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF",
+            "createdAt": "2026-12-28T06:28:11.540Z",
+            "updatedAt": "2026-12-28T06:28:11.540Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "5a8b7470-a121-470a-8aae-3413538b9413",
+          "slug": "odawara-sagami",
+          "name": "Odawara",
+          "description_long": "In the 15th century Odawara was associated with the Ōmori, whose castle lay in western Sagami before the rise of the Later Hōjō. The town's connection to the Uesugi layer reflects the Ōmori's wider regional ties during the Kyōtoku conflict, not a claim that the Uesugi directly administered every part of the settlement in 1467.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [],
+          "createdAt": "2026-12-28T06:28:11.738Z",
+          "updatedAt": "2026-12-28T06:28:11.738Z",
+          "node_id": "d20759d8-6dcd-4bfa-925d-5845f80d2ef7",
+          "node": {
+            "id": "d20759d8-6dcd-4bfa-925d-5845f80d2ef7",
+            "slug": "odawara-sagami",
+            "name": "Odawara",
+            "lat": 35.255,
+            "long": 139.155,
+            "description_long": "Odawara lies in western Sagami near the routes across the Hakone mountains. Its settlement and nearby castle occupied an important position between the Kantō and the provinces to the west.\n\nThe town became a major center of the Later Hōjō and later a post town on the Tōkaidō. The marker uses an approximate modern town-center coordinate; Odawara Castle is represented separately.",
+            "founded": null,
+            "size": 2,
+            "image_url": null,
+            "detail_url": "https://en.wikipedia.org/wiki/Odawara",
+            "createdAt": "2026-12-28T06:28:11.709Z",
+            "updatedAt": "2026-12-28T06:28:11.709Z",
+            "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+            "node_type": {
+              "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
+              "slug": "town-city-settlement",
+              "name": "Town/City/Settlement",
+              "description": "A populated area such as a town, city, or settlement.",
+              "icon_name": "building-2",
+              "createdAt": "2026-12-21T19:42:43.246Z",
+              "updatedAt": "2026-12-21T19:42:43.246Z"
+            }
+          }
+        },
+        {
+          "id": "298b7674-32a6-4f8e-94a7-3bede621b035",
+          "slug": "mishima-izu",
+          "name": "Mishima",
+          "description_long": "Mishima lay near Horigoe, where the shogunate-backed Ashikaga Masatomo established a rival eastern seat after Shigeuji withdrew to Koga. That proximity connects the town to the Uesugi's wider political struggle in the 1467 view, although direct Yamanouchi control of Mishima at that date is not established here.",
+          "image_url": null,
+          "detail_url": null,
+          "alternate_spellings": [],
+          "createdAt": "2026-12-28T06:28:11.904Z",
+          "updatedAt": "2026-12-28T06:28:11.904Z",
+          "node_id": "78f04c99-18c3-4a9b-8858-4e553444e18a",
+          "node": {
+            "id": "78f04c99-18c3-4a9b-8858-4e553444e18a",
+            "slug": "mishima-izu",
+            "name": "Mishima",
+            "lat": 35.1185,
+            "long": 138.918556,
+            "description_long": "Mishima developed in northern Izu near Mishima Taisha, an important shrine with a long history of patronage by warrior families. Its location connected the peninsula with routes over Hakone and along the Tōkaidō corridor.\n\nThe town later served as a post station on the Edo-period Tōkaidō. The marker uses the modern city-center coordinate rather than an exact boundary of the earlier shrine settlement.",
+            "founded": null,
+            "size": 2,
+            "image_url": null,
+            "detail_url": "https://en.wikipedia.org/wiki/Mishima,_Shizuoka",
+            "createdAt": "2026-12-28T06:28:11.874Z",
+            "updatedAt": "2026-12-28T06:28:11.874Z",
             "node_type_id": "974bc956-72a3-43a6-a656-0ee895bd75ac",
             "node_type": {
               "id": "974bc956-72a3-43a6-a656-0ee895bd75ac",

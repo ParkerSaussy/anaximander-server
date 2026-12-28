@@ -1840,7 +1840,7 @@
         "alternate_spellings": [
             "Yanagawa (Mutsu)"
         ],
-        "description_long": "A settlement in the Date district of Mutsu, distinct from Yanagawa Castle. Coordinates use the modern Yanagawa station area as a town proxy.\n\nThe Date family took its name from the surrounding district of southern Mutsu and maintained a seat at Yanagawa."
+        "description_long": "Yanagawa lay in the Date family's home district and was associated with a Date seat at the nearby castle. In the 1467 view it represents the family's established position in southern Mutsu, rather than a direct role in the Ōnin War in Kyōto. The precise scale of the surrounding castle town and its river trade at that date are uncertain."
     },
     {
         "id": 183,
@@ -1851,7 +1851,7 @@
             "Suginome",
             "Fukushima (Mutsu)"
         ],
-        "description_long": "The Fukushima basin settlement area formerly associated with the name Suginome. Coordinates mark the modern city center, not a verified medieval street plan.\n\nSuginome was an earlier name associated with the Fukushima area, on routes through the basin of the Abukuma River. Its local political history changed over time."
+        "description_long": "Suginome lay in the Fukushima basin south of the Date family's ancestral district. It is included in this view for its regional proximity and routes along the Abukuma, but the settlement's precise political status and the Date family's control of it in 1467 require further verification."
     },
     {
         "id": 184,
@@ -1861,7 +1861,7 @@
         "alternate_spellings": [
             "Yonezawa (Dewa)"
         ],
-        "description_long": "A settlement in the Okitama basin associated with the Date in later history. Coordinates mark the modern city center; its 1467 political status requires verification.\n\nYonezawa later became an important Date stronghold, and Date Masamune was born there in 1567. The exact character of Date authority in 1467 requires care.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
+        "description_long": "Yonezawa became an important Date stronghold, and Date Masamune was born there in 1567. The extent and character of Date authority in the Okitama basin in 1467 require further verification; the family's later position should not be assumed unchanged for the outbreak of the Ōnin War.\n\nThe marker lies outside the clan's mapped territory; the outline is approximate and does not by itself establish local rule."
     },
     {
         "id": 185,
@@ -2144,5 +2144,15 @@
         "slug": "mishima-izu",
         "alternate_spellings": [],
         "description_long": "Mishima lay near Horigoe, where the shogunate-backed Ashikaga Masatomo established a rival eastern seat after Shigeuji withdrew to Koga. That proximity connects the town to the Uesugi's wider political struggle in the 1467 view, although direct Yamanouchi control of Mishima at that date is not established here."
+    },
+    {
+        "id": 213,
+        "node_id": 213,
+        "name": "Kōri",
+        "slug": "kori-mutsu",
+        "alternate_spellings": [
+            "Koori"
+        ],
+        "description_long": "Kōri lay in the Date family's home district and near a route through northern Mutsu. The nearby Kōri-Nishiyama Castle became a Date center in the 16th century, but its later importance and the extent to which local silver mining funded the family do not establish conditions in the 1467 view."
     }
 ]

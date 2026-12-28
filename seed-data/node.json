@@ -2065,9 +2065,9 @@
         "slug": "yanagawa-mutsu",
         "lat": 37.84593889,
         "long": 140.60304167,
-        "description_long": "A settlement in the Date district of Mutsu, distinct from Yanagawa Castle. Coordinates use the modern Yanagawa station area as a town proxy.",
+        "description_long": "Yanagawa was a settlement in the Date district of southern Mutsu, near the Hirose and Abukuma rivers. The surrounding district gave its name to the Date family, whose history is closely associated with nearby Yanagawa Castle.\n\nThe settlement's religious and commercial life developed alongside the region's changing political centers. The marker uses the modern Yanagawa station area as an approximation; the castle is represented separately.",
         "founded": null,
-        "size": 1,
+        "size": 2,
         "node_type_id": 1,
         "detail_url": "https://ja.wikipedia.org/wiki/%E6%A2%81%E5%B7%9D%E9%A7%85%20(%E7%A6%8F%E5%B3%B6%E7%9C%8C)"
     },
@@ -2077,7 +2077,7 @@
         "slug": "fukushima-mutsu",
         "lat": 37.76081,
         "long": 140.47472,
-        "description_long": "The Fukushima basin settlement area formerly associated with the name Suginome. Coordinates mark the modern city center, not a verified medieval street plan.",
+        "description_long": "The area of modern Fukushima lies in a basin of southern Mutsu along the Abukuma River. The older name Suginome is associated with the settlement and its castle site before the name Fukushima came into use.\n\nThe basin connects routes through northeastern Japan, and the city later developed into an administrative and commercial center. The marker uses the modern city center, not a verified medieval street plan.",
         "founded": null,
         "size": 1,
         "node_type_id": 1,
@@ -2089,7 +2089,7 @@
         "slug": "yonezawa-dewa",
         "lat": 37.9222,
         "long": 140.1167,
-        "description_long": "A settlement in the Okitama basin associated with the Date in later history. Coordinates mark the modern city center; its 1467 political status requires verification.",
+        "description_long": "Yonezawa lies in the Okitama basin of southern Dewa, an agricultural region surrounded by mountains. The wider area was associated with the medieval Nagai and later the Date, who made Yonezawa an important castle center.\n\nThe Uesugi subsequently governed the Yonezawa domain during the Edo period. The marker uses the modern city center rather than a surveyed medieval town boundary; Yonezawa is distinct from the present-day city of Nagai farther north.",
         "founded": null,
         "size": 2,
         "node_type_id": 1,
@@ -2430,5 +2430,17 @@
         "size": 2,
         "node_type_id": 1,
         "detail_url": "https://en.wikipedia.org/wiki/Mishima,_Shizuoka"
+    },
+    {
+        "id": 213,
+        "name": "Kōri",
+        "slug": "kori-mutsu",
+        "lat": 37.84944,
+        "long": 140.51639,
+        "description_long": "Kōri lies in the northern Fukushima basin in the historic Date district of Mutsu, near the Abukuma River and routes toward northern Japan. Its position connected the basin with the corridor toward Shiroishi.\n\nThe area is associated with Kōri-Nishiyama Castle and later developed as a post town on the Ōshū road. The marker uses the modern town-center coordinate, not a surveyed medieval settlement; the castle is represented separately.",
+        "founded": null,
+        "size": 1,
+        "node_type_id": 1,
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E6%8A%98%E7%94%BA"
     }
 ]

@@ -122,6 +122,36 @@ test('data5 towns have separate histories and Uesugi view associations', () => {
     }
 });
 
+test('data5 Date towns reuse settlements and separate general and view histories', () => {
+    const date = layerInstances.find((layer) => layer.slug === 'date-clan');
+    const townType = types.find((type) => type.slug === 'town-city-settlement');
+    const slugs = ['yanagawa-mutsu', 'fukushima-mutsu', 'yonezawa-dewa', 'kori-mutsu'];
+
+    for (const slug of slugs) {
+        const node = nodes.find((item) => item.slug === slug);
+        const instance = instances.find((item) => item.node_id === node?.id);
+        assert.ok(node && instance, slug);
+        assert.equal(node.node_type_id, townType.id, slug);
+        assert.equal(instance.slug, slug);
+        assert.equal(node.description_long.split('\n\n').length, 2, slug);
+        assert.ok(instance.description_long.split('\n\n').length <= 2, slug);
+        assert.ok(!instance.description_long.includes(node.description_long.split('\n\n')[0]), slug);
+        assert.match(instance.description_long, /Date/, slug);
+        assert.deepEqual(
+            layerNodes.filter((link) => link.node_instance_id === instance.id)
+                .map((link) => link.layer_instance_id),
+            [date.id],
+            slug
+        );
+    }
+
+    assert.notEqual(nodes.find((node) => node.slug === 'kori-mutsu').id,
+        nodes.find((node) => node.slug === 'kori-nishiyama-castle').id);
+    assert.match(instances.find((instance) => instance.slug === 'yonezawa-dewa').description_long,
+        /outside the clan's mapped territory/);
+    assert.ok(!instances.find((instance) => instance.slug === 'yonezawa-dewa').alternate_spellings.includes('Nagai'));
+});
+
 test('site descriptions do not describe internal clan links', () => {
     for (const instance of instances) {
         assert.doesNotMatch(instance.description_long, /\b(?:the|their|an?) (?:\w+ )?link\b|\b1467 view is not filtered\b/i, instance.slug);
@@ -299,7 +329,6 @@ test('data3 settlements have separate nodes and the requested regional clan link
             assert.equal(node.founded, null, slug);
             assert.match(node.detail_url, /^https:\/\/(?:ja\.wikipedia\.org|www\.openstreetmap\.org)\//, slug);
             assert.doesNotMatch(`${node.description_long} ${instance.description_long}`, /\bdata\d*\.txt\b|the list's/i, slug);
-            assert.ok(instance.description_long.startsWith(`${node.description_long}\n\n`), slug);
             assert.deepEqual(
                 layerNodes.filter((link) => link.node_instance_id === instance.id)
                     .map((link) => link.layer_instance_id),

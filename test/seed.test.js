@@ -153,6 +153,22 @@ test('clan descriptions distinguish historical overviews from the 1467 view', ()
     }
 });
 
+test('node instances do not repeat their parent node descriptions', () => {
+    const nodes = new Map(require('../seed-data/node.json').map((node) => [node.id, node]));
+    const instances = require('../seed-data/node-instance.json');
+    const normalize = (text) => text.toLocaleLowerCase().replace(/\s+/g, ' ').trim();
+    for (const instance of instances) {
+        const node = nodes.get(instance.node_id);
+        assert.ok(node, instance.slug);
+        if (!node.description_long || !instance.description_long) continue;
+        const description = normalize(instance.description_long);
+        for (const sentence of node.description_long.split(/(?<=[.!?])\s+/)) {
+            const text = normalize(sentence);
+            if (text.length >= 45) assert.ok(!description.includes(text), instance.slug);
+        }
+    }
+});
+
 test('view descriptions provide substantial event context in three or four paragraphs', () => {
     const views = require('../seed-data/view.json');
     for (const view of views) {

@@ -245,6 +245,9 @@ source and license are unidentified; review their rights before redistribution.
 Node coordinates marked approximate identify an area rather than a surveyed
 site. Some nodes are later than 1467 or have uncertain dates; descriptions
 flag these cases, but the schema does not automatically filter nodes by date.
+Node descriptions provide general site history; node-instance descriptions add
+view or layer context without repeating it. An instance description can be null
+when no distinct contextual detail is available.
 The Sengoku context uses 1467–1615 as its scope, though historians use
 different endpoints. Its overview draws on
 [Britannica's Sengoku history](https://www.britannica.com/place/Japan/The-Onin-War-1467-77)

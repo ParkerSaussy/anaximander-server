@@ -249,6 +249,11 @@ The Sengoku context uses 1467–1615 as its scope, though historians use
 different endpoints. Its overview draws on
 [Britannica's Sengoku history](https://www.britannica.com/place/Japan/The-Onin-War-1467-77)
 and the [National Park Service's overview](https://www.nps.gov/gett/learn/historyculture/sengoku-jidai.htm).
+The Kaga Rebellion view covers the uprising beginning in 1487 and Masachika's
+defeat in 1488; its background and aftermath draw on the
+[Kaga Rebellion](https://en.wikipedia.org/wiki/Kaga_Rebellion) and
+[Togashi Masachika](https://en.wikipedia.org/wiki/Togashi_Masachika) histories.
+No historical layers or nodes have yet been assigned to that view.
 Palace residences are classified separately from settlements and fortifications.
 Node types can specify an `icon_name` from the installed
 [Lucide](https://lucide.dev/icons/) icon set; the seed data supplies one for

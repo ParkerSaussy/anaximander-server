@@ -219,6 +219,8 @@ The schema models `Node`, `NodeInstance`, `NodeType`, `Layer`, `LayerInstance`,
 geographic coordinates; layers and layer instances can store GeoJSON data in
 JSONB and an optional six-digit hex `color`. Seeded layer instances use their
 parent layer's color; the separate GeoJSON feature properties are unchanged.
+Layers and layer instances can also provide a `label_icon_url` distinct from
+`image_url`; Sengoku seeds use the no-background variants of the clan images.
 Views have optional `timeframe`, `convention`, and `index` fields.
 The `LayerInstance_NodeInstance` join table connects layer instances and node
 instances many-to-many; `View_NodeInstance` connects node instances directly to

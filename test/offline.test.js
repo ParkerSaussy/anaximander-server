@@ -37,6 +37,15 @@ test('offline endpoints serve every exported route without touching the live dat
     assert.deepEqual(typeof expected === 'string' ? await response.text() : await response.json(), expected, route);
   }
   const context = snapshot.responses['/api/contexts'].contexts[0];
+  const outbreak = context.views.find((view) => view.name === 'Ōnin War - Outbreak');
+  const outbreakRoute = `/api/contexts/${context.id}/views/${outbreak.id}/instances`;
+  const outbreakData = await (await fetch(`${base}${outbreakRoute}`)).json();
+  assert.ok(outbreakData.layer_instances.length);
+  for (const layer of outbreakData.layer_instances) {
+    assert.ok(layer.label_icon_url, layer.name);
+    assert.equal(layer.label_icon_url, layer.image_url.replace('/layers/', '/layers/no-background/'));
+    assert.equal(layer.layer.label_icon_url, layer.layer.image_url.replace('/layers/', '/layers/no-background/'));
+  }
   for (const [name, index] of [['Kaga Rebellion', 3], ['Meiō Incident', 4], ['Arrival of Firearms', 5]]) {
     const view = context.views.find((item) => item.name === name);
     assert.ok(view, name);

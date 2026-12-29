@@ -149,6 +149,7 @@ especially for the regional situations of 1467.
 | `color` | varchar(7) | No | Hex color in `#RRGGBB` format, validated by Sequelize. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
+| `label_icon_url` | varchar | No | URL of the layer's map-label icon. |
 | `detail_url` | varchar | No | Detail URL. |
 | `geojson` | jsonb | No | Intended for GeoJSON data; structure is not validated by the model. |
 | `layer_type_id` | uuid FK → `LayerType.id` | No | Layer classification. |
@@ -184,6 +185,7 @@ they do not imply participation in a battle where that is not established.
 | `color` | varchar(7) | No | Instance hex color in `#RRGGBB` format, validated by Sequelize. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
+| `label_icon_url` | varchar | No | Instance label-icon URL; clients can fall back to the base layer. |
 | `detail_url` | varchar | No | Detail URL. |
 | `geojson` | jsonb | No | GeoJSON data; structure is not validated by the model. |
 | `layer_id` | uuid FK → `Layer.id` | No | Base layer. |

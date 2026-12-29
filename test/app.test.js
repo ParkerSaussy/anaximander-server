@@ -180,11 +180,11 @@ test('view instances are scoped to a context and retain layer-node links', async
   const nodeB = { id: 'node-b', name: 'B', node_id: 'base-b', Node: null };
   const nodeC = { id: 'node-c', name: 'C', node_id: 'base-c', Node: { id: 'base-c', lat: 39, long: 138, size: 1, NodeType: null } };
   const nodeD = { id: 'node-d', name: 'D', node_id: 'base-d', Node: { id: 'base-d', lat: 40, long: 139, size: 1, NodeType: null } };
-  const baseLayer = { id: 'base-layer', geojson: { type: 'FeatureCollection', features: [] } };
+  const baseLayer = { id: 'base-layer', label_icon_url: 'https://example.com/base.svg', geojson: { type: 'FeatureCollection', features: [] } };
   let queries = [];
   let directNodes = [nodeA, nodeD];
   let layers = [
-    { id: 'layer-a', view_id: viewId, color: '#123456', Layer: baseLayer, NodeInstances: [nodeA, nodeB, nodeC] },
+    { id: 'layer-a', view_id: viewId, color: '#123456', label_icon_url: 'https://example.com/instance.svg', Layer: baseLayer, NodeInstances: [nodeA, nodeB, nodeC] },
     { id: 'layer-b', view_id: viewId, Layer: null, NodeInstances: [nodeA] },
     { id: 'layer-empty', view_id: viewId, Layer: null, NodeInstances: [] },
   ];
@@ -210,7 +210,7 @@ test('view instances are scoped to a context and retain layer-node links', async
   assert.equal(response.headers.get('access-control-allow-origin'), '*');
   assert.deepEqual(await response.json(), {
     layer_instances: [
-      { id: 'layer-a', view_id: viewId, color: '#123456', layer: baseLayer, node_instance_ids: ['node-a', 'node-b', 'node-c'] },
+      { id: 'layer-a', view_id: viewId, color: '#123456', label_icon_url: 'https://example.com/instance.svg', layer: baseLayer, node_instance_ids: ['node-a', 'node-b', 'node-c'] },
       { id: 'layer-b', view_id: viewId, layer: null, node_instance_ids: ['node-a'] },
       { id: 'layer-empty', view_id: viewId, layer: null, node_instance_ids: [] },
     ],

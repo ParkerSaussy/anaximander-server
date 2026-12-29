@@ -12,8 +12,8 @@ function fixture() {
         'view-type': [{ id: 1, slug: 'war', name: 'War' }],
         view: [{ id: 1, slug: 'view', name: 'View', view_type_id: 1, context_id: 1 }],
         'layer-type': [{ id: 1, slug: 'clan', name: 'Clan' }],
-        layer: [{ id: 1, slug: 'clan-a', name: 'Clan A', color: '#123456', description: 'A clan', layer_type_id: 1 }],
-        'layer-instance': [{ id: 1, slug: 'clan-a', name: 'Clan A', color: '#123456', layer_id: 1, view_id: 1, geojson: { type: 'FeatureCollection', features: [] } }],
+        layer: [{ id: 1, slug: 'clan-a', name: 'Clan A', color: '#123456', description: 'A clan', label_icon_url: 'https://example.com/base.svg', layer_type_id: 1 }],
+        'layer-instance': [{ id: 1, slug: 'clan-a', name: 'Clan A', color: '#123456', label_icon_url: 'https://example.com/instance.svg', layer_id: 1, view_id: 1, geojson: { type: 'FeatureCollection', features: [] } }],
         'node-type': [{ id: 1, slug: 'castle', name: 'Castle', icon_name: 'castle' }],
         node: [{ id: 1, slug: 'castle-a', name: 'Castle A', lat: 35, long: 135, size: 1, node_type_id: 1 }],
         'node-instance': [{ id: 1, slug: 'castle-a', name: 'Castle A', node_id: 1, alternate_spellings: ['Castle'] }],
@@ -27,7 +27,7 @@ function fakeDatabase() {
         'LayerInstance', 'NodeType', 'Node', 'NodeInstance'];
     const attributes = Object.fromEntries([
         'slug', 'name', 'context_type_id', 'center_lat', 'view_type_id', 'context_id',
-        'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson', 'color',
+        'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson', 'color', 'label_icon_url',
         'icon_name', 'lat', 'long', 'size', 'node_type_id', 'node_id', 'alternate_spellings',
     ].map((key) => [key, { type: { key: key === 'center_lat' ? 'FLOAT' : 'STRING' } }]));
     const models = {};
@@ -85,6 +85,8 @@ test('seeding maps references, preserves metadata and can be verified or repeate
     assert.equal(db.models.Layer.rows[0].description_long, 'A clan');
     assert.equal(db.models.Layer.rows[0].color, data.layer[0].color);
     assert.equal(db.models.LayerInstance.rows[0].color, data['layer-instance'][0].color);
+    assert.equal(db.models.Layer.rows[0].label_icon_url, data.layer[0].label_icon_url);
+    assert.equal(db.models.LayerInstance.rows[0].label_icon_url, data['layer-instance'][0].label_icon_url);
     assert.equal(db.models.Node.rows[0].node_type_id, db.models.NodeType.rows[0].id);
     assert.equal(db.models.View.rows[0].context_id, db.models.Context.rows[0].id);
     assert.deepEqual(db.models.LayerInstanceNodeInstance.rows[0], {
@@ -130,6 +132,24 @@ test('layer seeds have distinct hex colors inherited by their instances', () => 
     assert.equal(new Set(colors.values()).size, layers.length);
     for (const layer of layers) assert.match(layer.color, /^#[0-9a-f]{6}$/i, layer.slug);
     for (const instance of instances) assert.equal(instance.color, colors.get(instance.layer_id), instance.slug);
+});
+
+test('Sengoku layer seeds and instances use the no-background image variant for labels', () => {
+    const layers = require('../seed-data/layer.json');
+    const instances = require('../seed-data/layer-instance.json');
+    const views = require('../seed-data/view.json');
+    const sengokuViews = new Set(views.filter((view) => view.context_id === 1).map((view) => view.id));
+    const sengokuInstances = instances.filter((instance) => sengokuViews.has(instance.view_id));
+    const byId = new Map(layers.map((layer) => [layer.id, layer]));
+    assert.ok(sengokuInstances.length);
+    for (const instance of sengokuInstances) {
+        const layer = byId.get(instance.layer_id);
+        assert.ok(layer, instance.slug);
+        for (const record of [layer, instance]) {
+            assert.match(record.image_url, /^https:\/\/anaximander-images\.s3\.us-west-1\.amazonaws\.com\/layers\/[^/]+$/);
+            assert.equal(record.label_icon_url, record.image_url.replace('/layers/', '/layers/no-background/'), record.slug);
+        }
+    }
 });
 
 test('clan descriptions distinguish historical overviews from the 1467 view', () => {

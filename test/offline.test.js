@@ -37,13 +37,15 @@ test('offline endpoints serve every exported route without touching the live dat
     assert.deepEqual(typeof expected === 'string' ? await response.text() : await response.json(), expected, route);
   }
   const context = snapshot.responses['/api/contexts'].contexts[0];
-  const kaga = context.views.find((view) => view.name === 'Kaga Rebellion');
-  assert.ok(kaga);
-  assert.equal(kaga.index, 3);
-  const kagaRoute = `/api/contexts/${context.id}/views/${kaga.id}/instances`;
-  assert.deepEqual(await (await fetch(`${base}${kagaRoute}`)).json(), {
-    layer_instances: [], node_instances: [], direct_node_instance_ids: [],
-  });
+  for (const [name, index] of [['Kaga Rebellion', 3], ['Meiō Incident', 4], ['Arrival of Firearms', 5]]) {
+    const view = context.views.find((item) => item.name === name);
+    assert.ok(view, name);
+    assert.equal(view.index, index);
+    const viewRoute = `/api/contexts/${context.id}/views/${view.id}/instances`;
+    assert.deepEqual(await (await fetch(`${base}${viewRoute}`)).json(), {
+      layer_instances: [], node_instances: [], direct_node_instance_ids: [],
+    });
+  }
   const route = `/api/contexts/${context.id}/views/${context.views[0].id}/instances`;
   const uppercaseRoute = `/api/contexts/${context.id.toUpperCase()}/views/${context.views[0].id.toUpperCase()}/instances`;
   assert.deepEqual(await (await fetch(`${base}${uppercaseRoute}`)).json(), withDirectNode.responses[route]);

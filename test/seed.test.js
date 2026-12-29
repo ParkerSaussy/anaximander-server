@@ -162,18 +162,25 @@ test('view descriptions provide substantial event context in three or four parag
     }
 });
 
-test('Kaga Rebellion is ordered between the Ōnin War and Okehazama', () => {
+test('new Sengoku views are ordered chronologically and describe their events', () => {
     const views = require('../seed-data/view.json');
     const ordered = [...views].sort((a, b) => a.index - b.index);
-    assert.deepEqual(ordered.map((view) => view.index), [1, 2, 3, 4, 5, 6, 7]);
-    assert.deepEqual(ordered.slice(1, 4).map((view) => view.slug), [
-        'onin-war-aftermath', 'kaga-rebellion', 'battle-of-okehazama',
+    assert.deepEqual(ordered.map((view) => view.index), [1, 2, 3, 4, 5, 6, 7, 8, 9]);
+    assert.deepEqual(ordered.slice(1, 6).map((view) => view.slug), [
+        'onin-war-aftermath', 'kaga-rebellion', 'meio-incident',
+        'arrival-of-firearms', 'battle-of-okehazama',
     ]);
     const rebellion = ordered[2];
-    assert.equal(rebellion.context_id, ordered[1].context_id);
-    assert.equal(rebellion.view_type_id, ordered[1].view_type_id);
+    for (const view of ordered.slice(2, 5)) {
+        assert.equal(view.context_id, ordered[1].context_id);
+        assert.equal(view.view_type_id, ordered[1].view_type_id);
+    }
     assert.match(rebellion.timeframe, /1487.*1488/);
     assert.match(rebellion.description_long, /1488.*Takao Castle/);
+    assert.equal(ordered[3].timeframe, '1493 CE');
+    assert.match(ordered[3].description_long, /Hosokawa Masamoto/);
+    assert.equal(ordered[4].timeframe, '1543 CE');
+    assert.match(ordered[4].description_long, /Tanegashima Tokitaka/);
 });
 
 test('conflicts roll back earlier inserts instead of overwriting existing data', async () => {

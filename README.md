@@ -253,7 +253,13 @@ The Kaga Rebellion view covers the uprising beginning in 1487 and Masachika's
 defeat in 1488; its background and aftermath draw on the
 [Kaga Rebellion](https://en.wikipedia.org/wiki/Kaga_Rebellion) and
 [Togashi Masachika](https://en.wikipedia.org/wiki/Togashi_Masachika) histories.
-No historical layers or nodes have yet been assigned to that view.
+The Meiō Incident view draws on the [Meiō incident](https://en.wikipedia.org/wiki/Mei%C5%8D_coup)
+and [Ashikaga Yoshitane](https://en.wikipedia.org/wiki/Ashikaga_Yoshitane) histories.
+The Arrival of Firearms view draws on the [Tanegashima matchlock](https://en.wikipedia.org/wiki/Tanegashima_(gun))
+and [Tanegashima Tokitaka](https://en.wikipedia.org/wiki/Tanegashima_Tokitaka) histories;
+1543 marks the conventional arrival of European-style matchlocks, not the
+first knowledge of gunpowder in Japan.
+No historical layers or nodes have yet been assigned to these three views.
 Palace residences are classified separately from settlements and fortifications.
 Node types can specify an `icon_name` from the installed
 [Lucide](https://lucide.dev/icons/) icon set; the seed data supplies one for

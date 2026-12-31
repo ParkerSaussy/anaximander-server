@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-31T00:57:26.538Z",
+  "exportedAt": "2026-12-31T01:03:25.557Z",
   "tables": {
     "Context": [
       {
@@ -59594,10 +59594,10 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.823Z",
+        "updatedAt": "2026-12-31T01:03:21.927Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-02-22T12:00:00.000Z",
+        "endDate": "1467-02-23T12:00:00.000Z"
       },
       {
         "id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5",
@@ -59611,10 +59611,10 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.852Z",
+        "updatedAt": "2026-12-31T01:03:21.992Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-06-27T12:00:00.000Z",
+        "endDate": "1467-06-28T12:00:00.000Z"
       },
       {
         "id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306",
@@ -59628,10 +59628,10 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.878Z",
+        "updatedAt": "2026-12-31T01:03:22.055Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-10-16T12:00:00.000Z",
+        "endDate": "1467-10-29T12:00:00.000Z"
       },
       {
         "id": "75ef3874-fc51-4fc4-8947-56c0d8475e87",
@@ -59645,10 +59645,10 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.908Z",
+        "updatedAt": "2026-12-31T01:03:22.113Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-10-30T12:00:00.000Z",
+        "endDate": "1467-10-31T12:00:00.000Z"
       },
       {
         "id": "c713689e-c330-4fdf-9c76-973ba23ecb8f",
@@ -59662,9 +59662,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.936Z",
+        "updatedAt": "2026-12-31T01:03:22.173Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1468-04-23T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59679,9 +59679,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.962Z",
+        "updatedAt": "2026-12-31T01:03:22.229Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1468-09-17T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59696,9 +59696,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:06.988Z",
+        "updatedAt": "2026-12-31T01:03:22.292Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1468-09-17T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59713,9 +59713,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.016Z",
+        "updatedAt": "2026-12-31T01:03:22.349Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1468-12-21T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59730,9 +59730,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.042Z",
+        "updatedAt": "2026-12-31T01:03:22.418Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1469-04-12T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59747,9 +59747,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.067Z",
+        "updatedAt": "2026-12-31T01:03:22.486Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1469-06-02T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59764,9 +59764,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.094Z",
+        "updatedAt": "2026-12-31T01:03:22.561Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1470-08-30T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59781,9 +59781,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.120Z",
+        "updatedAt": "2026-12-31T01:03:22.619Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1470-07-28T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59798,9 +59798,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.155Z",
+        "updatedAt": "2026-12-31T01:03:22.686Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1477-11-14T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59815,9 +59815,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.182Z",
+        "updatedAt": "2026-12-31T01:03:22.748Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1477-11-14T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59832,9 +59832,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.208Z",
+        "updatedAt": "2026-12-31T01:03:22.806Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1477-11-18T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -59849,9 +59849,9 @@
         "image_url": null,
         "detail_url": null,
         "createdAt": "2026-12-22T06:58:08.466Z",
-        "updatedAt": "2026-12-22T09:00:07.233Z",
+        "updatedAt": "2026-12-31T01:03:22.885Z",
         "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
-        "startDate": null,
+        "startDate": "1471-01-01T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -63528,10 +63528,10 @@
           "Battle of Kami-Goryō Shrine"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:22.939Z",
         "node_id": "f6d748df-da13-4837-8684-e171a29043bf",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-02-22T12:00:00.000Z",
+        "endDate": "1467-02-23T12:00:00.000Z"
       },
       {
         "id": "f3e0cb71-0470-42b6-a59d-55a40a508d03",
@@ -63545,10 +63545,10 @@
           "Battle of Upper Kyōto"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:22.993Z",
         "node_id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-06-27T12:00:00.000Z",
+        "endDate": "1467-06-28T12:00:00.000Z"
       },
       {
         "id": "7dca498a-5826-466b-b2e8-b4ae131e1bf5",
@@ -63562,10 +63562,10 @@
           "Battle of Shōkokuji"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.105Z",
         "node_id": "75ef3874-fc51-4fc4-8947-56c0d8475e87",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-10-30T12:00:00.000Z",
+        "endDate": "1467-10-31T12:00:00.000Z"
       },
       {
         "id": "f826b29f-afba-42f3-85d3-ce8cf52c52bf",
@@ -63578,9 +63578,9 @@
           "Kizu campaign of 1470"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.571Z",
         "node_id": "7016b911-cb2d-445e-a1b7-477f1fcf9232",
-        "startDate": null,
+        "startDate": "1470-07-28T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -63595,9 +63595,9 @@
           "Dakeyama Castle campaign"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.635Z",
         "node_id": "086c3781-ba42-4058-a12d-e58790c1c7c8",
-        "startDate": null,
+        "startDate": "1477-11-14T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -63612,9 +63612,9 @@
           "Battle of Wakae-jō"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.691Z",
         "node_id": "6de40d64-feb4-46e5-9733-21075a34fff3",
-        "startDate": null,
+        "startDate": "1477-11-14T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -63628,9 +63628,9 @@
           "Kizu Castle campaign of 1477"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.748Z",
         "node_id": "bba6c186-dc25-4928-b144-8c2b14b3cb1d",
-        "startDate": null,
+        "startDate": "1477-11-18T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -63644,9 +63644,9 @@
           "Dakeyama Castle campaign of 1471"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.804Z",
         "node_id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35",
-        "startDate": null,
+        "startDate": "1471-01-01T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64031,10 +64031,10 @@
           "Fighting near Nanzen-ji"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.050Z",
         "node_id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306",
-        "startDate": null,
-        "endDate": null
+        "startDate": "1467-10-16T12:00:00.000Z",
+        "endDate": "1467-10-29T12:00:00.000Z"
       },
       {
         "id": "3bfdd254-7007-4758-92f2-67a3b26ebabf",
@@ -64375,9 +64375,9 @@
           "First Battle of Kannonji Castle"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.161Z",
         "node_id": "c713689e-c330-4fdf-9c76-973ba23ecb8f",
-        "startDate": null,
+        "startDate": "1468-04-23T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64392,9 +64392,9 @@
           "Capture of Funaokayama"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.217Z",
         "node_id": "4419a2fd-2698-447a-a9c3-39f4e9abc62e",
-        "startDate": null,
+        "startDate": "1468-09-17T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64409,9 +64409,9 @@
           "Horinji Bridge"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.290Z",
         "node_id": "1962c658-928b-42c5-99ed-6fcfea952cad",
-        "startDate": null,
+        "startDate": "1468-09-17T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64425,9 +64425,9 @@
           "Second Battle of Kannonji Castle"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.350Z",
         "node_id": "fcf82f30-db58-48f5-81b2-e4737f0e3ba5",
-        "startDate": null,
+        "startDate": "1468-12-21T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64442,9 +64442,9 @@
           "Daikō-ji"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.406Z",
         "node_id": "9e3361e4-c8f3-43d0-b988-7319a888b78f",
-        "startDate": null,
+        "startDate": "1469-04-12T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64459,9 +64459,9 @@
           "Battle of Nishi-no-oka"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.458Z",
         "node_id": "92b29015-084d-4790-931b-6b7a2eb6c0a3",
-        "startDate": null,
+        "startDate": "1469-06-02T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64475,9 +64475,9 @@
           "Siege of Wakae Castle"
         ],
         "createdAt": "2026-12-22T06:58:08.574Z",
-        "updatedAt": "2026-12-29T03:49:59.790Z",
+        "updatedAt": "2026-12-31T01:03:23.515Z",
         "node_id": "7a9c45a4-5f7b-45a1-9712-6cde1c21bf7d",
-        "startDate": null,
+        "startDate": "1470-08-30T12:00:00.000Z",
         "endDate": null
       },
       {
@@ -64892,12 +64892,12 @@
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-31T00:57:26.538Z"
+      "snapshot_exported_at": "2026-12-31T01:03:25.557Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-31T00:57:26.538Z",
+      "snapshot_exported_at": "2026-12-31T01:03:25.557Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -121990,7 +121990,7 @@
             "Battle of Upper Kyōto"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:22.993Z",
           "node_id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5",
           "node": {
             "id": "78b6dbbd-3c9f-4a43-a5fb-e24c14f239a5",
@@ -122004,7 +122004,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.852Z",
+            "updatedAt": "2026-12-31T01:03:21.992Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122015,11 +122015,11 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
-            "endDate": null
+            "startDate": "1467-06-27T12:00:00.000Z",
+            "endDate": "1467-06-28T12:00:00.000Z"
           },
-          "startDate": null,
-          "endDate": null
+          "startDate": "1467-06-27T12:00:00.000Z",
+          "endDate": "1467-06-28T12:00:00.000Z"
         },
         {
           "id": "7dca498a-5826-466b-b2e8-b4ae131e1bf5",
@@ -122033,7 +122033,7 @@
             "Battle of Shōkokuji"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.105Z",
           "node_id": "75ef3874-fc51-4fc4-8947-56c0d8475e87",
           "node": {
             "id": "75ef3874-fc51-4fc4-8947-56c0d8475e87",
@@ -122047,7 +122047,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.908Z",
+            "updatedAt": "2026-12-31T01:03:22.113Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122058,11 +122058,11 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
-            "endDate": null
+            "startDate": "1467-10-30T12:00:00.000Z",
+            "endDate": "1467-10-31T12:00:00.000Z"
           },
-          "startDate": null,
-          "endDate": null
+          "startDate": "1467-10-30T12:00:00.000Z",
+          "endDate": "1467-10-31T12:00:00.000Z"
         },
         {
           "id": "dbde40bb-e7b2-4c9d-8347-64d33dfeccf5",
@@ -122790,7 +122790,7 @@
             "Dakeyama Castle campaign"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.635Z",
           "node_id": "086c3781-ba42-4058-a12d-e58790c1c7c8",
           "node": {
             "id": "086c3781-ba42-4058-a12d-e58790c1c7c8",
@@ -122804,7 +122804,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.155Z",
+            "updatedAt": "2026-12-31T01:03:22.686Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122815,10 +122815,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1477-11-14T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1477-11-14T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -122832,7 +122832,7 @@
             "Kizu Castle campaign of 1477"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.748Z",
           "node_id": "bba6c186-dc25-4928-b144-8c2b14b3cb1d",
           "node": {
             "id": "bba6c186-dc25-4928-b144-8c2b14b3cb1d",
@@ -122846,7 +122846,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.208Z",
+            "updatedAt": "2026-12-31T01:03:22.806Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122857,10 +122857,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1477-11-18T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1477-11-18T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -122874,7 +122874,7 @@
             "Dakeyama Castle campaign of 1471"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.804Z",
           "node_id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35",
           "node": {
             "id": "ae5ee8d7-9111-4013-8ee2-a16dabf4ad35",
@@ -122888,7 +122888,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.233Z",
+            "updatedAt": "2026-12-31T01:03:22.885Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122899,10 +122899,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1471-01-01T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1471-01-01T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -122917,7 +122917,7 @@
             "Battle of Kami-Goryō Shrine"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:22.939Z",
           "node_id": "f6d748df-da13-4837-8684-e171a29043bf",
           "node": {
             "id": "f6d748df-da13-4837-8684-e171a29043bf",
@@ -122931,7 +122931,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.823Z",
+            "updatedAt": "2026-12-31T01:03:21.927Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122942,11 +122942,11 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
-            "endDate": null
+            "startDate": "1467-02-22T12:00:00.000Z",
+            "endDate": "1467-02-23T12:00:00.000Z"
           },
-          "startDate": null,
-          "endDate": null
+          "startDate": "1467-02-22T12:00:00.000Z",
+          "endDate": "1467-02-23T12:00:00.000Z"
         },
         {
           "id": "48d488d0-644c-451b-a4f8-e12237dca431",
@@ -122960,7 +122960,7 @@
             "Battle of Nishi-no-oka"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.458Z",
           "node_id": "92b29015-084d-4790-931b-6b7a2eb6c0a3",
           "node": {
             "id": "92b29015-084d-4790-931b-6b7a2eb6c0a3",
@@ -122974,7 +122974,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.067Z",
+            "updatedAt": "2026-12-31T01:03:22.486Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -122985,10 +122985,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1469-06-02T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1469-06-02T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -123002,7 +123002,7 @@
             "Siege of Wakae Castle"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.515Z",
           "node_id": "7a9c45a4-5f7b-45a1-9712-6cde1c21bf7d",
           "node": {
             "id": "7a9c45a4-5f7b-45a1-9712-6cde1c21bf7d",
@@ -123016,7 +123016,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.094Z",
+            "updatedAt": "2026-12-31T01:03:22.561Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -123027,10 +123027,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1470-08-30T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1470-08-30T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -123045,7 +123045,7 @@
             "Battle of Wakae-jō"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.691Z",
           "node_id": "6de40d64-feb4-46e5-9733-21075a34fff3",
           "node": {
             "id": "6de40d64-feb4-46e5-9733-21075a34fff3",
@@ -123059,7 +123059,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.182Z",
+            "updatedAt": "2026-12-31T01:03:22.748Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -123070,10 +123070,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1477-11-14T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1477-11-14T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -123254,7 +123254,7 @@
             "Capture of Funaokayama"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.217Z",
           "node_id": "4419a2fd-2698-447a-a9c3-39f4e9abc62e",
           "node": {
             "id": "4419a2fd-2698-447a-a9c3-39f4e9abc62e",
@@ -123268,7 +123268,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.962Z",
+            "updatedAt": "2026-12-31T01:03:22.229Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -123279,10 +123279,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1468-09-17T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1468-09-17T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -123297,7 +123297,7 @@
             "Horinji Bridge"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.290Z",
           "node_id": "1962c658-928b-42c5-99ed-6fcfea952cad",
           "node": {
             "id": "1962c658-928b-42c5-99ed-6fcfea952cad",
@@ -123311,7 +123311,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.988Z",
+            "updatedAt": "2026-12-31T01:03:22.292Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -123322,10 +123322,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1468-09-17T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1468-09-17T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -124775,7 +124775,7 @@
             "First Battle of Kannonji Castle"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.161Z",
           "node_id": "c713689e-c330-4fdf-9c76-973ba23ecb8f",
           "node": {
             "id": "c713689e-c330-4fdf-9c76-973ba23ecb8f",
@@ -124789,7 +124789,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.936Z",
+            "updatedAt": "2026-12-31T01:03:22.173Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -124800,10 +124800,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1468-04-23T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1468-04-23T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -124817,7 +124817,7 @@
             "Second Battle of Kannonji Castle"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.350Z",
           "node_id": "fcf82f30-db58-48f5-81b2-e4737f0e3ba5",
           "node": {
             "id": "fcf82f30-db58-48f5-81b2-e4737f0e3ba5",
@@ -124831,7 +124831,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.016Z",
+            "updatedAt": "2026-12-31T01:03:22.349Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -124842,10 +124842,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1468-12-21T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1468-12-21T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -126300,7 +126300,7 @@
             "Fighting near Nanzen-ji"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.050Z",
           "node_id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306",
           "node": {
             "id": "bbb0cfe9-7597-446d-b9c8-76c681fb5306",
@@ -126314,7 +126314,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:06.878Z",
+            "updatedAt": "2026-12-31T01:03:22.055Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -126325,11 +126325,11 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
-            "endDate": null
+            "startDate": "1467-10-16T12:00:00.000Z",
+            "endDate": "1467-10-29T12:00:00.000Z"
           },
-          "startDate": null,
-          "endDate": null
+          "startDate": "1467-10-16T12:00:00.000Z",
+          "endDate": "1467-10-29T12:00:00.000Z"
         },
         {
           "id": "f826b29f-afba-42f3-85d3-ce8cf52c52bf",
@@ -126342,7 +126342,7 @@
             "Kizu campaign of 1470"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.571Z",
           "node_id": "7016b911-cb2d-445e-a1b7-477f1fcf9232",
           "node": {
             "id": "7016b911-cb2d-445e-a1b7-477f1fcf9232",
@@ -126356,7 +126356,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.120Z",
+            "updatedAt": "2026-12-31T01:03:22.619Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -126367,10 +126367,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1470-07-28T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1470-07-28T12:00:00.000Z",
           "endDate": null
         },
         {
@@ -128592,7 +128592,7 @@
             "Daikō-ji"
           ],
           "createdAt": "2026-12-22T06:58:08.574Z",
-          "updatedAt": "2026-12-29T03:49:59.790Z",
+          "updatedAt": "2026-12-31T01:03:23.406Z",
           "node_id": "9e3361e4-c8f3-43d0-b988-7319a888b78f",
           "node": {
             "id": "9e3361e4-c8f3-43d0-b988-7319a888b78f",
@@ -128606,7 +128606,7 @@
             "image_url": null,
             "detail_url": null,
             "createdAt": "2026-12-22T06:58:08.466Z",
-            "updatedAt": "2026-12-22T09:00:07.042Z",
+            "updatedAt": "2026-12-31T01:03:22.418Z",
             "node_type_id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
             "node_type": {
               "id": "841cc86c-fb1d-4290-9c53-02a961a1d5c8",
@@ -128617,10 +128617,10 @@
               "createdAt": "2026-12-21T19:42:43.246Z",
               "updatedAt": "2026-12-21T19:42:43.246Z"
             },
-            "startDate": null,
+            "startDate": "1469-04-12T12:00:00.000Z",
             "endDate": null
           },
-          "startDate": null,
+          "startDate": "1469-04-12T12:00:00.000Z",
           "endDate": null
         },
         {

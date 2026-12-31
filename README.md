@@ -298,8 +298,16 @@ coordinates. Historical references include [Yagi Castle](https://ja.wikipedia.or
 [Yoshida-Kōriyama Castle](https://en.wikipedia.org/wiki/Yoshida-K%C5%8Driyama_Castle).
 
 The Ōnin War battle seeds cover engagements from 1467 through 1477. They are
-linked directly to the 1467 view, so they stay visible when clan layers are
 hidden.
+
+Battle `startDate`/`endDate` values use the Julian calendar, as historians cite
+pre-1582 dates, converted from Japanese lunisolar dates with
+[HuTime](https://www.hutime.jp/basicdata/calendar/form.html) and stored at 12:00
+UTC. `endDate` is empty when sources give one date. The model has no precision
+field: Funaokayama, Hōrin-ji, Shiba Yakushidō and the 1470 Kizu fighting are
+known only to the month (the first day of the lunar month is stored), and the
+1471 Dakeyama capture only to the year (1 January is a placeholder). The first
+Kannonji siege date is the surrender.
 Several locations use a temple, castle, or wider district as an approximation;
 separate events at the same castle share coordinates and may overlap on a map.
 The 1467 view is not date-filtered, so it also returns these later battles.

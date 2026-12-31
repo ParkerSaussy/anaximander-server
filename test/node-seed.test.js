@@ -430,6 +430,9 @@ test('Ōnin War battles are dated and described', () => {
         assert.equal(instance.node_id, node.id, slug);
         assert.match(node.description_long, new RegExp(String(year)), slug);
         assert.match(node.description_long, /\n\n/, slug);
+        assert.ok(node.startDate?.startsWith(String(year)), slug);
+        assert.ok(!node.endDate || node.endDate > node.startDate, slug);
+        assert.deepEqual([instance.startDate, instance.endDate], [node.startDate, node.endDate], slug);
         assert.doesNotMatch(instance.description_long ?? '', /\b(?:the|their) (?:\w+ )?link\b|\b1467 view\b/i, slug);
     }
 

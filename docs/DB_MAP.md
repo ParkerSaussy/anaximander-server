@@ -80,6 +80,7 @@ A geographic node's base record. **Links to:** optionally `NodeType`; parent of
 | `founded` | varchar | No | Founding information as free text. |
 | `size` | integer | Yes | Node size. |
 | `image_url` | varchar | No | Image URL. |
+| `image_caption` | text | No | Descriptive caption for this record's image. |
 | `detail_url` | varchar | No | Detail URL. |
 | `startDate` | timestamptz | No | Start date for the node. |
 | `endDate` | timestamptz | No | End date for the node. |
@@ -116,6 +117,7 @@ optionally `Node`; many-to-many with `LayerInstance` via
 | `name` | varchar | Yes | Instance name. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
+| `image_caption` | text | No | Descriptive caption for this record's image. |
 | `detail_url` | varchar | No | Detail URL. |
 | `alternate_spellings` | varchar[] | No | Alternative spellings of the name. |
 | `startDate` | timestamptz | No | Start date for this instance. |
@@ -158,6 +160,7 @@ especially for the regional situations of 1467.
 | `color` | varchar(7) | No | Hex color in `#RRGGBB` format, validated by Sequelize. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
+| `image_caption` | text | No | Descriptive caption for this record's image. |
 | `label_icon_url` | varchar | No | URL of the layer's map-label icon. |
 | `detail_url` | varchar | No | Detail URL. |
 | `geojson` | jsonb | No | Intended for GeoJSON data; structure is not validated by the model. |
@@ -194,6 +197,7 @@ they do not imply participation in a battle where that is not established.
 | `color` | varchar(7) | No | Instance hex color in `#RRGGBB` format, validated by Sequelize. |
 | `description_long` | text | No | Longer description. |
 | `image_url` | varchar | No | Image URL. |
+| `image_caption` | text | No | Descriptive caption for this record's image. |
 | `label_icon_url` | varchar | No | Instance label-icon URL; clients can fall back to the base layer. |
 | `detail_url` | varchar | No | Detail URL. |
 | `geojson` | jsonb | No | GeoJSON data; structure is not validated by the model. |

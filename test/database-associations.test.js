@@ -27,6 +27,30 @@ test('table registry defines models on the supplied Sequelize instance', async (
   }
 });
 
+test('all image-bearing models accept optional descriptive captions', async () => {
+  const sequelize = new Sequelize('postgres://localhost/test', { logging: false });
+  try {
+    const models = Object.values(defineTables(sequelize))
+      .filter((model) => model.getAttributes().image_url);
+    assert.equal(models.length, 4);
+    for (const model of models) {
+      const caption = model.getAttributes().image_caption;
+      assert.equal(caption.allowNull, true, model.name);
+      assert.equal(caption.type.key, 'TEXT', model.name);
+      const record = model.build({
+        slug: 'image', name: 'Image', lat: 1, long: 2, size: 3,
+        image_caption: 'A historical illustration of the site. '.repeat(20),
+      });
+      await record.validate();
+      assert.equal(record.toJSON().image_caption, record.image_caption);
+      record.image_caption = null;
+      await record.validate();
+    }
+  } finally {
+    await sequelize.close();
+  }
+});
+
 test('dates require a matching precision of year, month or day', async () => {
   const sequelize = new Sequelize('postgres://localhost/test', { logging: false });
   try {

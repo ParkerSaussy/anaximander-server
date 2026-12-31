@@ -22,7 +22,9 @@ test('offline endpoints serve every exported route without touching the live dat
   setDatabase({ models });
   const withDirectNode = structuredClone(snapshot);
   const firstContext = withDirectNode.responses['/api/contexts'].contexts[0];
-  const directRoute = `/api/contexts/${firstContext.id}/views/${firstContext.views[0].id}/instances`;
+  const directRoute = firstContext.views
+    .map((view) => `/api/contexts/${firstContext.id}/views/${view.id}/instances`)
+    .find((route) => withDirectNode.responses[route].node_instances.length);
   const firstNode = withDirectNode.responses[directRoute].node_instances[0];
   withDirectNode.responses[directRoute].direct_node_instance_ids = [firstNode.id];
   setOfflineSnapshot(withDirectNode);

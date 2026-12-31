@@ -11,7 +11,7 @@
         "name": "Capital",
         "slug": "capital",
         "description": "The primary city or town of a country, region, or political entity, typically where the government is located.",
-        "icon_name": "crown"
+        "icon_name": "star"
     },
     {
         "id": 3,

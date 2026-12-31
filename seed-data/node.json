@@ -3,6 +3,7 @@
         "id": 1,
         "name": "Kyōto",
         "slug": "kyoto",
+        "detail_url": "https://en.wikipedia.org/wiki/Kyoto",
         "lat": 35.0116,
         "long": 135.7681,
         "description_long": "Founded as Heian-kyō in 794, Kyōto was the imperial court's capital for more than a millennium. Military governments ruled from the city or elsewhere, but the court remained a major political and religious center.\n\nThe city suffered repeated fires and warfare, especially during the Ōnin War. Temples, shrines, gardens, craft traditions, and surviving streets preserve a cultural history extending far beyond the medieval period.",
@@ -14,6 +15,7 @@
         "id": 2,
         "name": "Hana no Gosho",
         "slug": "hana-no-gosho",
+        "detail_url": "https://en.wikipedia.org/wiki/Muromachi_Street",
         "lat": 35.029,
         "long": 135.758,
         "description_long": "The Hana no Gosho, or Muromachi Palace, was the Kyōto residence and governing seat of the Ashikaga shoguns. Ashikaga Yoshimitsu established it in the Muromachi district in the late 14th century; the name Flower Palace recalled its celebrated gardens.\n\nIt stood near Shōkoku-ji and other important institutions. The palace suffered destruction during the Ōnin War, and its exact place is known only approximately in modern street plans.",
@@ -25,6 +27,7 @@
         "id": 3,
         "name": "Sakai",
         "slug": "sakai",
+        "detail_url": "https://en.wikipedia.org/wiki/Sakai",
         "lat": 34.5733,
         "long": 135.4831,
         "description_long": "Sakai was a major port in Izumi Province, south of modern Ōsaka. Its location connected the Kinai markets with the Inland Sea and maritime routes to western Japan and overseas.\n\nIn the late medieval period it became a center of commerce and crafts. Its merchant community was especially influential in the 16th century, alongside metalworking and the culture of tea.",
@@ -36,6 +39,7 @@
         "id": 4,
         "name": "Hyōgo",
         "slug": "hyogo",
+        "detail_url": "https://en.wikipedia.org/wiki/Hyōgo-ku",
         "lat": 34.6758,
         "long": 135.1667,
         "description_long": "Hyōgo was a port in Settsu Province on the coast of the Inland Sea, now within Kōbe. Its harbor connected western Japan and the Kinai with routes toward Kyōto.\n\nThe wider historic harbor area supported merchants and travelers across several periods. The district takes in more than a single wharf.",
@@ -47,6 +51,7 @@
         "id": 5,
         "name": "Akutagawayama Castle",
         "slug": "akutagawa-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Akutagawayama_Castle",
         "lat": 34.8808,
         "long": 135.5881,
         "description_long": "Akutagawayama Castle was a mountain fortress above the Akutagawa valley in Settsu, in present-day Takatsuki. Its elevated position overlooked routes between Kyōto and the western Kinai.\n\nThe castle is dated around 1515–1516 and was associated with the Hosokawa and later the Miyoshi. It is distinct from an earlier castle of the same name on the plain.",
@@ -58,6 +63,7 @@
         "id": 6,
         "name": "Yagi Castle",
         "slug": "yagi-castle-tanba",
+        "detail_url": "https://ja.wikipedia.org/wiki/八木城_(丹波国)",
         "lat": 35.0613,
         "long": 135.5238,
         "description_long": "Yagi Castle was a mountain fortification in Tanba Province near present-day Nantan. Its ridges overlooked routes between Kyōto and the interior of Tanba.\n\nIt was associated with the Naitō, deputy governors for the Hosokawa, and later figures in 16th-century conflicts. Its early development and succession of occupants are little documented.",
@@ -69,6 +75,7 @@
         "id": 7,
         "name": "Bitchū Matsuyama Castle",
         "slug": "bitchu-matsuyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Bitchū_Matsuyama_Castle",
         "lat": 34.8091,
         "long": 133.6223,
         "description_long": "Bitchū Matsuyama Castle stands on a mountain above the Takahashi River in western Japan. The medieval fortification commanded Bitchū Province and was associated with successive local warrior families.\n\nThe surviving keep belongs to a much later phase. Later holders were the Shō and Mimura, whose histories are distinct from the castle's earliest occupation.",
@@ -81,6 +88,7 @@
         "id": 8,
         "name": "Wakae Castle",
         "slug": "wakae-castle",
+        "detail_url": "https://jcastle.info/view/Wakae_Castle",
         "lat": 34.6545,
         "long": 135.6039,
         "description_long": "Wakae Castle was a lowland fortification in Kawachi Province east of Ōsaka Bay. It lay near routes connecting the coastal Kinai with inland Yamato.\n\nThe castle became important in struggles between rival branches of the Hatakeyama. It changed hands during the Ōnin War and remained contested in the region.",
@@ -92,6 +100,7 @@
         "id": 9,
         "name": "Takaya Castle",
         "slug": "takaya-castle-kawachi",
+        "detail_url": "https://jcastle.info/view/Takaya_Castle",
         "lat": 34.5489,
         "long": 135.6096,
         "description_long": "Takaya Castle was a fortification in Kawachi Province associated with the Hatakeyama family. It stood in southern Kawachi, within the region's network of castles and routes toward Yamato.\n\nThe site's early chronology and phases of occupation are uncertain. Its later association with the Kawachi Hatakeyama cannot prove its use at every earlier date.",
@@ -103,6 +112,7 @@
         "id": 10,
         "name": "Hōjōzu",
         "slug": "hojozu",
+        "detail_url": "https://en.wikipedia.org/wiki/Imizu",
         "lat": 36.7769,
         "long": 137.09,
         "description_long": "Hōjōzu was a port and administrative center on Toyama Bay in Etchū Province. Its position on the Sea of Japan coast connected Etchū with maritime routes and the interior.\n\nThe surrounding port area contained Hōjōzu Castle, which formed only one part of the larger medieval port and settlement.",
@@ -114,6 +124,7 @@
         "id": 11,
         "name": "Nanao Castle",
         "slug": "nanao-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Nanao_Castle",
         "lat": 37.0089,
         "long": 136.9841,
         "description_long": "Nanao Castle was a large mountain fortification above Nanao Bay in Noto Province. It overlooked the bay and surrounding routes on the Noto peninsula.\n\nThe castle was a stronghold of the Noto branch of the Hatakeyama. Its remains are a protected historic site, preserving traces of a mountain fortress rather than an intact medieval keep.",
@@ -126,6 +137,7 @@
         "id": 12,
         "name": "Kiyosu Castle",
         "slug": "kiyosu-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kiyosu_Castle",
         "lat": 35.217,
         "long": 136.844,
         "description_long": "Kiyosu Castle was a fortified center in Owari Province west of modern Nagoya. It was associated with the province's Shiba administration and later became an important base of the Oda.\n\nIts role changed as Owari's political landscape shifted in the Sengoku period. The modern reconstructed tower is a later interpretation, not the 15th-century castle appearance.",
@@ -137,6 +149,7 @@
         "id": 13,
         "name": "Mitsuke",
         "slug": "mitsuke-totomi",
+        "detail_url": "https://en.wikipedia.org/wiki/Mitsuke-juku",
         "lat": 34.72,
         "long": 137.85,
         "description_long": "Mitsuke was an old provincial center and settlement in Tōtōmi, in present-day Iwata. It lay along the corridor connecting eastern and western Japan.\n\nThe settlement witnessed changes in provincial government and later travel along the Tōkaidō. Mitsuke later became a post station on the Tōkaidō.",
@@ -148,6 +161,7 @@
         "id": 14,
         "name": "Ichijōdani",
         "slug": "ichijodani",
+        "detail_url": "https://en.wikipedia.org/wiki/Ichijōdani_Asakura_Family_Historic_Ruins",
         "lat": 35.9995,
         "long": 136.2956,
         "description_long": "Ichijōdani was a valley settlement in Echizen that developed around the fortified residence of the Asakura. Its protected setting made it a regional political and cultural center.\n\nIts best-known prosperity belongs to the later 15th and 16th centuries. Its archaeological remains preserve a later phase, not a complete picture of every earlier stage.",
@@ -159,6 +173,7 @@
         "id": 15,
         "name": "Miyazu",
         "slug": "miyazu",
+        "detail_url": "https://en.wikipedia.org/wiki/Miyazu",
         "lat": 35.5333,
         "long": 135.2,
         "description_long": "Miyazu is a coastal settlement on Miyazu Bay in Tango Province, near the inlet associated with Amanohashidate. Its setting connected the Tango coast with maritime routes on the Sea of Japan.\n\nRegional administrations and later castle-town history shaped the area.",
@@ -170,6 +185,7 @@
         "id": 16,
         "name": "Kannonji Castle",
         "slug": "kannonji-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kannonji_Castle",
         "lat": 35.157,
         "long": 136.155,
         "description_long": "Kannonji Castle was a mountain stronghold on Mount Kinugasa in southern Ōmi. It gave its occupants a commanding position near routes east of Lake Biwa.\n\nThe castle was associated with the Rokkaku and came under attack during the Ōnin War. Its remains reflect a long history of construction and conflict; the exact site is approximate.",
@@ -181,6 +197,7 @@
         "id": 17,
         "name": "Gassantoda Castle",
         "slug": "gassantoda-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Gassantoda_Castle",
         "lat": 35.3636,
         "long": 133.1828,
         "description_long": "Gassantoda Castle was a mountain stronghold in eastern Izumo near present-day Yasugi. It overlooked the valley and approaches to the coast.\n\nIt became the principal stronghold of the Amago, who had served the Kyōgoku before establishing independent regional power. Its best-known history belongs to 16th-century conflicts.",
@@ -193,6 +210,7 @@
         "id": 18,
         "name": "Tage Gosho",
         "slug": "tage-gosho",
+        "detail_url": "https://en.wikipedia.org/wiki/Kiriyama_Castle",
         "lat": 34.53,
         "long": 136.29,
         "description_long": "Tage Gosho was the Kitabatake family's residence and administrative center in southern Ise. It formed part of a regional complex associated with the family's authority in the province.\n\nA mountain fortification above the residence provided a separate defensive site. The complex reflected the courtly standing of its occupants.",
@@ -204,6 +222,7 @@
         "id": 19,
         "name": "Kiriyama Castle",
         "slug": "kirisuyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kiriyama_Castle",
         "lat": 34.5232,
         "long": 136.2894,
         "description_long": "Kiriyama Castle was a mountain fortification above the Kitabatake residence at Tage in Ise. It is also known as Tage Castle and is distinct from the residence below.\n\nIts elevated position served as a defensive counterpart to the Kitabatake administrative center. Its precise medieval layout and phases of use are uncertain.",
@@ -215,6 +234,7 @@
         "id": 20,
         "name": "Kawarade Castle",
         "slug": "kawarade-castle",
+        "detail_url": "https://ja.wikipedia.org/wiki/川手城",
         "lat": 35.3958,
         "long": 136.7627,
         "description_long": "Kawarade Castle was a fortified residence in Mino near the Nagara River, in present-day Gifu. It was associated with the Toki, shugo of Mino.\n\nThe residence belonged to a changing political landscape in which the Toki and their deputies competed for influence. It is distinct from the Mino castles that became prominent later.",
@@ -226,6 +246,7 @@
         "id": 21,
         "name": "Sagiyama Castle",
         "slug": "sagiyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Sagiyama_Castle",
         "lat": 35.4497,
         "long": 136.7509,
         "description_long": "Sagiyama Castle was a hilltop fortification in Mino, in present-day Gifu. Its elevated site was one of several castles associated with medieval warrior families.\n\nIt is connected with the Toki and later the Saitō, whose rise changed Mino's balance of power. The later association does not describe every phase of the castle's earlier history.",
@@ -237,6 +258,7 @@
         "id": 22,
         "name": "Inabayama Castle",
         "slug": "inabayama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Gifu_Castle",
         "lat": 35.4339,
         "long": 136.7822,
         "description_long": "Inabayama Castle was a mountain fortress above the Mino plain, later known as Gifu Castle. It overlooked the area that became Gifu.\n\nThe castle was especially associated with the Saitō and Oda Nobunaga in the 16th century. Little is known in detail about its earliest occupation.",
@@ -248,6 +270,7 @@
         "id": 23,
         "name": "Konosumiyama Castle",
         "slug": "konosumiyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Konosumiyama_Castle",
         "lat": 35.4877,
         "long": 134.8728,
         "description_long": "Konosumiyama Castle was a mountain fortification in Tajima on the Sea of Japan side of western Honshū. It formed part of a regional network of castles and routes.\n\nThe castle is associated with the Yamana family and their administration of Tajima. Its role belonged to regional power rather than the family's Kyōto residences.",
@@ -260,6 +283,7 @@
         "id": 24,
         "name": "Takeda Castle",
         "slug": "takeda-castle-tajima",
+        "detail_url": "https://en.wikipedia.org/wiki/Takeda_Castle",
         "lat": 35.3,
         "long": 134.8289,
         "description_long": "Takeda Castle stands on a mountain in Tajima, overlooking the surrounding valleys. It is associated with the regional Yamana, not the unrelated Takeda of Kai.\n\nThe dramatic stone walls visible today belong to later rebuilding. They do not reproduce the appearance of the medieval fortification.",
@@ -272,6 +296,7 @@
         "id": 25,
         "name": "Fuse Tenjinyama Castle",
         "slug": "fuse-tenjinyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Tenjinyama_Castle_(Inaba)",
         "lat": 35.5097,
         "long": 134.1765,
         "description_long": "Fuse Tenjinyama Castle was a fortification near Lake Koyama in Inaba, in present-day Tottori. It stood in the coastal region of the province.\n\nThe site is associated with the Yamana of Inaba. Its detailed phases of construction and occupation are uncertain.",
@@ -283,6 +308,7 @@
         "id": 26,
         "name": "Ueshi Castle",
         "slug": "ueshi-castle",
+        "detail_url": "https://jcastle.info/view/Ueshi_Castle",
         "lat": 35.4373,
         "long": 133.8985,
         "description_long": "Ueshi Castle was a mountain fortification in Hōki Province, in western Honshū. Its name is also rendered Ueishi or Ueshi-jō.\n\nThe castle is associated with regional Yamana authority in Hōki. The chronology of its early occupation is uncertain.",
@@ -292,8 +318,9 @@
     },
     {
         "id": 27,
-        "name": "Oshio Castle",
+        "name": "Okishio Castle",
         "slug": "okishio-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Okishio_Castle",
         "lat": 34.9227,
         "long": 134.6811,
         "description_long": "Okishio Castle was a mountain stronghold in Harima, traditionally attributed to Akamatsu Masanori. It overlooked routes and settlements in the province.\n\nTraditional accounts date its construction to 1469. It was not an established Yamana seat before that date.",
@@ -305,6 +332,7 @@
         "id": 28,
         "name": "Himeji Castle",
         "slug": "himeji-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Himeji_Castle",
         "lat": 34.8394,
         "long": 134.6939,
         "description_long": "Himeji Castle developed from a fortified site in Harima associated with the Akamatsu and their retainers. It occupies a strategic position on routes west of the Kinai.\n\nThe celebrated white keep and extensive complex came from later rebuilding, especially around 1600. They are not the appearance of the medieval fortification.",
@@ -316,6 +344,7 @@
         "id": 29,
         "name": "Shirahata Castle",
         "slug": "shirahata-castle-harima",
+        "detail_url": "https://en.wikipedia.org/wiki/Shirahata_Castle",
         "lat": 34.9084,
         "long": 134.3807,
         "description_long": "Shirahata Castle was a mountain stronghold in western Harima. It formed part of the defensive network controlling routes through the region.\n\nThe castle was associated with the Akamatsu and struggles over Harima. Its history is distinct from the later development of nearby Himeji Castle.",
@@ -327,6 +356,7 @@
         "id": 30,
         "name": "Yamaguchi",
         "slug": "yamaguchi",
+        "detail_url": "https://en.wikipedia.org/wiki/Yamaguchi_(city)",
         "lat": 34.1781,
         "long": 131.4739,
         "description_long": "Yamaguchi was a major political and cultural center in Suō developed around the Ōuchi residences. Temples, shrines, and streets drew comparisons with Kyōto, giving it a reputation as a western capital.\n\nŌuchi commerce and diplomacy brought goods and cultural influences from East Asia. Religious figures and artists, including Sesshū, were attracted there; archaeological remains preserve medieval residences and communities.",
@@ -338,6 +368,7 @@
         "id": 31,
         "name": "Kōnomine Castle",
         "slug": "konomine-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kōnomine_Castle",
         "lat": 34.1843,
         "long": 131.4625,
         "description_long": "Kōnomine Castle was a mountain fortification above Yamaguchi in Suō, associated with the Ōuchi. It is distinct from the family's Yamaguchi residence.\n\nThe castle belongs to the 16th century. Its later military role belongs to the 16th century, not to the Ōuchi seat in 1467.",
@@ -349,6 +380,7 @@
         "id": 32,
         "name": "Katsuyama Castle",
         "slug": "katsuyama-castle-nagato",
+        "detail_url": "https://en.wikipedia.org/wiki/Katsuyama_Goten",
         "lat": 34.0326,
         "long": 130.9702,
         "description_long": "Katsuyama Castle was a mountain fortification in Nagato near present-day Shimonoseki. It belongs to the wider history of regional powers in western Honshū.\n\nA later Katsuyama residence stood at the foot of the mountain below the summit works. The early occupation of the site is uncertain.",
@@ -360,6 +392,7 @@
         "id": 33,
         "name": "Hakata",
         "slug": "hakata",
+        "detail_url": "https://en.wikipedia.org/wiki/Hakata-ku",
         "lat": 33.5914,
         "long": 130.4147,
         "description_long": "Hakata was a major port in Chikuzen on northern Kyūshū. Merchants connected Japan with maritime exchange and diplomacy involving China, Korea, and other parts of East Asia.\n\nThe port's wealth drew rivalry among regional warrior families while merchant community remained important. Historic Hakata now forms part of Fukuoka.",
@@ -371,6 +404,7 @@
         "id": 34,
         "name": "Yuzuki Castle",
         "slug": "yuzuki-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Yuzuki_Castle",
         "lat": 33.8481,
         "long": 132.7867,
         "description_long": "Yuzuki Castle was a moated residence and fortification near the Dōgo hot springs in Iyo. It served as a regional center of the Kōno family, with interests across the Inland Sea.\n\nThe remains preserve a medieval warrior residence rather than a later high stone keep. They are protected as a historic site in present-day Matsuyama.",
@@ -383,6 +417,7 @@
         "id": 35,
         "name": "Shōzui Castle",
         "slug": "shozui-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Shōzui_Castle",
         "lat": 34.1326,
         "long": 134.5229,
         "description_long": "Shōzui was a fortified residence and political center in Awa on Shikoku, near a former course of the Yoshino River. Waterways and marshes protected the site and connected it with routes across the Inland Sea.\n\nIt was associated with the Awa Hosokawa and later the Miyoshi. The remains in present-day Aizumi are protected; the river's course has changed.",
@@ -394,6 +429,7 @@
         "id": 36,
         "name": "Hiketa",
         "slug": "hiketa",
+        "detail_url": "https://en.wikipedia.org/wiki/Higashikagawa",
         "lat": 34.2337,
         "long": 134.4084,
         "description_long": "Hiketa was a port on eastern Sanuki facing the waters between Shikoku and Honshū. Coastal routes connected it with settlements around the Inland Sea and the Kinai.\n\nHiketa Castle later occupied the hill above the harbor, although its original construction date is uncertain.",
@@ -405,6 +441,7 @@
         "id": 37,
         "name": "Tosa-Nakamura",
         "slug": "tosa-nakamura",
+        "detail_url": "https://en.wikipedia.org/wiki/Shimanto_(city)",
         "lat": 32.99,
         "long": 132.94,
         "description_long": "Nakamura was a settlement on the Shimanto River in Tosa. Its development is closely associated with the Ichijō family and courtly culture brought from Kyōto.\n\nThe family's presence grew around the time of the Ōnin War, after which Nakamura became a regional center.",
@@ -416,6 +453,7 @@
         "id": 38,
         "name": "Tsutsujigasaki Yakata",
         "slug": "tsutsujigasaki-yakata",
+        "detail_url": "https://en.wikipedia.org/wiki/Tsutsujigasaki_Castle",
         "lat": 35.6867,
         "long": 138.5775,
         "description_long": "Tsutsujigasaki Yakata was the fortified residence of the Kai Takeda in present-day Kōfu. Takeda Nobutora established it in 1519 as the family's political center.\n\nIt belongs to the later rise of the Kai Takeda and campaigns across central Japan. It postdates the earlier Takeda centers in the Isawa area.",
@@ -427,6 +465,7 @@
         "id": 39,
         "name": "Isawa",
         "slug": "isawa-kai",
+        "detail_url": "https://en.wikipedia.org/wiki/Isawa,_Yamanashi",
         "lat": 35.66,
         "long": 138.63,
         "description_long": "Isawa was an old settlement in Kai east of later Kōfu. It was associated with the Takeda before their move to Tsutsujigasaki.\n\nIts political history encompassed residences and local strongholds whose exact locations and dates are uncertain. The Takeda maintained residences in this district over several generations.",
@@ -438,6 +477,7 @@
         "id": 40,
         "name": "Yōgaiyama Castle",
         "slug": "yogaiyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Yōgaiyama_Castle",
         "lat": 35.704,
         "long": 138.574,
         "description_long": "Yōgaiyama Castle was a mountain fortification north of the later Tsutsujigasaki residence in Kai. It is also known as Yōgai Castle.\n\nIt is associated with the Takeda and the defense of their later residence area. Its early chronology and use before Tsutsujigasaki are uncertain.",
@@ -449,6 +489,7 @@
         "id": 41,
         "name": "Nochiseyama Castle",
         "slug": "nochiseyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Nochiseyama_Castle",
         "lat": 35.4882,
         "long": 135.7391,
         "description_long": "Nochiseyama Castle is a mountain castle overlooking Obama in Wakasa. Takeda Motomitsu began it in 1522. Its position guarded the approaches to Obama, but it is a later Takeda fortification rather than a seat in 1467.",
@@ -460,6 +501,7 @@
         "id": 42,
         "name": "Kanayama Castle",
         "slug": "kanayama-castle-aki",
+        "detail_url": "https://en.wikipedia.org/wiki/Takeda_clan_(Aki)",
         "lat": 34.466,
         "long": 132.47,
         "description_long": "Kanayama Castle is a mountain castle in Aki north of modern Hiroshima. It was associated with the Aki Takeda. The exact line of occupation and its medieval plan require caution, since the present landscape and later Aki history can obscure earlier phases.",
@@ -471,6 +513,7 @@
         "id": 43,
         "name": "Sunpu",
         "slug": "sunpu",
+        "detail_url": "https://en.wikipedia.org/wiki/Sunpu_Castle",
         "lat": 34.9794,
         "long": 138.3836,
         "description_long": "Sunpu was the principal town of Suruga and seat of the Imagawa, near modern Shizuoka. The castle and surrounding settlement developed over several stages. The Imagawa residence was an important regional center, while later Sunpu Castle is not identical to the 1467 landscape.",
@@ -482,6 +525,7 @@
         "id": 44,
         "name": "Hayashi Castle",
         "slug": "hayashi-castle-shinano",
+        "detail_url": "https://en.wikipedia.org/wiki/Ogasawara_clan_castle_sites",
         "lat": 36.2244,
         "long": 138.0103,
         "description_long": "Hayashi Castle was a mountain castle complex near Matsumoto in Shinano. It is associated with the Ogasawara family. Its ridges and enclosures formed part of the defensive landscape of the Matsumoto basin. Its exact medieval phases require further study.",
@@ -494,6 +538,7 @@
         "id": 45,
         "name": "Kasugayama Castle",
         "slug": "kasugayama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kasugayama_Castle",
         "lat": 37.1471,
         "long": 138.2056,
         "description_long": "Kasugayama Castle was a mountain castle in Echigo associated with the Nagao deputy governors and later Uesugi Kenshin. Its position controlled access within the Echigo plain and became famous through Kenshin's later career. The 1467 landscape differed from the castle's better-known form.",
@@ -506,6 +551,7 @@
         "id": 46,
         "name": "Naoetsu",
         "slug": "naoetsu",
+        "detail_url": "https://en.wikipedia.org/wiki/Jōetsu,_Niigata",
         "lat": 37.17,
         "long": 138.24,
         "description_long": "Naoetsu was a port on the Sea of Japan coast in Echigo near the mouth of the Seki River. It served coastal shipping and routes into the province. The port district grew along the waterfront over many generations.",
@@ -517,6 +563,7 @@
         "id": 47,
         "name": "Nonoichi",
         "slug": "nonoichi",
+        "detail_url": "https://en.wikipedia.org/wiki/Nonoichi",
         "lat": 36.5194,
         "long": 136.6098,
         "description_long": "Nonoichi was a settlement in Kaga Province associated with the Togashi shugo. It lay in the broad territory south of modern Kanazawa. Togashi authority declined after conflict and the rise of Ikkō-ikki forces later in the century. The exact 1467 status of this place is uncertain.",
@@ -528,6 +575,7 @@
         "id": 48,
         "name": "Takao Castle",
         "slug": "takao-castle-kaga",
+        "detail_url": "https://jcastle.info/view/Takao_Castle",
         "lat": 36.5143,
         "long": 136.6367,
         "description_long": "Takao Castle was a mountain fortification in Kaga associated with the Togashi family. It controlled a hill position south of the Hokuriku plain. It was destroyed during the Ikkō-ikki revolt of 1488. It was one of several strongpoints tied to the turbulent politics of Kaga.",
@@ -539,6 +587,7 @@
         "id": 49,
         "name": "Koga Castle",
         "slug": "koga-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Koga_Castle",
         "lat": 36.1869,
         "long": 139.6955,
         "description_long": "Koga Castle was a castle in Shimōsa and the seat of the Koga kubō, the eastern Kantō branch of the Ashikaga. Ashikaga Shigeuji ruled from Koga during the Kyōtoku conflict and opposed the shogunate-backed Horikoshi kubō and Uesugi.",
@@ -551,6 +600,7 @@
         "id": 50,
         "name": "Horikoshi Gosho",
         "slug": "horikoshi-gosho",
+        "detail_url": "https://en.wikipedia.org/wiki/Horigoe_Gosho",
         "lat": 35.0485,
         "long": 138.9382,
         "description_long": "Horikoshi Gosho was the Izu residence associated with Ashikaga Masatomo, the Horikoshi kubō. It stood in a region divided by the Kyōtoku conflict. The traditional site is near present-day Izunokuni. It served Masatomo's eastern Kantō political position, which depended on support from the shogunate.",
@@ -562,6 +612,7 @@
         "id": 51,
         "name": "Hirai Castle",
         "slug": "hirai-castle-kozuke",
+        "detail_url": "https://jcastle.info/view/Hirai_Castle",
         "lat": 36.23,
         "long": 139.05,
         "description_long": "Hirai Castle was a fortification in Kōzuke near Fujioka associated with the Yamanouchi Uesugi and the Kantō kanrei. It belonged to the Uesugi's network of eastern campaigns. Little is known of its full medieval plan.",
@@ -573,6 +624,7 @@
         "id": 52,
         "name": "Kawagoe Castle",
         "slug": "kawagoe-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kawagoe_Castle",
         "lat": 35.9245,
         "long": 139.4915,
         "description_long": "Kawagoe Castle was a castle in Musashi traditionally associated with Ōta Dōkan and his father Dōshin, retainers of the Ōgigayatsu Uesugi. Founded in 1457, it became a strategic base in the Kantō. Its later fortifications and townscape developed after Dōkan's time.",
@@ -585,6 +637,7 @@
         "id": 53,
         "name": "Edo Castle",
         "slug": "edo-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Edo_Castle",
         "lat": 35.6883,
         "long": 139.7544,
         "description_long": "Edo Castle was a fortified site in Musashi rebuilt by Ōta Dōkan in 1457. It later became the foundation of the Tokugawa capital. The vast stone-walled castle is a later form. Its first enclosure was modest compared with Edo's Edo-period transformation.",
@@ -597,6 +650,7 @@
         "id": 54,
         "name": "Odawara Castle",
         "slug": "odawara-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Odawara_Castle",
         "lat": 35.2508,
         "long": 139.1536,
         "description_long": "Odawara Castle was a castle in western Sagami held by the Ōmori before becoming the stronghold of the Later Hōjō. The Hōjō developed it into a major political and military center. The later complex is more elaborate than the medieval fortification known in 1467.",
@@ -609,6 +663,7 @@
         "id": 55,
         "name": "Ōta Castle",
         "slug": "ota-castle-hitachi",
+        "detail_url": "https://ja.wikipedia.org/wiki/太田城_(常陸国)",
         "lat": 36.5461,
         "long": 140.5193,
         "description_long": "Ōta Castle was a castle in Hitachi at present-day Hitachiōta associated with the Satake family. Its position controlled the Kuji River and the approaches between northern Hitachi and the interior. The exact medieval plan and 1467 holder are uncertain.",
@@ -620,6 +675,7 @@
         "id": 56,
         "name": "Kōri-Nishiyama Castle",
         "slug": "kori-nishiyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kōri-Nishiyama_Castle",
         "lat": 37.8547,
         "long": 140.5078,
         "description_long": "Kōri-Nishiyama Castle was a mountain castle in southern Mutsu associated with the Date family before their later relocations. Its hills commanded one of the Date family's early domains. The exact extent and chronology of the medieval fortification remain uncertain.",
@@ -632,6 +688,7 @@
         "id": 57,
         "name": "Yanagawa Castle",
         "slug": "yanagawa-castle-mutsu",
+        "detail_url": "https://en.wikipedia.org/wiki/Yanagawa_Castle_(Fukushima)",
         "lat": 37.85,
         "long": 140.6,
         "description_long": "A fortified site at Yanagawa in southern Mutsu Province, within the district historically associated with the Date family.",
@@ -644,6 +701,7 @@
         "id": 58,
         "name": "Sannohe Castle",
         "slug": "sannohe-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Sannohe_Castle",
         "lat": 40.3811,
         "long": 141.2642,
         "description_long": "A castle of the Nanbu in northern Mutsu, traditionally built after the destruction of their earlier Seijūji residence in 1539. The castle was not their seat at the outbreak of the Ōnin War.",
@@ -655,6 +713,7 @@
         "id": 59,
         "name": "Kurokawa Castle",
         "slug": "kurokawa-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Aizuwakamatsu_Castle",
         "lat": 37.4878,
         "long": 139.9297,
         "description_long": "The medieval Ashina stronghold in Aizu, later rebuilt and known as Aizuwakamatsu or Tsuruga Castle.",
@@ -666,6 +725,7 @@
         "id": 60,
         "name": "Funai",
         "slug": "funai-bungo",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōita_(city)",
         "lat": 33.2333,
         "long": 131.6067,
         "description_long": "The Ōtomo principal town in Bungo Province, at present-day Ōita, with important commercial and maritime connections.",
@@ -677,6 +737,7 @@
         "id": 61,
         "name": "Takasaki Castle",
         "slug": "takasaki-castle-bungo",
+        "detail_url": "https://ja.wikipedia.org/wiki/高崎山城",
         "lat": 33.2519,
         "long": 131.5241,
         "description_long": "A mountain castle at Takasakiyama in Bungo Province, distinct from the later Takasaki Castle in Kōzuke.",
@@ -688,6 +749,7 @@
         "id": 62,
         "name": "Katsuo Castle",
         "slug": "katsuo-castle-hizen",
+        "detail_url": "https://en.wikipedia.org/wiki/Tsukushi_Hirokado",
         "lat": 33.4021,
         "long": 130.4651,
         "description_long": "A mountain castle in eastern Hizen Province, associated with the Shōni and their retainers.",
@@ -699,6 +761,7 @@
         "id": 63,
         "name": "Waifu Castle",
         "slug": "waifu-castle",
+        "detail_url": "https://jcastle.info/view/Waifu_Castle",
         "lat": 32.9869,
         "long": 130.8176,
         "description_long": "The castle site at Waifu in Higo Province associated with the Kikuchi family, near present-day Kikuchi.",
@@ -710,6 +773,7 @@
         "id": 64,
         "name": "Shimizu Castle",
         "slug": "shimizu-castle-satsuma",
+        "detail_url": "https://ja.wikipedia.org/wiki/清水城_(薩摩国)",
         "lat": 31.6153,
         "long": 130.5661,
         "description_long": "A castle site in Satsuma Province associated with the Shimazu, north of the center of present-day Kagoshima.",
@@ -721,6 +785,7 @@
         "id": 65,
         "name": "Uchi Castle",
         "slug": "uchi-castle-satsuma",
+        "detail_url": "https://ja.wikipedia.org/wiki/内城",
         "lat": 31.6061,
         "long": 130.5629,
         "description_long": "A Shimazu residence in present-day Kagoshima, built by Shimazu Takahisa in 1550 after he left Shimizu Castle. It was not a seat in 1467.",
@@ -732,6 +797,7 @@
         "id": 66,
         "name": "Himeji",
         "slug": "himeji",
+        "detail_url": "https://en.wikipedia.org/wiki/Himeji",
         "lat": 34.83,
         "long": 134.69,
         "description_long": "A settlement in Harima Province near the medieval Himeji fortification. The approximate historic town area lay near present-day Himeji.",
@@ -743,6 +809,7 @@
         "id": 67,
         "name": "Kagoshima",
         "slug": "kagoshima",
+        "detail_url": "https://en.wikipedia.org/wiki/Kagoshima",
         "lat": 31.5969,
         "long": 130.5572,
         "description_long": "A settlement on Kagoshima Bay in Satsuma Province, in the region of the Shimazu residences at Shimizu and, later, Uchi.",
@@ -754,6 +821,7 @@
         "id": 68,
         "name": "Igawa Yakata",
         "slug": "igawa-yakata",
+        "detail_url": "https://en.wikipedia.org/wiki/Ogasawara_clan_castle_sites",
         "lat": 36.2223,
         "long": 137.9646,
         "description_long": "The fortified residence of the Ogasawara shugo in Shinano, also known as Igawa Castle. It was established in the Matsumoto area in the 14th century.",
@@ -765,6 +833,7 @@
         "id": 69,
         "name": "Ayabe Castle",
         "slug": "ayabe-castle-hizen",
+        "detail_url": "https://ja.wikipedia.org/wiki/綾部城_(肥前国)",
         "lat": 33.3612,
         "long": 130.4402,
         "description_long": "A Hizen mountain castle near present-day Miyaki, associated with the Shibukawa Kyūshū deputies. A nearby Shōni-associated castle was also called Ayabe, so the identification is uncertain.",
@@ -776,6 +845,7 @@
         "id": 70,
         "name": "Minato Castle",
         "slug": "minato-castle-dewa",
+        "detail_url": "https://en.wikipedia.org/wiki/Minato_Castle",
         "lat": 39.75753,
         "long": 140.07111,
         "description_long": "A coastal fortification at Tsuchizaki in Dewa, associated with the Minato branch of the Andō. A traditional 1436 founding date is uncertain.",
@@ -787,6 +857,7 @@
         "id": 71,
         "name": "Hiyama Castle",
         "slug": "hiyama-castle-dewa",
+        "detail_url": "https://en.wikipedia.org/wiki/Hiyama_Andō_Clan_Fortified_Residence_ruins",
         "lat": 40.16611,
         "long": 140.12333,
         "description_long": "An Andō mountain castle and fortified-residence complex near Hiyama in Dewa. Construction is traditionally said to have begun in 1456, with later work completed around 1495.",
@@ -798,6 +869,7 @@
         "id": 72,
         "name": "Ōdate fortification (Hiyama)",
         "slug": "odate-fortification-hiyama",
+        "detail_url": "https://en.wikipedia.org/wiki/Hiyama_Andō_Clan_Fortified_Residence_ruins",
         "lat": 40.16611,
         "long": 140.12333,
         "description_long": "An outlying medieval fortification northwest of Hiyama Castle, distinct from the modern city of Ōdate.",
@@ -809,6 +881,7 @@
         "id": 73,
         "name": "Chausudate fortification (Hiyama)",
         "slug": "chausudate-fortification-hiyama",
+        "detail_url": "https://en.wikipedia.org/wiki/Hiyama_Andō_Clan_Fortified_Residence_ruins",
         "lat": 40.16611,
         "long": 140.12333,
         "description_long": "A medieval outlying fortification west of Hiyama Castle, forming part of the Hiyama defensive complex.",
@@ -820,6 +893,7 @@
         "id": 74,
         "name": "Tosaminato",
         "slug": "tosaminato",
+        "detail_url": "https://en.wikipedia.org/wiki/Tosaminato",
         "lat": 41.02861,
         "long": 140.32944,
         "description_long": "A medieval Sea of Japan trading port at Lake Jūsan in Mutsu, important to northern maritime exchange and associated with the Andō.",
@@ -831,6 +905,7 @@
         "id": 75,
         "name": "Yamagata Castle",
         "slug": "yamagata-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Yamagata_Castle",
         "lat": 38.25357,
         "long": 140.32904,
         "description_long": "The principal Mogami castle at Yamagata in Dewa, traditionally founded by Shiba Kaneyori in the 1350s. The extensive later castle layout differed from the medieval fort.",
@@ -843,6 +918,7 @@
         "id": 76,
         "name": "Tendō Castle",
         "slug": "tendo-castle",
+        "detail_url": "https://ja.wikipedia.org/wiki/天童城",
         "lat": 38.35094,
         "long": 140.37831,
         "description_long": "A castle on Mount Maizuru at Tendō in Dewa, associated with the Tendō branch of the Mogami. Its origin is traditionally placed in the 14th century.",
@@ -855,6 +931,7 @@
         "id": 77,
         "name": "Kaminoyama Castle",
         "slug": "kaminoyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Kaminoyama_Castle",
         "lat": 38.1575,
         "long": 140.27611,
         "description_long": "A castle at Kaminoyama in Dewa associated with later Mogami–Date conflicts. The named castle was founded in 1535; accounts also describe an earlier fort in the area.",
@@ -866,6 +943,7 @@
         "id": 78,
         "name": "Namioka Castle",
         "slug": "namioka-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Namioka_Castle",
         "lat": 40.71778,
         "long": 140.60472,
         "description_long": "A fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates construction to the 1460s, but the complex's condition in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. Ōura Tamenobu took the castle in 1578.",
@@ -877,6 +955,7 @@
         "id": 79,
         "name": "Ne Castle",
         "slug": "ne-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Ne_Castle",
         "lat": 40.50619,
         "long": 141.45961,
         "description_long": "A medieval fortified complex at Hachinohe in Mutsu, traditionally founded by Nanbu Moroyuki in 1334.",
@@ -888,6 +967,7 @@
         "id": 80,
         "name": "Noheji",
         "slug": "noheji-mutsu",
+        "detail_url": "https://en.wikipedia.org/wiki/Noheji",
         "lat": 40.86444,
         "long": 141.12889,
         "description_long": "A port on Mutsu Bay in northern Mutsu, connected to coastal shipping and trade toward Ezo. The historic settlement lay near present-day Noheji.",
@@ -899,6 +979,7 @@
         "id": 81,
         "name": "Takatori Castle",
         "slug": "takatori-castle-yamato",
+        "detail_url": "https://en.wikipedia.org/wiki/Takatori_Castle",
         "lat": 34.42944,
         "long": 135.82683,
         "description_long": "A mountain castle in Yamato traditionally dated to the 14th century and later associated with the Ochi. The extensive surviving stone fortifications are later.",
@@ -910,6 +991,7 @@
         "id": 82,
         "name": "Kaibukiyama Castle",
         "slug": "kaibukiyama-castle-yamato",
+        "detail_url": "https://en.wikipedia.org/wiki/Takatori_Castle",
         "lat": 34.46897,
         "long": 135.78233,
         "description_long": "A mountain castle in Yamato, historically a principal stronghold of the Ochi family in the Takatori area.",
@@ -921,6 +1003,7 @@
         "id": 83,
         "name": "Shirahama Castle",
         "slug": "shirahama-castle-awa",
+        "detail_url": "https://en.wikipedia.org/wiki/Satomi_clan",
         "lat": 34.90819,
         "long": 139.89922,
         "description_long": "A castle traditionally associated with the early Satomi in southern Awa. Its exact location near present-day Shirahama is uncertain.",
@@ -932,6 +1015,7 @@
         "id": 84,
         "name": "Inamura Castle",
         "slug": "inamura-castle-awa",
+        "detail_url": "https://en.wikipedia.org/wiki/Inamura_Castle",
         "lat": 34.99644,
         "long": 139.90331,
         "description_long": "A Satomi castle in Awa traditionally attributed to construction beginning in 1486 and completed around 1491; the precise dates are uncertain.",
@@ -943,6 +1027,7 @@
         "id": 85,
         "name": "Okamoto Castle",
         "slug": "okamoto-castle-awa",
+        "detail_url": "https://en.wikipedia.org/wiki/Okamoto_Castle_(Chiba)",
         "lat": 35.05006,
         "long": 139.83531,
         "description_long": "A coastal castle in Awa later used by the Satomi and associated with their maritime defenses.",
@@ -954,6 +1039,7 @@
         "id": 86,
         "name": "Utsunomiya Castle",
         "slug": "utsunomiya-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Utsunomiya_Castle",
         "lat": 36.55444,
         "long": 139.88583,
         "description_long": "A long-established castle and administrative center of the Utsunomiya family in Shimotsuke. Later reconstructions altered its medieval form.",
@@ -965,6 +1051,7 @@
         "id": 87,
         "name": "Tobiyama Castle",
         "slug": "tobiyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Tobiyama_Castle",
         "lat": 36.55558,
         "long": 139.966,
         "description_long": "A river-terrace fortification near the Kinugawa in Shimotsuke associated with the Haga family.",
@@ -977,6 +1064,7 @@
         "id": 88,
         "name": "Mukaihaguroyama Castle",
         "slug": "mukaihaguroyama-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Mukaihaguroyama_Castle",
         "lat": 37.44539,
         "long": 139.9,
         "description_long": "A large mountain castle in Aizu built by Ashina Moriuji, with construction beginning in 1561 and completion traditionally dated to 1568.",
@@ -988,6 +1076,7 @@
         "id": 89,
         "name": "Mochibune Castle",
         "slug": "mochibune-castle",
+        "detail_url": "https://ja.wikipedia.org/wiki/持船城",
         "lat": 34.92508,
         "long": 138.35967,
         "description_long": "A coastal castle in Suruga associated with Imagawa retainers. Its construction is traditionally placed in the Tenbun era, 1532–1555.",
@@ -999,6 +1088,7 @@
         "id": 90,
         "name": "Shizuhatayama Castle",
         "slug": "shizuhatayama-castle",
+        "detail_url": "https://jcastle.info/view/Shizuhatayama_Castle",
         "lat": 34.99494,
         "long": 138.37494,
         "description_long": "A mountain fortification above Sunpu in Suruga associated with the Imagawa; its construction is commonly attributed to the early 15th century.",
@@ -1011,6 +1101,7 @@
         "id": 91,
         "name": "Tango-Fuchū",
         "slug": "tango-fuchu",
+        "detail_url": "https://en.wikipedia.org/wiki/Miyazu",
         "lat": 35.58189,
         "long": 135.19258,
         "description_long": "The historic provincial-center area of Tango near the north end of Amanohashidate, distinct from Miyazu.",
@@ -1022,6 +1113,7 @@
         "id": 92,
         "name": "Takebeyama Castle",
         "slug": "takebeyama-castle-tango",
+        "detail_url": "https://en.wikipedia.org/wiki/Isshiki_clan",
         "lat": 35.45722,
         "long": 135.29778,
         "description_long": "A mountain castle in Tango behind the Isshiki shugo residence at Hatta. The fortress is also called Hatta or Yata Castle; it is not a separate second mountain castle.",
@@ -1033,6 +1125,7 @@
         "id": 93,
         "name": "Isshiki",
         "slug": "isshiki-mikawa",
+        "detail_url": "https://en.wikipedia.org/wiki/Isshiki,_Aichi",
         "lat": 34.81667,
         "long": 137.03333,
         "description_long": "The Isshiki area in coastal Mikawa, an ancestral association of the Isshiki family. It lay near present-day Isshiki.",
@@ -1044,6 +1137,7 @@
         "id": 94,
         "name": "Kumanoshō Castle",
         "slug": "kumanosho-castle-higo",
+        "detail_url": "https://ja.wikipedia.org/wiki/隈庄城",
         "lat": 32.71092,
         "long": 130.72742,
         "description_long": "A medieval fortification at Kumanoshō in southern Higo, now in Kumamoto's Jōnan district. It is distinct from the historic Kumamoto settlement farther north.",
@@ -1055,6 +1149,7 @@
         "id": 95,
         "name": "Kumamoto",
         "slug": "kumamoto-higo",
+        "detail_url": "https://en.wikipedia.org/wiki/Kumamoto",
         "lat": 32.80306,
         "long": 130.70778,
         "description_long": "The historic settlement area of present-day Kumamoto in Higo, distinct from Kumanoshō to the south. The modern name and later Kumamoto Castle belonged to later periods.",
@@ -1066,6 +1161,7 @@
         "id": 96,
         "name": "Kazahaya",
         "slug": "kazahaya-iyo",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsuyama",
         "lat": 33.97633,
         "long": 132.77778,
         "description_long": "A coastal district of Iyo around present-day Hōjō in Matsuyama, associated with the Kōno family and maritime activity.",
@@ -1077,6 +1173,7 @@
         "id": 97,
         "name": "Kashiwabara Yakata",
         "slug": "kashiwabara-yakata-omi",
+        "detail_url": "https://en.wikipedia.org/wiki/Kyōgoku_clan",
         "lat": 35.343,
         "long": 136.40042,
         "description_long": "A Kyōgoku residence associated with Kashiwabara and Kiyotaki in northern Ōmi. The exact Kashiwabara residence site is uncertain.",
@@ -1088,6 +1185,7 @@
         "id": 98,
         "name": "Jōheiji Yakata",
         "slug": "joheiji-yakata-omi",
+        "detail_url": "https://en.wikipedia.org/wiki/Kyōgoku_fortified_residence_ruin",
         "lat": 35.39444,
         "long": 136.41083,
         "description_long": "A Kyōgoku residence and administrative complex on Mount Ibuki in northern Ōmi, established when Kyōgoku Takakiyo moved his seat there in 1505.",
@@ -1099,6 +1197,7 @@
         "id": 99,
         "name": "Ōuchi-shi Yakata",
         "slug": "ouchi-shi-yakata",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōuchi-shi_Yakata",
         "lat": 34.18411,
         "long": 131.48044,
         "description_long": "The principal residence and governmental center of the Ōuchi family in Yamaguchi, Suō. Moats and earthen defenses enclosed a complex of buildings not a later stone castle keep.\n\nArchaeological remains reveal the development of the residence and surrounding town, including substantial activity by the mid-fifteenth century. The separate Tsukiyama residence stood north of the main mansion and served ceremonial hospitality.",
@@ -1110,6 +1209,7 @@
         "id": 100,
         "name": "Tsukiyama Residence",
         "slug": "tsukiyama-residence-suo",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōuchi_clan",
         "lat": 34.18411,
         "long": 131.48044,
         "description_long": "A separate Ōuchi residence north of their main Yamaguchi mansion, associated with ceremonial hospitality. The exact Tsukiyama location is uncertain.",
@@ -1121,6 +1221,7 @@
         "id": 101,
         "name": "Akamagaseki",
         "slug": "akamagaseki",
+        "detail_url": "https://en.wikipedia.org/wiki/Shimonoseki",
         "lat": 33.95778,
         "long": 130.94139,
         "description_long": "Akamagaseki was a port in Nagato at the narrow strait between western Honshū and northern Kyūshū. Its position connected the Inland Sea with routes toward the Sea of Japan and the Asian mainland.\n\nThe settlement developed into part of modern Shimonoseki, a long-standing crossing and shipping center.",
@@ -1132,6 +1233,7 @@
         "id": 102,
         "name": "Moji Castle",
         "slug": "moji-castle",
+        "detail_url": "https://jcastle.info/view/Moji_Castle",
         "lat": 33.95806,
         "long": 130.96872,
         "description_long": "A fortification on the northern Kyūshū side of the Kanmon Strait, contested by regional powers and associated with the Ōuchi.",
@@ -1143,6 +1245,7 @@
         "id": 103,
         "name": "Mito Castle",
         "slug": "mito-castle",
+        "detail_url": "https://en.wikipedia.org/wiki/Mito_Castle",
         "lat": 36.3728,
         "long": 140.4783,
         "description_long": "A castle in Hitachi held for much of the medieval period by the Edo family and captured by the Satake in 1590.",
@@ -1154,6 +1257,7 @@
         "id": 104,
         "name": "Dazaifu",
         "slug": "dazaifu-chikuzen",
+        "detail_url": "https://en.wikipedia.org/wiki/Dazaifu,_Fukuoka",
         "lat": 33.51454,
         "long": 130.51514,
         "description_long": "The historic governmental center of Kyūshū in Chikuzen, whose surrounding area remained important after the ancient administration declined.",
@@ -1165,6 +1269,7 @@
         "id": 105,
         "name": "Tateyama Castle",
         "slug": "tateyama-castle-yonezawa",
+        "detail_url": "https://en.wikipedia.org/wiki/Tateyama_Castle_(Yonezawa)",
         "lat": 37.9222,
         "long": 140.1167,
         "description_long": "A castle associated with the Date in the Yonezawa area of Dewa. The exact site of the stronghold is uncertain.",
@@ -1176,6 +1281,7 @@
         "id": 106,
         "name": "Matsuo Castle",
         "slug": "matsuo-castle-shinano",
+        "detail_url": "https://en.wikipedia.org/wiki/Ogasawara_clan",
         "lat": 35.48731,
         "long": 137.82794,
         "description_long": "A castle near Iida in southern Shinano, associated with the Matsuo branch of the Ogasawara by the mid-15th century.",
@@ -1187,6 +1293,7 @@
         "id": 107,
         "name": "Suzuoka Castle",
         "slug": "suzuoka-castle-shinano",
+        "detail_url": "https://ja.wikipedia.org/wiki/鈴岡城",
         "lat": 35.48389,
         "long": 137.82667,
         "description_long": "A castle near Iida associated with the Suzuoka Ogasawara, a branch distinct from their Matsuo relatives.",
@@ -1199,6 +1306,7 @@
         "id": 108,
         "name": "Usuki",
         "slug": "usuki-bungo",
+        "detail_url": "https://en.wikipedia.org/wiki/Usuki",
         "lat": 33.12611,
         "long": 131.80528,
         "description_long": "A port and settlement on the Bungo Channel in eastern Bungo. The historic settlement lay near present-day Usuki.",
@@ -1210,6 +1318,7 @@
         "id": 109,
         "name": "Izumi Castle",
         "slug": "izumi-castle-satsuma",
+        "detail_url": "https://en.wikipedia.org/wiki/Izumi,_Kagoshima",
         "lat": 32.09044,
         "long": 130.35267,
         "description_long": "A fortification named in the Izumi area of northern Satsuma. The precise site of the stronghold is uncertain.",
@@ -1221,6 +1330,7 @@
         "id": 110,
         "name": "Miyakonojō Castle",
         "slug": "miyakonojo-castle-hyuga",
+        "detail_url": "https://ja.wikipedia.org/wiki/都之城",
         "lat": 31.71619,
         "long": 131.05026,
         "description_long": "A castle in southern Hyūga traditionally built in 1375 by Kitagō Yoshihisa, giving its name to the surrounding Miyakonojō area.",
@@ -1232,6 +1342,7 @@
         "id": 111,
         "name": "Isawa Yakata",
         "slug": "isawa-yakata-kai",
+        "detail_url": "https://ja.wikipedia.org/wiki/石和館",
         "lat": 35.66,
         "long": 138.63,
         "description_long": "A residence of the Kai Takeda also called Kawada Yakata. Its exact founding is disputed, with attributions to Takeda Nobumasa or Nobutora.",
@@ -1243,6 +1354,7 @@
         "id": 112,
         "name": "Tarui",
         "slug": "tarui-mino",
+        "detail_url": "https://en.wikipedia.org/wiki/Tarui,_Gifu",
         "lat": 35.3664,
         "long": 136.5381,
         "description_long": "A settlement and transit point in western Mino, on the route later known as the Nakasendō.",
@@ -1254,6 +1366,7 @@
         "id": 113,
         "name": "Ōkuwa Castle",
         "slug": "okuwa-castle-mino",
+        "detail_url": "https://ja.wikipedia.org/wiki/大桑城",
         "lat": 35.53975,
         "long": 136.767,
         "description_long": "A mountain castle in northern Mino with traditions of an earlier medieval origin; it became a Toki refuge in the 16th century.",
@@ -1265,6 +1378,7 @@
         "id": 114,
         "name": "Imagawa Yakata",
         "slug": "imagawa-yakata-suruga",
+        "detail_url": "https://en.wikipedia.org/wiki/Sunpu_Castle",
         "lat": 34.9794,
         "long": 138.3836,
         "description_long": "The Imagawa family's residence and administrative center in Sunpu. Its exact location is uncertain; the later Sunpu Castle area is only a district reference.",
@@ -1276,6 +1390,7 @@
         "id": 115,
         "name": "Ōtomo Yakata",
         "slug": "otomo-yakata-bungo",
+        "detail_url": "https://ja.wikipedia.org/wiki/大友氏遺跡",
         "lat": 33.22894,
         "long": 131.61919,
         "description_long": "The Ōtomo fortified residence in Funai, Bungo, distinct from the later Funai Castle. The residence dates to the later 14th century.",
@@ -1287,6 +1402,7 @@
         "id": 116,
         "name": "Battle of Goryō",
         "slug": "battle-of-goryo-1467",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1467-02-22T12:00:00Z",
         "startDatePrecision": "day",
         "endDate": "1467-02-23T12:00:00Z",
@@ -1302,6 +1418,7 @@
         "id": 117,
         "name": "Battle of Kamigyō",
         "slug": "battle-of-kamigyo-1467",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1467-06-27T12:00:00Z",
         "startDatePrecision": "day",
         "endDate": "1467-06-28T12:00:00Z",
@@ -1317,6 +1434,7 @@
         "id": 118,
         "name": "Battle of Higashi-Iwakura",
         "slug": "battle-of-higashi-iwakura-1467",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1467-10-16T12:00:00Z",
         "startDatePrecision": "day",
         "endDate": "1467-10-29T12:00:00Z",
@@ -1332,6 +1450,7 @@
         "id": 119,
         "name": "Battle of Shōkoku-ji",
         "slug": "battle-of-shokokuji-1467",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1467-10-30T12:00:00Z",
         "startDatePrecision": "day",
         "endDate": "1467-10-31T12:00:00Z",
@@ -1347,6 +1466,7 @@
         "id": 120,
         "name": "First Siege of Kannonji Castle",
         "slug": "first-siege-of-kannonji-castle-1468",
+        "detail_url": "https://en.wikipedia.org/wiki/Kannonji_Castle",
         "startDate": "1468-04-23T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 35.145444,
@@ -1360,6 +1480,7 @@
         "id": 121,
         "name": "Capture of Funaokayama Castle",
         "slug": "capture-of-funaokayama-castle-1468",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1468-09-01T12:00:00Z",
         "startDatePrecision": "month",
         "lat": 35.039,
@@ -1373,6 +1494,7 @@
         "id": 122,
         "name": "Hōrin-ji Bridge Campaign",
         "slug": "horinji-bridge-campaign-1468",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1468-09-01T12:00:00Z",
         "startDatePrecision": "month",
         "lat": 35.010236,
@@ -1386,6 +1508,7 @@
         "id": 123,
         "name": "Second Siege of Kannonji Castle",
         "slug": "second-siege-of-kannonji-castle-1468",
+        "detail_url": "https://en.wikipedia.org/wiki/Kannonji_Castle",
         "startDate": "1468-12-21T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 35.145444,
@@ -1399,6 +1522,7 @@
         "id": 124,
         "name": "Attack on Shiba Yakushidō",
         "slug": "attack-on-shiba-yakushido-1469",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1469-04-01T12:00:00Z",
         "startDatePrecision": "month",
         "lat": 35.029,
@@ -1412,6 +1536,7 @@
         "id": 125,
         "name": "Battle of Nishioka",
         "slug": "battle-of-nishioka-1469",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1469-06-02T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 34.94861,
@@ -1425,6 +1550,7 @@
         "id": 126,
         "name": "Siege of Wakae Castle",
         "slug": "siege-of-wakae-castle-1470",
+        "detail_url": "https://jcastle.info/view/Wakae_Castle",
         "startDate": "1470-08-30T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 34.654472,
@@ -1438,6 +1564,7 @@
         "id": 127,
         "name": "Fighting around Kizu",
         "slug": "fighting-around-kizu-1470",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1470-08-01T12:00:00Z",
         "startDatePrecision": "month",
         "lat": 34.730661,
@@ -1451,6 +1578,7 @@
         "id": 128,
         "name": "Capture of Dakeyama Castle",
         "slug": "capture-of-dakeyama-castle-1477",
+        "detail_url": "https://ja.wikipedia.org/wiki/嶽山城",
         "startDate": "1477-11-14T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 34.465806,
@@ -1464,6 +1592,7 @@
         "id": 129,
         "name": "Battle of Wakae Castle",
         "slug": "battle-of-wakae-castle-1477",
+        "detail_url": "https://jcastle.info/view/Wakae_Castle",
         "startDate": "1477-11-14T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 34.654472,
@@ -1477,6 +1606,7 @@
         "id": 130,
         "name": "Attack on Kizu Castle",
         "slug": "attack-on-kizu-castle-1477",
+        "detail_url": "https://en.wikipedia.org/wiki/Ōnin_War",
         "startDate": "1477-11-18T12:00:00Z",
         "startDatePrecision": "day",
         "lat": 34.730661,
@@ -1490,6 +1620,7 @@
         "id": 131,
         "name": "Capture of Dakeyama Castle",
         "slug": "capture-of-dakeyama-castle-1471",
+        "detail_url": "https://ja.wikipedia.org/wiki/嶽山城",
         "startDate": "1471-01-01T12:00:00Z",
         "startDatePrecision": "year",
         "lat": 34.465806,
@@ -1509,7 +1640,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E5%B4%8E%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Tsuchizaki_Minato,_Akita"
     },
     {
         "id": 133,
@@ -1521,7 +1652,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%83%BD%E4%BB%A3%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Noshiro,_Akita"
     },
     {
         "id": 134,
@@ -1533,7 +1664,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%BD%A2%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Yamagata,_Yamagata"
     },
     {
         "id": 135,
@@ -1545,7 +1676,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%85%92%E7%94%B0%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Sakata,_Yamagata"
     },
     {
         "id": 136,
@@ -1557,7 +1688,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%A9%E7%AB%A5%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Tendō,_Yamagata"
     },
     {
         "id": 137,
@@ -1569,7 +1700,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B5%AA%E5%B2%A1%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Namioka,_Aomori"
     },
     {
         "id": 138,
@@ -1581,7 +1712,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B2%B9%E5%B7%9D%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Aburakawa_Station"
     },
     {
         "id": 139,
@@ -1593,7 +1724,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%88%B8%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Sannohe,_Aomori"
     },
     {
         "id": 140,
@@ -1605,7 +1736,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%85%AB%E6%88%B8%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Hachinohe"
     },
     {
         "id": 141,
@@ -1617,7 +1748,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%81%A0%E9%87%8E%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Tōno,_Iwate"
     },
     {
         "id": 142,
@@ -1629,7 +1760,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%8F%96%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Takatori,_Nara"
     },
     {
         "id": 143,
@@ -1641,7 +1772,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%92%8C%E5%85%AB%E6%9C%A8%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Kashihara,_Nara"
     },
     {
         "id": 144,
@@ -1653,7 +1784,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E4%BA%95%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Kashihara,_Nara"
     },
     {
         "id": 145,
@@ -1665,7 +1796,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%A4%A8%E5%B1%B1%E5%9F%8E"
+        "detail_url": "https://en.wikipedia.org/wiki/Tateyama,_Chiba"
     },
     {
         "id": 146,
@@ -1677,7 +1808,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%9D%A1%20(%E9%A4%A8%E5%B1%B1%E5%B8%82)"
+        "detail_url": "https://en.wikipedia.org/wiki/Tateyama,_Chiba"
     },
     {
         "id": 147,
@@ -1689,7 +1820,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%88%BF%E5%8B%9D%E5%B1%B1%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Kyonan,_Chiba"
     },
     {
         "id": 148,
@@ -1701,7 +1832,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%88%BF%E5%A4%A9%E6%B4%A5%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Amatsukominato,_Chiba"
     },
     {
         "id": 149,
@@ -1713,7 +1844,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%AA%95%E7%94%9F%E5%AF%BA%20(%E9%B4%A8%E5%B7%9D%E5%B8%82)"
+        "detail_url": "https://en.wikipedia.org/wiki/Amatsukominato,_Chiba"
     },
     {
         "id": 150,
@@ -1725,7 +1856,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AE%87%E9%83%BD%E5%AE%AE%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Utsunomiya"
     },
     {
         "id": 151,
@@ -1737,7 +1868,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%A0%83%E6%9C%A8%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Tochigi_(city)"
     },
     {
         "id": 152,
@@ -1749,7 +1880,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E7%9C%9F%E5%B2%A1%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Mooka,_Tochigi"
     },
     {
         "id": 153,
@@ -1761,7 +1892,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E8%8B%A5%E6%9D%BE%E5%9F%8E"
+        "detail_url": "https://en.wikipedia.org/wiki/Aizuwakamatsu"
     },
     {
         "id": 154,
@@ -1773,7 +1904,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%96%9C%E5%A4%9A%E6%96%B9%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Kitakata,_Fukushima"
     },
     {
         "id": 155,
@@ -1785,7 +1916,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BC%9A%E6%B4%A5%E7%94%B0%E5%B3%B6%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Tajima,_Fukushima"
     },
     {
         "id": 156,
@@ -1797,7 +1928,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B1%9F%E5%B0%BB%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Ejiri-juku"
     },
     {
         "id": 157,
@@ -1809,7 +1940,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B8%85%E6%B0%B4%E6%B8%AF"
+        "detail_url": "https://en.wikipedia.org/wiki/Shimizu-ku,_Shizuoka"
     },
     {
         "id": 158,
@@ -1821,7 +1952,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%97%A4%E6%9E%9D%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Fujieda-juku"
     },
     {
         "id": 159,
@@ -1833,7 +1964,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B3%B6%E7%94%B0%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Shimada-juku"
     },
     {
         "id": 160,
@@ -1845,7 +1976,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E8%88%9E%E9%B6%B4%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Maizuru"
     },
     {
         "id": 161,
@@ -1857,7 +1988,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%90%89%E8%89%AF%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Kira,_Aichi"
     },
     {
         "id": 162,
@@ -1869,7 +2000,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%B0%BE%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Nishio,_Aichi"
     },
     {
         "id": 163,
@@ -1881,7 +2012,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%8F%8A%E6%B1%A0%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Kikuchi,_Kumamoto"
     },
     {
         "id": 164,
@@ -1893,7 +2024,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://www.openstreetmap.org/node/8681807085"
+        "detail_url": "https://en.wikipedia.org/wiki/Tamana,_Kumamoto"
     },
     {
         "id": 165,
@@ -1905,7 +2036,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%81%93%E5%BE%8C%E6%B8%A9%E6%B3%89"
+        "detail_url": "https://en.wikipedia.org/wiki/Dōgo_Onsen"
     },
     {
         "id": 166,
@@ -1917,7 +2048,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BB%8A%E6%B2%BB%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Imabari,_Ehime"
     },
     {
         "id": 167,
@@ -1929,7 +2060,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%B4%A5%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Mitsuhama,_Ehime"
     },
     {
         "id": 168,
@@ -1941,7 +2072,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Nagahama,_Shiga"
     },
     {
         "id": 169,
@@ -1953,7 +2084,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%86%92%E4%BA%95%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Samegai-juku"
     },
     {
         "id": 170,
@@ -1965,7 +2096,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%8E%9F%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Kashiwabara-juku"
     },
     {
         "id": 171,
@@ -1977,7 +2108,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%BA%83%E7%80%AC%E7%94%BA%20(%E5%B3%B6%E6%A0%B9%E7%9C%8C)"
+        "detail_url": "https://en.wikipedia.org/wiki/Hirose,_Shimane"
     },
     {
         "id": 172,
@@ -1989,7 +2120,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AE%89%E6%9D%A5%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Yasugi,_Shimane"
     },
     {
         "id": 173,
@@ -2001,7 +2132,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%B1%B1%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Takayama,_Gifu"
     },
     {
         "id": 174,
@@ -2013,7 +2144,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%98%B2%E5%BA%9C%E5%A4%A9%E6%BA%80%E5%AE%AE"
+        "detail_url": "https://en.wikipedia.org/wiki/Hōfu_Tenmangū"
     },
     {
         "id": 175,
@@ -2025,7 +2156,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://www.openstreetmap.org/way/1426797272"
+        "detail_url": "https://en.wikipedia.org/wiki/Hōfu,_Yamaguchi"
     },
     {
         "id": 176,
@@ -2037,7 +2168,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E9%99%B8%E5%A4%AA%E7%94%B0%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Hitachiōta,_Ibaraki"
     },
     {
         "id": 177,
@@ -2049,7 +2180,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%88%B8%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Mito,_Ibaraki"
     },
     {
         "id": 178,
@@ -2061,7 +2192,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%82%A3%E7%8F%82%E6%B9%8A%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Hitachinaka"
     },
     {
         "id": 179,
@@ -2073,7 +2204,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%B9%BF%E5%B6%8B%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Kashima,_Ibaraki"
     },
     {
         "id": 180,
@@ -2085,7 +2216,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%B3%80%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Saga_(city)"
     },
     {
         "id": 181,
@@ -2097,7 +2228,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%94%90%E6%B4%A5%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Karatsu,_Saga"
     },
     {
         "id": 182,
@@ -2109,7 +2240,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%A2%81%E5%B7%9D%E9%A7%85%20(%E7%A6%8F%E5%B3%B6%E7%9C%8C)"
+        "detail_url": "https://en.wikipedia.org/wiki/Yanagawa,_Fukushima"
     },
     {
         "id": 183,
@@ -2121,7 +2252,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E7%A6%8F%E5%B3%B6%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Fukushima_(city)"
     },
     {
         "id": 184,
@@ -2133,7 +2264,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E7%B1%B3%E6%B2%A2%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Yonezawa"
     },
     {
         "id": 185,
@@ -2145,7 +2276,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%9F%B3%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Shiroishi,_Miyagi"
     },
     {
         "id": 186,
@@ -2157,7 +2288,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E6%9C%AC%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Matsumoto,_Nagano"
     },
     {
         "id": 187,
@@ -2169,7 +2300,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%A3%AF%E7%94%B0%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Iida,_Nagano"
     },
     {
         "id": 188,
@@ -2181,7 +2312,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%96%84%E5%85%89%E5%AF%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Zenkō-ji"
     },
     {
         "id": 189,
@@ -2193,7 +2324,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E7%94%B0%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Hita,_Ōita"
     },
     {
         "id": 190,
@@ -2205,7 +2336,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B9%85%E7%95%99%E7%B1%B3%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Kurume"
     },
     {
         "id": 191,
@@ -2217,7 +2348,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%9D%8A%E6%B4%A5"
+        "detail_url": "https://en.wikipedia.org/wiki/Minamisatsuma"
     },
     {
         "id": 192,
@@ -2229,7 +2360,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E8%96%A9%E6%91%A9%E5%B7%9D%E5%86%85%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Satsumasendai"
     },
     {
         "id": 193,
@@ -2241,7 +2372,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E9%83%BD%E5%9F%8E%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Miyakonojō"
     },
     {
         "id": 194,
@@ -2253,7 +2384,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B2%B9%E6%B4%A5%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Nichinan,_Miyazaki"
     },
     {
         "id": 195,
@@ -2265,7 +2396,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E7%94%B2%E5%BA%9C%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Kōfu"
     },
     {
         "id": 196,
@@ -2277,7 +2408,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AF%8C%E5%A3%AB%E5%90%89%E7%94%B0%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Fujiyoshida"
     },
     {
         "id": 197,
@@ -2289,7 +2420,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E6%B5%9C%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Obama,_Fukui"
     },
     {
         "id": 198,
@@ -2301,7 +2432,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B8%8B%E7%A5%87%E5%9C%92%E9%A7%85"
+        "detail_url": "https://en.wikipedia.org/wiki/Asaminami-ku,_Hiroshima"
     },
     {
         "id": 199,
@@ -2313,7 +2444,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%8F%AF%E9%83%A8%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Asakita-ku,_Hiroshima"
     },
     {
         "id": 200,
@@ -2325,7 +2456,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B2%90%E9%98%9C%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Gifu"
     },
     {
         "id": 201,
@@ -2337,7 +2468,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%9E%A3%E5%B8%82"
+        "detail_url": "https://en.wikipedia.org/wiki/Ōgaki"
     },
     {
         "id": 202,
@@ -2349,7 +2480,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%8A%A0%E7%B4%8D%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Kanō-juku"
     },
     {
         "id": 203,
@@ -2445,7 +2576,7 @@
         "founded": null,
         "size": 2,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E5%93%81%E5%B7%9D%E5%AE%BF"
+        "detail_url": "https://en.wikipedia.org/wiki/Shinagawa-juku"
     },
     {
         "id": 211,
@@ -2481,7 +2612,7 @@
         "founded": null,
         "size": 1,
         "node_type_id": 1,
-        "detail_url": "https://ja.wikipedia.org/wiki/%E6%A1%91%E6%8A%98%E7%94%BA"
+        "detail_url": "https://en.wikipedia.org/wiki/Koori,_Fukushima"
     },
     {
         "id": 214,

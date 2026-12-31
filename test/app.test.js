@@ -66,15 +66,16 @@ test('contexts endpoint returns context fields and associated view summaries', a
         makeContext({
           id: 'context-1', name: 'Japan', slug: 'japan', time_range: '1467',
           description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
+          detail_url: 'https://example.com/context',
           createdAt: timestamp, updatedAt: timestamp, context_type_id: 'private-association',
           Views: [
-            { id: 'view-1', name: 'First', index: 0, timeframe: '1467 CE', description_long: 'First view', slug: 'not-returned' },
-            { id: 'view-2', name: 'Second', index: null, timeframe: null, description_long: null, layers: [] },
+            { id: 'view-1', name: 'First', index: 0, timeframe: '1467 CE', description_long: 'First view', detail_url: 'https://example.com/view', slug: 'not-returned' },
+            { id: 'view-2', name: 'Second', index: null, timeframe: null, description_long: null, detail_url: null, layers: [] },
           ],
         }),
         makeContext({
           id: 'context-2', name: 'Empty', slug: 'empty', time_range: null,
-          description_long: null, center_lat: null, center_lng: null, zoom: null,
+          description_long: null, detail_url: null, center_lat: null, center_lng: null, zoom: null,
           createdAt: timestamp, updatedAt: timestamp, Views: [],
         }),
       ];
@@ -94,22 +95,23 @@ test('contexts endpoint returns context fields and associated view summaries', a
       {
         id: 'context-1', name: 'Japan', slug: 'japan', time_range: '1467',
         description_long: 'A period', center_lat: 38, center_lng: 137, zoom: 5,
+        detail_url: 'https://example.com/context',
         createdAt: timestamp, updatedAt: timestamp,
         views: [
-          { id: 'view-1', name: 'First', index: 0, timeframe: '1467 CE', description_long: 'First view' },
-          { id: 'view-2', name: 'Second', index: null, timeframe: null, description_long: null },
+          { id: 'view-1', name: 'First', index: 0, timeframe: '1467 CE', description_long: 'First view', detail_url: 'https://example.com/view' },
+          { id: 'view-2', name: 'Second', index: null, timeframe: null, description_long: null, detail_url: null },
         ],
       },
       {
         id: 'context-2', name: 'Empty', slug: 'empty', time_range: null,
-        description_long: null, center_lat: null, center_lng: null, zoom: null,
+        description_long: null, detail_url: null, center_lat: null, center_lng: null, zoom: null,
         createdAt: timestamp, updatedAt: timestamp, views: [],
       },
     ],
   });
   assert.deepEqual(options.include, [{
     association: 'Views',
-    attributes: ['id', 'name', 'index', 'timeframe', 'description_long'],
+    attributes: ['id', 'name', 'index', 'timeframe', 'description_long', 'detail_url'],
     required: false,
   }]);
   assert.ok(!options.attributes.includes('context_type_id'));

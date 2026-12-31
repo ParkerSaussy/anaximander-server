@@ -239,6 +239,7 @@ A named context with an optional time range. **Links to:** optionally
 | `slug` | varchar | Yes | Context slug. |
 | `time_range` | varchar | No | Time range as free text. |
 | `description_long` | text | No | Longer description. |
+| `detail_url` | varchar | No | Further reading, preferably in English. |
 | `context_type_id` | uuid FK → `ContextType.id` | No | Context classification. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
@@ -277,6 +278,7 @@ and the [siege of Ōsaka](https://en.wikipedia.org/wiki/Siege_of_Osaka).
 | `name` | varchar | Yes | View name. |
 | `slug` | varchar | Yes | View slug. |
 | `description_long` | text | No | Event background and historical significance. |
+| `detail_url` | varchar | No | Further reading, preferably in English. |
 | `timeframe` | varchar | No | Timeframe associated with the view, as free text. |
 | `convention` | enum (`CE`, `BCE`, `BC`, `AD`) | No | Era convention. |
 | `index` | integer | No | Optional view index value; not a database index. |

@@ -363,7 +363,7 @@ test('data3 settlements have separate nodes and the requested regional clan link
             assert.equal(node.node_type_id, settlementType, slug);
             assert.equal(instance.node_id, node.id, slug);
             assert.equal(node.founded, null, slug);
-            assert.match(node.detail_url, /^https:\/\/(?:ja\.wikipedia\.org|www\.openstreetmap\.org)\//, slug);
+            assert.match(node.detail_url, /^https:\/\/(?:en|ja)\.wikipedia\.org\//, slug);
             assert.doesNotMatch(`${node.description_long} ${instance.description_long}`, /\bdata\d*\.txt\b|the list's/i, slug);
             assert.deepEqual(
                 layerNodes.filter((link) => link.node_instance_id === instance.id)

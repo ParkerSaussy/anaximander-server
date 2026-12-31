@@ -29,6 +29,7 @@ function fakeDatabase() {
         'slug', 'name', 'context_type_id', 'center_lat', 'view_type_id', 'context_id',
         'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson', 'color', 'label_icon_url',
         'icon_name', 'lat', 'long', 'size', 'node_type_id', 'node_id', 'alternate_spellings',
+        'parent_layer_instance_id',
     ].map((key) => [key, { type: { key: key === 'center_lat' ? 'FLOAT' : 'STRING' } }]));
     attributes.startDate = { type: { key: 'DATE' } };
     const models = {};
@@ -42,6 +43,9 @@ function fakeDatabase() {
             },
             async bulkCreate(rows) {
                 for (const row of rows) this.rows.push({ ...structuredClone(row), id: `${name}-${this.rows.length + 1}` });
+            },
+            async update(values, { where }) {
+                Object.assign(this.rows.find((row) => row.id === where.id), values);
             },
         };
     }
@@ -109,6 +113,22 @@ test('seeding maps references, preserves metadata and can be verified or repeate
     assert.equal(db.models.Node.rows.length, 1);
 });
 
+test('layer instance parents are translated to database IDs and verified', async () => {
+    const db = fakeDatabase();
+    const data = fixture();
+    const [parent] = data['layer-instance'];
+    // The child comes first to show that order does not matter.
+    data['layer-instance'].unshift({ ...parent, id: 2, slug: 'branch', parent_layer_instance_id: 1 });
+    await seedDatabase(db, data);
+    const [child, stored] = db.models.LayerInstance.rows;
+    assert.equal(child.parent_layer_instance_id, stored.id);
+    await seedDatabase(db, data, { verifyOnly: true });
+    child.parent_layer_instance_id = null;
+    await assert.rejects(seedDatabase(db, data), /differs in parent_layer_instance_id/);
+    data['layer-instance'][0].parent_layer_instance_id = 99;
+    await assert.rejects(seedDatabase(db, data), /Invalid parent reference/);
+});
+
 test('direct view links validate references, duplicates and verify-only state', async () => {
     const db = fakeDatabase();
     const data = fixture();
@@ -147,6 +167,8 @@ test('Sengoku layer seeds and instances use the no-background image variant for 
         const layer = byId.get(instance.layer_id);
         assert.ok(layer, instance.slug);
         for (const record of [layer, instance]) {
+            // Clans without uploaded artwork have neither image.
+            if (record.image_url === null && record.label_icon_url === null) continue;
             assert.match(record.image_url, /^https:\/\/anaximander-images\.s3\.us-west-1\.amazonaws\.com\/layers\/[^/]+$/);
             assert.equal(record.label_icon_url, record.image_url.replace('/layers/', '/layers/no-background/'), record.slug);
         }
@@ -171,6 +193,23 @@ test('clan descriptions distinguish historical overviews from the 1467 view', ()
         for (const year of instance.description_long.matchAll(/\b(?:1[5-9]\d{2}|14[7-9]\d|146[8-9])\b/g)) {
             assert.fail(`${instance.slug} contains post-1467 date ${year[0]}`);
         }
+    }
+});
+
+test('later Sengoku instances stop at their view date and nest within one view', () => {
+    const instances = require('../seed-data/layer-instance.json');
+    const byId = new Map(instances.map((instance) => [instance.id, instance]));
+    const lastYear = { 'onin-war-aftermath': 1477, 'battle-of-sekigahara': 1600, 'siege-of-osaka': 1615 };
+    for (const view of require('../seed-data/view.json').filter((item) => lastYear[item.slug])) {
+        const own = instances.filter((instance) => instance.view_id === view.id);
+        assert.ok(own.length, view.slug);
+        for (const instance of own) {
+            const years = instance.description_long.match(/\b1[4-9]\d{2}\b/g) || [];
+            assert.ok(years.every((year) => Number(year) <= lastYear[view.slug]), instance.slug);
+        }
+    }
+    for (const instance of instances.filter((item) => item.parent_layer_instance_id)) {
+        assert.equal(byId.get(instance.parent_layer_instance_id)?.view_id, instance.view_id, instance.slug);
     }
 });
 

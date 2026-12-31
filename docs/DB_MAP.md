@@ -47,6 +47,7 @@ erDiagram
   Context o|--o{ View : contains
   ViewType o|--o{ View : classifies
   View o|--o{ LayerInstance : contains
+  LayerInstance o|--o{ LayerInstance : parent_of
   LayerInstance ||--o{ LayerInstance_NodeInstance : includes
   NodeInstance ||--o{ LayerInstance_NodeInstance : appears_in
   View ||--o{ View_NodeInstance : includes
@@ -198,6 +199,7 @@ they do not imply participation in a battle where that is not established.
 | `geojson` | jsonb | No | GeoJSON data; structure is not validated by the model. |
 | `layer_id` | uuid FK → `Layer.id` | No | Base layer. |
 | `view_id` | uuid FK → `View.id` | No | Associated view. |
+| `parent_layer_instance_id` | uuid FK → `LayerInstance.id` | No | Parent layer instance. An instance has at most one parent and may have many children; deleting a parent sets this to null. Self-parenting is rejected by the model, but longer cycles and cross-view parents are not checked. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
 

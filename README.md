@@ -352,6 +352,36 @@ in Hida have base histories only, and Kitanoshō has no early-summer 1575
 instance. Nagahama describes a developing Hashiba base rather than asserting
 all later features were already complete. This phase remains seed-only.
 
+The completion batch adds eighty more sites across Tōkai, Ise and Iga, the
+Kinai, western Honshū, Shikoku, Kyūshū and northern Japan. Across all batches,
+121 new site records account for the source inventory's missing entries.
+The [castle coverage manifest](./seed-data/sengoku-castle-coverage.json)
+resolves all 162 supplied sites to a seed node, including reused aliases:
+Satō-Kanayama uses the existing Aki Kanayama record, Kikuchi uses Waifu, and
+Kiriyama uses the existing castle above Tage Gosho. Existing records are
+preserved rather than replaced with another spelling or approximate point.
+
+Sunpu Castle is separate from the earlier Sunpu settlement and Imagawa
+residence. The Nakamura seat in Tosa uses Palace, while castles and fortified
+religious compounds use Japanese Castle. Histories distinguish earlier
+residences and defenses from later reconstructions; an event-year bound is
+not treated as a founding date. New points retain the supplied coordinates.
+
+The completion adds 103 instances across 1487–1488, 1493, 1543, 1560, 1575,
+1600 and 1614–1615. The phased import therefore adds 159 instances in total.
+Komakiyama, Yamanaka, Miyao and Nagoya in Hizen have base histories only:
+their active periods fell between available settings, or their foundation
+could not be established before the relevant view. Sunpu Castle appears only
+in 1600 and 1614, not as another copy of the earlier town or residence.
+
+Instances describe supported Japan-wide historical snapshots, not only the
+year of each castle's best-known siege. Their clan links reflect contemporary
+control; unmodeled houses are named in prose and use direct view placement.
+Later transfers are not projected backward into the early-summer 1575 setting
+or the Sekigahara crisis. Short-lived sites without a defensible contemporary
+association retain base histories only. This completion changes seeds only:
+the live database and both offline snapshots remain unchanged.
+
 For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
 modern town-center coordinates are approximate. Later or insufficiently
 verified 1467 associations are left unassigned; in particular, Sanuki's

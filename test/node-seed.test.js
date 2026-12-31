@@ -250,6 +250,87 @@ test('central castle phase keeps unmodeled holders and namesakes distinct', () =
     assert.notEqual(castle.node_type_id, settlement.node_type_id);
 });
 
+test('completed castle inventory accounts for all source sites without duplicating known aliases', () => {
+    const coverage = require('../seed-data/sengoku-castle-coverage.json');
+    assert.equal(coverage.length, 162);
+    assert.equal(new Set(coverage.map((site) => site.node_slug)).size, coverage.length);
+    for (const site of coverage) {
+        assert.ok(site.name && site.province && site.kind);
+        assert.ok(nodes.some((node) => node.slug === site.node_slug), site.name);
+    }
+    for (const slug of ['takao-castle-kaga', 'waifu-castle', 'kirisuyama-castle', 'kurokawa-castle', 'kanayama-castle-aki']) {
+        assert.equal(coverage.filter((site) => site.node_slug === slug).length, 1, slug);
+        assert.equal(nodes.filter((node) => node.slug === slug).length, 1, slug);
+    }
+});
+
+test('completed inventory distinguishes castles from earlier residences and settlements', () => {
+    const typeBySlug = Object.fromEntries(types.map((type) => [type.slug, type.id]));
+    const castle = nodes.find((node) => node.slug === 'sunpu-castle-suruga');
+    const town = nodes.find((node) => node.slug === 'sunpu');
+    const residence = nodes.find((node) => node.slug === 'imagawa-yakata-suruga');
+    assert.ok(castle && town && residence);
+    assert.equal(new Set([castle.id, town.id, residence.id]).size, 3);
+    assert.equal(castle.node_type_id, typeBySlug['japanese-castle']);
+    assert.equal(town.node_type_id, typeBySlug['town-city-settlement']);
+    assert.equal(residence.node_type_id, typeBySlug.palace);
+    assert.equal(nodes.find((node) => node.slug === 'nakamura-residence-tosa').node_type_id, typeBySlug.palace);
+    for (const [slug, earliestYear] of [['sunpu-castle-suruga', 1585], ['nijo-castle-yamashiro', 1601]]) {
+        const node = nodes.find((item) => item.slug === slug);
+        assert.ok(node, slug);
+        const contemporary = instances.filter((instance) => instance.node_id === node.id);
+        assert.ok(contemporary.length, slug);
+        assert.ok(contemporary.every((instance) => Number(instance.slug.slice(-4)) >= earliestYear), slug);
+    }
+});
+
+test('final castle instances have substantial histories and exactly one matching dated placement', () => {
+    const addedNodeIds = new Set(nodes.filter((node) => node.id > 265).map((node) => node.id));
+    const yearByView = { 1: 1467, 2: 1477, 7: 1488, 8: 1493, 9: 1543, 3: 1560, 4: 1575, 5: 1600, 6: 1615 };
+    const placements = new Set();
+    const addedInstances = instances.filter((instance) => addedNodeIds.has(instance.node_id));
+    assert.ok(addedInstances.length);
+    for (const instance of addedInstances) {
+        const parent = nodes.find((node) => node.id === instance.node_id);
+        const linkedViews = [
+            ...layerNodes.filter((link) => link.node_instance_id === instance.id)
+                .map((link) => layerInstances.find((layer) => layer.id === link.layer_instance_id).view_id),
+            ...viewNodes.filter((link) => link.node_instance_id === instance.id).map((link) => link.view_id),
+        ];
+        assert.equal(linkedViews.length, 1, instance.slug);
+        const viewId = linkedViews[0];
+        const key = `${parent.id}:${viewId}`;
+        assert.ok(!placements.has(key), `duplicate dated placement ${instance.slug}`);
+        placements.add(key);
+        const year = Number(instance.slug.match(/-(\d{4})$/)[1]);
+        assert.ok(year === yearByView[viewId] || viewId === 7 && year === 1487 || viewId === 6 && year === 1614, instance.slug);
+        assert.match(instance.description_long, new RegExp(`\\b${year}\\b`), instance.slug);
+        assert.ok((instance.description_long.match(/\b1[4-9]\d{2}\b/g) || [])
+            .every((date) => Number(date) <= yearByView[viewId]), instance.slug);
+        assert.equal(instance.description_long.split('\n\n').length, 2, instance.slug);
+        assert.ok(instance.description_long.split(/\s+/).length >= 100, instance.slug);
+        assert.notEqual(instance.description_long, parent.description_long, instance.slug);
+    }
+});
+
+test('final castle associations do not project later conquests or Sekigahara grants backward', () => {
+    for (const [slug, clan, holder] of [
+        ['iimoriyama-castle-kawachi-1560', null, /Yasumi Munefusa/],
+        ['tenjinyama-castle-bizen-1575', null, /Ura(?:g|k)ami Munekage/],
+        ['tsuneyama-castle-bizen-1575', null, /Ueno Takanori/],
+        ['okayama-castle-bizen-1600', 'ukita-clan-1600', /Ukita Hideie/],
+        ['urado-castle-tosa-1600', 'chosokabe-clan-1600', /Chōsokabe/],
+    ]) {
+        const instance = instances.find((item) => item.slug === slug);
+        assert.ok(instance, slug);
+        assert.match(instance.description_long, holder, slug);
+        const layer = clan && layerInstances.find((item) => item.slug === clan);
+        if (clan) assert.ok(layer, clan);
+        assert.deepEqual(layerNodes.filter((link) => link.node_instance_id === instance.id),
+            clan ? [{ layer_instance_id: layer.id, node_instance_id: instance.id }] : [], slug);
+    }
+});
+
 test('layer-node seeds reference existing instances without duplicate pairs', () => {
     const layerIds = new Set(layerInstances.map((layer) => layer.id));
     const nodeIds = new Set(instances.map((instance) => instance.id));

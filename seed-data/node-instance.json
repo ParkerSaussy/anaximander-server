@@ -3068,5 +3068,1344 @@
         "detail_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%80%89%E5%9F%8E_%28%E5%B0%BE%E5%BC%B5%E5%9B%BD%29",
         "image_url": null,
         "image_caption": null
+    },
+    {
+        "id": 281,
+        "node_id": 267,
+        "name": "Ōtaka Castle",
+        "slug": "otaka-castle-owari-1560",
+        "alternate_spellings": [
+            "大高城"
+        ],
+        "description_long": "At the opening of the Okehazama campaign in 1560, Ōtaka was an Imagawa-held castle in southern Owari. Its garrison was commanded by Udono Nagateru, and Matsudaira Motoyasu, serving the Imagawa, was assigned to carry supplies there. Nobunaga’s nearby forts at Marune and Washizu threatened the route, making the delivery of provisions a major tactical task before the armies met.\n\nThe castle’s position showed how the Imagawa had pushed into Owari while Nobunaga tried to contain their advance. The historical episode associated with Ōtaka was Motoyasu’s supply mission, not a siege or occupation by Tokugawa forces at the start of the battle. The garrison still answered to the Imagawa while Motoyasu served as a field commander during the campaign.",
+        "detail_url": "https://en.wikipedia.org/wiki/%C5%8Cdaka_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 282,
+        "node_id": 268,
+        "name": "Okazaki Castle",
+        "slug": "okazaki-castle-mikawa-1543",
+        "alternate_spellings": [
+            "岡崎城"
+        ],
+        "description_long": "In 1543, Okazaki was the stronghold of the Matsudaira family in Mikawa, and its principal significance was dynastic as well as military: Matsudaira Motoyasu, later Tokugawa Ieyasu, was born there. His grandfather Kiyoyasu had established the castle at this location after taking the district, replacing an earlier fortification nearby. The site linked the Matsudaira family’s local rule to the road and river crossings through central Mikawa.\n\nThe birth of Ieyasu did not mean that an independent Tokugawa state already existed. The Matsudaira had been weakened by regional rivals, and Imagawa influence over Mikawa was increasing. Okazaki remained the Matsudaira family seat, though the wider political landscape constrained its autonomy. Its later recovery by Ieyasu after the Okehazama campaign belonged to a subsequent stage, not to the arrival-of-firearms year itself.",
+        "detail_url": "https://en.wikipedia.org/wiki/Okazaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 283,
+        "node_id": 268,
+        "name": "Okazaki Castle",
+        "slug": "okazaki-castle-mikawa-1560",
+        "alternate_spellings": [
+            "岡崎城"
+        ],
+        "description_long": "At the start of the 1560 campaign, Okazaki was not yet Ieyasu’s restored seat. Imagawa authority had extended over the Matsudaira domains, and the castle remained within that sphere while Motoyasu served Imagawa Yoshimoto. He was dispatched toward Ōtaka as the armies moved toward Okehazama, leaving the castle away from the center of the immediate fighting.\n\nOkazaki’s importance came from its earlier role as the Matsudaira family base and its strategic place in Mikawa, rather than from a clash at the gates. The Imagawa retained authority over the castle as the Okehazama campaign opened; Ieyasu’s return followed Yoshimoto’s defeat. The Imagawa thus remained the relevant authority at the campaign’s outset, before Ieyasu returned to his ancestral seat.",
+        "detail_url": "https://en.wikipedia.org/wiki/Okazaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 284,
+        "node_id": 268,
+        "name": "Okazaki Castle",
+        "slug": "okazaki-castle-mikawa-1575",
+        "alternate_spellings": [
+            "岡崎城"
+        ],
+        "description_long": "By early summer 1575, Okazaki was firmly within Tokugawa Ieyasu’s Mikawa power base. After returning to the castle in the wake of Okehazama, Ieyasu had used it as his seat until he shifted his headquarters to Hamamatsu in 1570. His eldest son, Matsudaira Nobuyasu, was left in charge, so the castle retained a direct connection to the ruling family even while Ieyasu campaigned elsewhere.\n\nOkazaki lay west of the Nagashino battlefield and was not itself the scene of the 1575 siege. Its role was that of an established administrative and military center in Ieyasu’s home province, supporting the Tokugawa position as the Oda–Tokugawa alliance moved against Katsuyori. Nobuyasu remained castellan through the Nagashino campaign; the later succession of Tokugawa retainers followed his death.",
+        "detail_url": "https://en.wikipedia.org/wiki/Okazaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 285,
+        "node_id": 269,
+        "name": "Nagashino Castle",
+        "slug": "nagashino-castle-mikawa-1560",
+        "alternate_spellings": [
+            "長篠城"
+        ],
+        "description_long": "During the opening of the Okehazama campaign in 1560, Nagashino remained in the hands of the Suganuma family, who had built and held it for the Imagawa. It guarded the northeastern edge of Imagawa influence in Mikawa, where the road system connected the coastal provinces to southern Shinano. The castle’s steep river junction made it a useful frontier post even though the central confrontation between Yoshimoto and Nobunaga took place much farther west.\n\nThe Suganuma allegiance had not yet shifted to Tokugawa Ieyasu at this early-summer point. The Suganuma allegiance shifted only after the Imagawa defeat, as their later contest with Takeda Shingen unfolded. In 1560 the fortress belonged to the Imagawa network, with its local Suganuma castellan maintaining a position that became a contested gateway into northern Mikawa in later campaigns.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nagashino_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 286,
+        "node_id": 269,
+        "name": "Nagashino Castle",
+        "slug": "nagashino-castle-mikawa-1575",
+        "alternate_spellings": [
+            "長篠城"
+        ],
+        "description_long": "In early summer 1575, Nagashino was a Tokugawa-held castle commanded by Okudaira Nobumasa. Ieyasu had recovered it after Shingen’s death, replacing the Suganuma garrison after Nobumasa’s break with the Takeda. The castle’s river cliffs and position at the meeting of roads made it a strong defensive point, but Katsuyori’s army surrounded it in May. A small garrison held out and sent a messenger to request relief.\n\nThe Battle of Nagashino formed the climax of this immediate crisis: Oda Nobunaga and Tokugawa Ieyasu’s combined force fought to relieve the besieged stronghold, and the Takeda withdrew. The castle’s role in the battle was direct, not merely nearby. Its garrison survived the siege; abandonment of the site and construction of Shinshiro Castle followed in the aftermath.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nagashino_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 287,
+        "node_id": 270,
+        "name": "Yoshida Castle (Mikawa)",
+        "slug": "yoshida-castle-mikawa-1560",
+        "alternate_spellings": [
+            "吉田城"
+        ],
+        "description_long": "At the start of the Okehazama campaign, Yoshida remained an Imagawa stronghold in eastern Mikawa. Built by a retainer of Imagawa Ujichika, it guarded a crucial river crossing and the eastern province. Ieyasu later took the castle and appointed Sakai Tadatsugu as castellan. The garrison guarded the river crossing while Yoshimoto led his army west.\n\nThe site’s value in 1560 lay in the Imagawa’s broader provincial network. Its position on the Toyokawa gave the holder leverage over traffic between Mikawa and Tōtōmi, even though Yoshida was not itself a battlefield in the Okehazama engagement. The Imagawa still held Yoshida before Yoshimoto’s defeat and Ieyasu’s subsequent expansion.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yoshida_Castle_%28Mikawa_Province%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 288,
+        "node_id": 270,
+        "name": "Yoshida Castle (Mikawa)",
+        "slug": "yoshida-castle-mikawa-1575",
+        "alternate_spellings": [
+            "吉田城"
+        ],
+        "description_long": "By the early summer of 1575, Yoshida had been under Tokugawa control for a decade. Ieyasu had taken the castle in 1565, and Sakai Tadatsugu initially served as its castellan. Its river crossing and access to the Tōkaidō helped secure the Tokugawa’s eastern flank while their forces joined Nobunaga against Takeda Katsuyori at Nagashino.\n\nYoshida was not the besieged fortress in that battle, but it formed part of the wider network of Tokugawa-held sites supporting the campaign. The castle town and its approaches remained valuable for moving forces through Mikawa and into Tōtōmi. The later handover to Ikeda Terumasa followed Ieyasu’s move to the Kantō.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yoshida_Castle_%28Mikawa_Province%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 289,
+        "node_id": 270,
+        "name": "Yoshida Castle (Mikawa)",
+        "slug": "yoshida-castle-mikawa-1600",
+        "alternate_spellings": [
+            "吉田城"
+        ],
+        "description_long": "At the Sekigahara crisis in 1600, Yoshida was held by Ikeda Terumasa, who had received it from Toyotomi Hideyoshi after Ieyasu’s move east. Terumasa’s residence and castle works had transformed the site into a larger political center, and his ambitious reconstruction had advanced its defenses and town without adding a central keep. The Ikeda household still controlled Yoshida at the opening of the campaign.\n\nTerumasa ultimately supported the eastern coalition, but the later reward and transfer to Himeji followed the battle and did not describe the castle’s pre-battle ownership. For this date, Yoshida remained his Mikawa seat, with the Tōkaidō crossing and local town under his authority. Terumasa’s transfer to Himeji followed the campaign; Yoshida remained his Mikawa seat during the crisis.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yoshida_Castle_%28Mikawa_Province%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 290,
+        "node_id": 271,
+        "name": "Hamamatsu Castle",
+        "slug": "hamamatsu-castle-totomi-1575",
+        "alternate_spellings": [
+            "浜松城"
+        ],
+        "description_long": "In early summer 1575, Hamamatsu was Tokugawa Ieyasu’s principal headquarters in Tōtōmi. He had shifted his seat from Okazaki in 1570 and built a stronger castle on and beside the earlier Hikuma fort. From this inland base, Ieyasu directed campaigns along the Tōkaidō and supported the defense of the eastern Mikawa frontier. The castle’s elevated site and linked baileys provided a command center while his forces joined Nobunaga against the Takeda.\n\nHamamatsu was not the location of the Nagashino siege, but it was Ieyasu’s home base during the battle-year campaign. He had retreated there after the 1573 defeat at Mikatagahara, a distinct earlier event, and continued to rule from Hamamatsu in 1575. He continued to rule from Hamamatsu until his later move to Sunpu, and the castle remained his command center in Tōtōmi.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hamamatsu_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 291,
+        "node_id": 272,
+        "name": "Takatenjin Castle",
+        "slug": "takatenjin-castle-totomi-1560",
+        "alternate_spellings": [
+            "高天神城"
+        ],
+        "description_long": "In early summer 1560, Takatenjin stood within Imagawa-controlled Tōtōmi. The castle’s older local lords had been displaced, and Imagawa Yoshimoto had entrusted the fortress to the Ogasawara family. Its position on a steep mountain overlooking access toward the Tōkaidō made it an important key to the eastern province, even though the Okehazama fighting took place well to the west.\n\nTokugawa Ieyasu had not yet taken the castle in this setting. After the Imagawa defeat, control of Tōtōmi became contested, and Ieyasu later left Ogasawara Nagatada in place as castellan. The castle in 1560 remained part of Yoshimoto’s regional defense, with its natural cliffs and narrow mountain approaches limiting the access of hostile armies.",
+        "detail_url": "https://en.wikipedia.org/wiki/Takatenjin_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 292,
+        "node_id": 272,
+        "name": "Takatenjin Castle",
+        "slug": "takatenjin-castle-totomi-1575",
+        "alternate_spellings": [
+            "高天神城"
+        ],
+        "description_long": "At the beginning of summer 1575, Takatenjin was in Takeda hands. Katsuyori had taken the castle the previous year after Shingen’s unsuccessful attempt in 1571, winning a prestigious foothold deep in Tōtōmi. The eastern and western peaks had been connected into a stronger mountain position, and the heights allowed the Takeda garrison to defend the approaches with relatively few routes of access.\n\nThe castle’s control had not yet returned to Ieyasu. Although the Takeda suffered a major defeat at Nagashino in 1575, the Tokugawa isolation campaign against Takatenjin unfolded in later years and culminated only in years later. Katsuyori retained the fortress before the Tokugawa starvation siege and its fall. Its survival as a Takeda-held strongpoint after the Nagashino engagement showed that the outcome of one battle did not immediately erase every Takeda position in Tōtōmi.",
+        "detail_url": "https://en.wikipedia.org/wiki/Takatenjin_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 293,
+        "node_id": 273,
+        "name": "Futamata Castle",
+        "slug": "futamata-castle-totomi-1560",
+        "alternate_spellings": [
+            "二俣城"
+        ],
+        "description_long": "In early summer 1560, Futamata was held by the Matsui, who served the Imagawa. The castle had been an Imagawa foundation for more than half a century and guarded the river junction and inland approaches through Tōtōmi. Its placement among the Tenryū waterways gave the holder control of an important route from the province’s coast toward southern Shinano.\n\nFutamata had not yet passed to Tokugawa Ieyasu or the Takeda. During the Okehazama campaign it remained part of the Imagawa network supporting Yoshimoto’s territorial position, before later becoming a contested Tokugawa–Takeda frontier fortress. Its garrison guarded a strategic inland crossing and the approaches toward southern Shinano.",
+        "detail_url": "https://en.wikipedia.org/wiki/Futamata_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 294,
+        "node_id": 273,
+        "name": "Futamata Castle",
+        "slug": "futamata-castle-totomi-1575",
+        "alternate_spellings": [
+            "二俣城"
+        ],
+        "description_long": "At the start of summer 1575, Futamata remained a Takeda-held castle. Shingen had captured it after cutting its water supply, and Katsuyori retained the garrison through the Nagashino campaign. The stronghold controlled the Tenryū valley and threatened Tokugawa communications through Tōtōmi.\n\nFutamata remained under Takeda control after the battle, despite Katsuyori’s defeat. The Tokugawa siege and surrender came later. The Oda–Tokugawa victory at Nagashino left no immediate occupation of the valley, and Katsuyori’s remaining forces still used Futamata to guard approaches from the north. Its mountain defenses and river access kept Tokugawa forces from using the valley as an easy northern corridor, while the garrison secured this strategic approach.",
+        "detail_url": "https://en.wikipedia.org/wiki/Futamata_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 295,
+        "node_id": 274,
+        "name": "Kakegawa Castle",
+        "slug": "kakegawa-castle-totomi-1560",
+        "alternate_spellings": [
+            "掛川城"
+        ],
+        "description_long": "During the opening of the Okehazama campaign in 1560, Kakegawa was a stronghold of the Imagawa-aligned Asahina family. It guarded the eastern part of Tōtōmi and a major stopping point on the Tōkaidō, preserving the Imagawa’s reach beyond their Suruga heartland. The castle had not yet been besieged by Tokugawa Ieyasu, and Asahina control remained intact at this point.\n\nThe castle’s distance from the battle did not diminish its importance to the Imagawa position. It formed a secure regional center from which the Asahina could govern the eastern province. The five-month siege and transfer to Ieyasu followed the Imagawa defeat. Kakegawa remained a functioning Imagawa outpost at the height of Yoshimoto’s campaign, before his successors lost their hold on Tōtōmi.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kakegawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 296,
+        "node_id": 274,
+        "name": "Kakegawa Castle",
+        "slug": "kakegawa-castle-totomi-1575",
+        "alternate_spellings": [
+            "掛川城"
+        ],
+        "description_long": "By early summer 1575, Kakegawa had belonged to Tokugawa Ieyasu for several years. Asahina Yasutomo surrendered the castle after the later siege, ending the Imagawa hold over this key Tōtōmi route. The Tokugawa retained it despite the province’s ongoing conflict with the Takeda, making it a secure administrative and logistical center while Ieyasu campaigned near Nagashino.\n\nThe castle did not change hands as a result of the Battle of Nagashino. Its strategic value derived from the Tōkaidō road and its position within the Tokugawa-controlled part of Tōtōmi. The later transfer to Kazutoyo Yamauchi followed Ieyasu’s after Ieyasu’s move to the Kantō relocation, not the events of 1575. Kakegawa remained an established Tokugawa possession, distinct from its former Imagawa role and its later reconstruction under Toyotomi-appointed lords.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kakegawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 297,
+        "node_id": 275,
+        "name": "Sunpu Castle",
+        "slug": "sunpu-castle-suruga-1600",
+        "alternate_spellings": [
+            "駿府城"
+        ],
+        "description_long": "Sunpu Castle passed to Nakamura Kazuuji after Tokugawa Ieyasu moved to the Kantō. Kazuuji, a Toyotomi retainer, controlled the fortress and surrounding Suruga as a guard against Tokugawa expansion. He pledged to the eastern coalition but died on 25 August 1600, before the main Sekigahara engagement. His son and heir Kazutada then succeeded to the Nakamura house and its position at Sunpu.\n\nThe castle remained under Nakamura authority during the crisis, even as Kazutada joined the eastern army in Mino. The postwar settlement transferred him to Hōki and returned Sunpu to Tokugawa control. The fortress was Ieyasu’s late-sixteenth-century castle, built beside the earlier Imagawa center, rather than the Imagawa residence itself. Its great keep and enlarged moat system belonged to later rebuilding.",
+        "detail_url": "https://en.wikipedia.org/wiki/Sunpu_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 298,
+        "node_id": 275,
+        "name": "Sunpu Castle",
+        "slug": "sunpu-castle-suruga-1614",
+        "alternate_spellings": [
+            "駿府城"
+        ],
+        "description_long": "In 1614, Sunpu served as Tokugawa Ieyasu’s retirement headquarters. He had taken up residence there after Sekigahara and built a shadow administration while his son Hidetada held the shogunal title in Edo. The castle had been substantially rebuilt in later, including a triple moat system, keep and palace; after a fire in 1610 it was reconstructed on an even grander scale.\n\nIeyasu remained the senior Tokugawa authority during the campaign against Osaka, although the siege itself took place far from Sunpu. The site functioned as a center of governance and an important Tokugawa residence, not merely a provincial fortress. The shogunate kept formal rule in Edo while Ieyasu retained influence from Sunpu. The later administration of the domain after his death in later had not yet begun.",
+        "detail_url": "https://en.wikipedia.org/wiki/Sunpu_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 299,
+        "node_id": 276,
+        "name": "Kōkokuji Castle",
+        "slug": "kokokuji-castle-suruga-1487",
+        "alternate_spellings": [
+            "興国寺城"
+        ],
+        "description_long": "Around 1487, Kōkokuji was an Imagawa frontier castle entrusted to Ise Shinkurō, the future Hōjō Sōun. He had become involved in a succession crisis after Imagawa Yoshitada’s death, supporting the claim of the young Ujichika against a regent who refused to yield power. Once Ujichika prevailed, he appointed Shinkurō castellan at Kōkokuji. The appointment placed an able political operator at an important eastern approach to Suruga.\n\nShinkurō remained an Imagawa retainer; the Hōjō name became associated with his descendants and legacy. He served Ujichika and helped secure the succession. The castle’s role in the 1487–88 setting was therefore both military and political, linking the Imagawa succession to the future rise of Sōun without confusing those identities.",
+        "detail_url": "https://en.wikipedia.org/wiki/K%C5%8Dkokuji_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 300,
+        "node_id": 277,
+        "name": "Nirayama Castle",
+        "slug": "nirayama-castle-izu-1493",
+        "alternate_spellings": [
+            "韮山城"
+        ],
+        "description_long": "In 1493, Nirayama was Hōjō Sōun’s principal base in Izu. He had seized the site in 1491 amid the collapse of the Horigoe Ashikaga government and was fortifying it as a center for his expansion across the peninsula. From this hilltop stronghold he organized the consolidation of Izu and the first stages of his power in neighboring Sagami. The castle’s position near the base of the peninsula linked inland routes with the coastal approaches.\n\nNirayama remained Sōun’s seat until his later transfer of the principal base to Odawara. Here “Hōjō” referred to the later dynasty founded by Sōun, not the much older Kamakura Hōjō regents. The castle was an active political residence as much as a defensive work, anchoring the new power that emerged from the Meiō upheavals and began reshaping the Kantō region.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nirayama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 301,
+        "node_id": 279,
+        "name": "Nagashima",
+        "slug": "nagashima-fortress-ise-1560",
+        "alternate_spellings": [
+            "長島城"
+        ],
+        "description_long": "By 1560, Nagashima formed part of the Ikkō-ikki’s fortified island network in northern Ise. The marshy channels of the Kiso and Nagara rivers protected a religious and military community centered on Ganshō-ji, while local strongholds controlled passages through the delta. The site was not yet under Oda occupation; the movement’s autonomy persisted for more than a decade after the Okehazama battle.\n\nNobunaga’s later assaults, including a devastating final siege, had not yet occurred. At the time the location represented a self-governing Ikkō community with a defensive base, not the Tokugawa-era administrative castle later associated with Nagashima Domain. Its defenders belonged to the wider Ikkō movement rather than a single hereditary daimyō house, distinguishing Nagashima from the lordly castles nearby.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nagashima_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 302,
+        "node_id": 279,
+        "name": "Nagashima",
+        "slug": "nagashima-fortress-ise-1575",
+        "alternate_spellings": [
+            "長島城"
+        ],
+        "description_long": "In early summer 1575, the Ikkō-ikki stronghold at Nagashima had already been destroyed in Nobunaga’s final campaign of later. The island and its fortifications had passed out of the movement’s control, and the surviving site belonged to the Oda sphere after the massacre and suppression. It was no longer an independent religious fortress confronting Nobunaga during the Nagashino battle-year.\n\nAccounts describe later reoccupation and rebuilding associated with Takigawa Kazumasu, but they do not securely date the condition of every defensive work in 1575. The physical site therefore had a post-conquest role, while the later castle that became a domain center was rebuilt again in after Sekigahara, after the Sekigahara crisis. The defeated Ikki stronghold differed from both the Oda-era aftermath and the early-Tokugawa Nagashima Castle.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nagashima_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 303,
+        "node_id": 280,
+        "name": "Kanbe Castle",
+        "slug": "kanbe-castle-ise-1560",
+        "alternate_spellings": [
+            "神戸城"
+        ],
+        "description_long": "In 1560, Kanbe Castle belonged to the Kanbe family, a cadet branch of the Kitabatake house and part of the network of local powers in northern Ise. Kanbe Tomomori had founded the castle in the preceding generation, and the Kanbe held their own position within the wider Kitabatake sphere. Oda Nobunaga had not yet invaded Ise or placed his son in the Kanbe succession.\n\nThe castle’s defensive layout protected a local center through a landscape of rival houses and domain boundaries. Its later adoption of Nobutaka and subsequent strengthening under Oda authority belonged to a different political stage. At Okehazama’s opening, Kanbe remained outside the battle itself and continued under the indigenous house whose relationship to the Kitabatake shaped Ise’s regional order. The Kanbe remained the local power within the Kitabatake sphere before Nobutaka’s adoption.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanbe_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 304,
+        "node_id": 280,
+        "name": "Kanbe Castle",
+        "slug": "kanbe-castle-ise-1575",
+        "alternate_spellings": [
+            "神戸城"
+        ],
+        "description_long": "By early summer 1575, Kanbe Castle stood within the Oda-controlled portion of northern Ise. Nobunaga’s invasion had taken place in the late 1560s, and his son Nobutaka had been adopted as heir to the Kanbe house. As Kanbe Nobutaka, he held the family’s position while strengthening its castle, extending Oda influence into a region formerly governed by the Kitabatake and related houses.\n\nThe castle was not a site of the Nagashino fighting, but its change of allegiance showed how the Oda consolidated provinces beyond central Owari. Nobutaka’s tenure at Kanbe connected a local Ise lineage with Nobunaga’s family strategy. Kanbe remained a functioning stronghold under Nobutaka’s Oda-backed leadership; the tower remained in place during his tenure.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanbe_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 305,
+        "node_id": 281,
+        "name": "Ōkawachi Castle",
+        "slug": "okawachi-castle-ise-1560",
+        "alternate_spellings": [
+            "大河内城"
+        ],
+        "description_long": "At the opening of the Okehazama campaign in 1560, Ōkawachi was a Kitabatake stronghold in southern Ise. The castle had served the family’s branch lords for generations and formed part of the defensive network of the Northern Ise houses. Its hilltop position was protected by streams and ravines, while its political importance derived from its place among the Kitabatake family’s interrelated branches.\n\nThe Oda siege and Nobukatsu’s adoption came later; the Kitabatake still held the castle and had not yet confronted Nobunaga’s invasion. Its local authority represented a long-standing Ise power independent of the immediate Okehazama battlefield, and the castle remained in use as the family’s principal stronghold.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%B3%E5%86%85%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 306,
+        "node_id": 281,
+        "name": "Ōkawachi Castle",
+        "slug": "okawachi-castle-ise-1575",
+        "alternate_spellings": [
+            "大河内城"
+        ],
+        "description_long": "By early summer 1575, Ōkawachi had passed into the Oda sphere after Nobunaga’s later siege and settlement with the Kitabatake. His son Nobukatsu had been adopted as heir to the house, giving the Oda family a route to govern southern Ise through its established lineage. The castle remained a center of authority during this transitional period, although the new lord’s control differed from the earlier independent Kitabatake rule.\n\nNobukatsu’s move to Tamaru and the abandonment of Ōkawachi came the following year; in early summer 1575 he still administered the stronghold there. The castle’s position under an Oda son who inherited the Kitabatake name illustrates the layered nature of the transfer: a family succession and territorial takeover overlapped. The fortification remained intact and useful immediately before that later abandonment, but it was not the site of the Nagashino battle.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B2%B3%E5%86%85%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 307,
+        "node_id": 282,
+        "name": "Tsu (Anotsu) Castle",
+        "slug": "tsu-castle-ise-1600",
+        "alternate_spellings": [
+            "津城"
+        ],
+        "description_long": "At the Sekigahara crisis in 1600, Tsu Castle was held by Tomita Nobutaka, whose household sided with Tokugawa Ieyasu. The castle had passed to the Tomita from Toyotomi administration in later, and Nobutaka and his wife Yuki no Kata defended it when the Western Army attacked. Mōri Terumoto and Chōsokabe Morichika led a force far larger than the roughly 1,300 defenders, and much of the fortress was burned during the assault.\n\nTōdō Takatora had not yet taken possession of Tsu. The Tomita’s reward and Takatora’s transfer came after the battle, followed by extensive reconstruction. The damaged castle reflected the Sekigahara campaign, while its famous Tōdō walls and renewed town belonged to a subsequent chapter.",
+        "detail_url": "https://en.wikipedia.org/wiki/Tsu_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 308,
+        "node_id": 283,
+        "name": "Kashiwara Castle (Iga)",
+        "slug": "kashiwara-castle-iga-1575",
+        "alternate_spellings": [
+            "柏原城"
+        ],
+        "description_long": "In early summer 1575, Kashiwara Castle remained under the Takino family in Iga, years before it became the site of the league’s final stand. The castle had been built in the Eiroku era and was held by Takino Yoshimasa after his father’s death. Its enclosed bailey, earthworks and moats gave the local house a defensible position within Iga’s network of autonomous warrior communities.\n\nThe years later campaign against Iga had not yet occurred, and the last siege at Kashiwara lay in the future. Local families still exercised self-government, and Kashiwara functioned as a regional strongpoint rather than an Oda-held fortress. The league’s final crisis came later, after the autonomy described here. The castle’s presence here records the local political landscape during the Nagashino battle-year without implying that the Oda had already conquered the province.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%9F%8F%E5%8E%9F%E5%9F%8E_%28%E4%BC%8A%E8%B3%80%E5%9B%BD%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 309,
+        "node_id": 284,
+        "name": "Iga Ueno Castle",
+        "slug": "ueno-castle-iga-1600",
+        "alternate_spellings": [
+            "上野城"
+        ],
+        "description_long": "At the opening of the Sekigahara crisis in 1600, Iga Ueno Castle was held by Tsutsui Sadatsugu. The castle had been built in the 1580s after Nobunaga’s conquest of Iga, and Tsutsui had expanded it as the seat of his domain. The province’s control of inland routes between Nara, Kyoto and Ise gave the castle continuing regional value. Tsutsui remained in possession at the start of the campaign.\n\nTokugawa Ieyasu removed him after the battle, judging his stance too favorable to Toyotomi Hideyori, and installed Tōdō Takatora. The great reconstruction had not yet begun. Tsutsui still governed the castle during the Sekigahara crisis, before Takatora’s towering stone walls and planned keep transformed the site.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iga_Ueno_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 310,
+        "node_id": 284,
+        "name": "Iga Ueno Castle",
+        "slug": "ueno-castle-iga-1614",
+        "alternate_spellings": [
+            "上野城"
+        ],
+        "description_long": "In 1614, Iga Ueno belonged to Tōdō Takatora, who had received Iga after Tsutsui’s removal and was rebuilding the castle as a strong Tokugawa position near Osaka. Takatora expanded the inner bailey and raised stone walls roughly thirty meters high, transforming the hilltop into a formidable fortress. The project had been intended to strengthen the northern approach to the Tokugawa domains during the confrontation with the Toyotomi house.\n\nThe ambitious five-story keep had collapsed in a windstorm in 1612, however, and it had not been rebuilt by the opening of the Osaka campaign. The castle’s great walls stood, but its plan remained incomplete; after the Toyotomi defeat in 1615, the remaining keep and additional defenses were abandoned. Takatora’s active reconstruction gave the castle a strategic role during the Osaka campaign, although no finished keep crowned the walls.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iga_Ueno_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 311,
+        "node_id": 285,
+        "name": "Nijō Castle",
+        "slug": "nijo-castle-yamashiro-1615",
+        "alternate_spellings": [
+            "二条城"
+        ],
+        "description_long": "By 1615 Nijō Castle had served the Tokugawa in Kyoto for more than a decade. Ieyasu established it as a visible counterweight to the Toyotomi court at Osaka, while the shogun's presence in the capital enabled political supervision and ceremonial access. Its defenses were not simply a refuge: the residence and audience spaces proclaimed the new regime's authority to courtiers and regional lords.\n\nDuring the Osaka campaign the castle belonged to the Tokugawa shogunal order, not to the Ashikaga era's medieval Nijo residences. It remained an active residence and logistical point in the Kyoto region as fighting concentrated farther south. The completed Tokugawa stronghold served the shogun in Kyoto, distinct from the earlier Ashikaga residences and the later imperial villa.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nij%C5%8D_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 312,
+        "node_id": 286,
+        "name": "Fushimi Castle",
+        "slug": "fushimi-castle-yamashiro-1600",
+        "alternate_spellings": [
+            "伏見城"
+        ],
+        "description_long": "At the opening of the 1600 crisis Fushimi Castle was a Tokugawa-held strongpoint commanded by Ieyasu's retainer Torii Mototada. Its position near Kyoto made it a barrier to the Western Army and an exposed test of the coalition against Ieyasu. Mototada chose to remain rather than abandon the castle, leaving its defense to a small garrison as the larger army advanced.\n\nThe assault ended with the castle's fall and burning before the decisive fighting at Sekigahara. Mototada and many defenders died, and the loss delayed the Western forces. The defenders occupied the Kohata rebuilding; Hideyoshi's earlier Shizuki residence had already been ruined by the earthquake. Ieyasu's subsequent reconstruction had not yet begun.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 313,
+        "node_id": 286,
+        "name": "Fushimi Castle",
+        "slug": "fushimi-castle-yamashiro-1615",
+        "alternate_spellings": [
+            "伏見城"
+        ],
+        "description_long": "In 1615 the rebuilt Fushimi Castle belonged to the Tokugawa shogunate. Ieyasu's reconstruction strengthened Tokugawa control around Kyoto and Osaka: Tokugawa controlled the former Toyotomi stronghold and the capital's approaches while the Toyotomi center remained under siege. The rebuilt fortress occupied the Kohata/Momoyama hill area rather than precisely reproducing Hideyoshi's earliest Shizuki compound.\n\nFushimi remained a functioning Tokugawa castle during the Osaka campaign. It was not the site of the Osaka siege, nor did it fall with the Toyotomi. The castle remained in Tokugawa service throughout the Osaka campaign. Shizuki, the Toyotomi Kohata fortress, and the Tokugawa reconstruction served different phases of Fushimi's history.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E4%BC%8F%E8%A6%8B%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 314,
+        "node_id": 287,
+        "name": "Shōryūji Castle",
+        "slug": "shoryuji-castle-yamashiro-1575",
+        "alternate_spellings": [
+            "勝竜寺城"
+        ],
+        "description_long": "In 1575 Shōryūji was a working castle held by Hosokawa Fujitaka, who served Nobunaga. Its position kept an experienced military governor close to Kyoto while Oda power expanded through central Japan. The site guarded local roads and waterways, functioning as a regional residence and strongpoint rather than as the headquarters of the later Yamazaki battle.\n\nFujitaka's position showed how local houses retained their castles while serving a greater lord. He maintained local command within the Oda political order, while an experienced garrison guarded roads and waterways near Kyoto. His later association with Akechi Mitsuhide belonged to the crisis after Nobunaga's death.",
+        "detail_url": "https://en.wikipedia.org/wiki/Sh%C5%8Dry%C5%ABji_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 315,
+        "node_id": 288,
+        "name": "Makishima Castle",
+        "slug": "makishima-castle-yamashiro-1575",
+        "alternate_spellings": [
+            "槇島城"
+        ],
+        "description_long": "By early summer 1575 Makishima was no longer Yoshiaki's besieged headquarters. After his surrender, Oda authority placed local commanders at the castle, preserving its value as a regional post even though its role as a shogunal refuge had ended. The site lay amid former wetlands near Uji, where waterways and roads gave a small fortress local defensive importance.\n\nAfter Yoshiaki's expulsion, Oda-appointed commanders held the fortress and used it as a regional post. The shogun no longer occupied it. Makishima's strategic importance later declined as Fushimi grew into a larger center, although the small garrison continued to serve local defense in 1575.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%A7%87%E5%B3%B6%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 316,
+        "node_id": 289,
+        "name": "Iimoriyama Castle",
+        "slug": "iimoriyama-castle-kawachi-1560",
+        "alternate_spellings": [
+            "飯盛山城"
+        ],
+        "description_long": "In early summer 1560 Iimoriyama Castle remained in the hands of Yasumi Munefusa, a Hatakeyama retainer whom Hatakeyama Takamasa had restored to command after the upheavals of 1559. The steep fortress watched the Kawachi plain and formed a key position in Takamasa's contest with Miyoshi Nagayoshi. Nagayoshi had intervened in support of Takamasa, but he had not yet taken residence at Iimoriyama.\n\nThe castle's role remained tied to the Hatakeyama-Yasumi alliance during the Okehazama summer. Campaigning between rival houses continued through 1560, but Nagayoshi entered Iimoriyama only on the thirteenth day of the eleventh lunar month. He then established it as his seat and ordered major rebuilding. Yasumi's early-summer tenure preceded that transfer; the castle did not yet serve as Nagayoshi's principal residence.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iimoriyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 317,
+        "node_id": 290,
+        "name": "Ishiyama Hongan-ji",
+        "slug": "ishiyama-honganji-settsu-1575",
+        "alternate_spellings": [
+            "石山本願寺"
+        ],
+        "description_long": "In early summer 1575 Ishiyama Hongan-ji remained an active fortified temple under siege by Nobunaga. Its community had resisted since 1570, using the river setting and regional adherents to sustain a long campaign. The compound was more than a military installation: it was an institutional center whose local following could mobilize fighters, resources, and supplies.\n\nBy early summer the siege still pressed against the temple, and its adherents sustained the defense. The later agreement with Nobunaga had not brought the garrison out, and Hideyoshi had not built Osaka Castle. Ishiyama's residents formed a religious community with armed defenders, unlike the geographically separate Kaga Ikko-ikki and Saika-Negoro groups. The compound remained a temple fortress, distinct from the castle that later rose on the same ground.",
+        "detail_url": "https://en.wikipedia.org/wiki/Ishiyama_Hongan-ji",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 318,
+        "node_id": 291,
+        "name": "Osaka Castle",
+        "slug": "osaka-castle-settsu-1600",
+        "alternate_spellings": [
+            "大坂城"
+        ],
+        "description_long": "At the Sekigahara crisis in 1600 Osaka Castle remained the principal seat of Toyotomi Hideyori and his mother, Yodo-dono. Hideyoshi had died two years earlier, but his young heir's residence retained formidable fortifications and remained the political center of a household that held extensive lands. Ieyasu's growing influence did not mean that the Toyotomi castle had already passed into Tokugawa possession.\n\nThe political balance remained unsettled on the eve of Sekigahara: Tokugawa challenged Toyotomi authority, while Hideyori and his guardians remained established at Osaka. Ishiyama Hongan-ji had occupied the general area before Hideyoshi's construction, but Osaka was a distinct fortress with different leadership and purpose.",
+        "detail_url": "https://en.wikipedia.org/wiki/Osaka_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 319,
+        "node_id": 291,
+        "name": "Osaka Castle",
+        "slug": "osaka-castle-settsu-1615",
+        "alternate_spellings": [
+            "大坂城"
+        ],
+        "description_long": "In 1615 Osaka Castle was Hideyori's last major stronghold. Tokugawa armies had attacked in the winter campaign, and fighting resumed the following summer after the defensive moat had been filled. The Toyotomi defenders were overwhelmed; the castle was captured and burned, and Hideyori and Yodo-dono died as the household's political center collapsed.\n\nHideyoshi's fortress had passed to his son and was destroyed in the Summer Campaign. Fire consumed the principal halls and defenses, and the Toyotomi household lost its last fortified center. Its fall completed a transfer of power that Sekigahara alone had not accomplished. The burned Toyotomi castle was separate from the Tokugawa stronghold later rebuilt on the same ground.",
+        "detail_url": "https://en.wikipedia.org/wiki/Osaka_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 320,
+        "node_id": 292,
+        "name": "Takatsuki Castle",
+        "slug": "takatsuki-castle-settsu-1575",
+        "alternate_spellings": [
+            "高槻城"
+        ],
+        "description_long": "By early summer 1575 Takatsuki Castle was held by Takayama Tomoteru and his son Ukon, who had become lords in 1573. It was a strengthened seat on the route joining Kyoto and Osaka. The Takayama household operated within the Oda political sphere, yet maintained local authority and a distinct reputation through its support for Christian missionaries.\n\nUkon and his father still held the castle as local lords aligned with Nobunaga; Oda did not administer it as a direct garrison. Their household maintained its authority and Christian connections while serving within Nobunaga's expanding coalition. The fortress guarded a key route across the Settsu plain between Kyoto and Osaka.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A7%BB%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 321,
+        "node_id": 293,
+        "name": "Shōgaku-ji (Hatakeyama camp)",
+        "slug": "shogakuji-fortress-kawachi-1493",
+        "alternate_spellings": [
+            "正覚寺"
+        ],
+        "description_long": "In 1493 Masanaga and shogun Yoshitane held their headquarters at Shōgakuji Castle while campaigning against Yoshitoyo at Takaya Castle. The encampment was part of the Hatakeyama succession conflict, but the turn in Kyoto transformed the military situation: Hosokawa Masamoto's coup redirected forces that had been aligned with the shogun and Masanaga.\n\nThe castle camp was attacked and fell; Masanaga died, and Yoshitane was taken prisoner. The associated temple was reportedly burned during the fighting. The castle camp stood on ground where Asahi Shrine later rose, while Shōgakuji's monastic precinct remained a distinct place nearby. Masanaga's headquarters had been a temporary camp rather than a permanent Hatakeyama residence.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%AD%A3%E8%A6%9A%E5%AF%BA_(%E5%A4%A7%E9%98%AA%E5%B8%82%E5%B9%B3%E9%87%8E%E5%8C%BA)",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 322,
+        "node_id": 294,
+        "name": "Shigisan Castle",
+        "slug": "shigisan-castle-yamato-1575",
+        "alternate_spellings": [
+            "信貴山城"
+        ],
+        "description_long": "In early summer 1575 Shigisan Castle remained one of Matsunaga Hisahide's principal bases in Yamato. Its mountain position gave him a defensible retreat and a view over routes between the Nara basin and Kawachi. Hisahide had entered Nobunaga's service after earlier conflicts, and the Matsunaga lordship therefore sat within the wider Oda political order.\n\nHisahide still held the mountain stronghold as an Oda subordinate, balancing regional authority with allegiance to Nobunaga. His subsequent revolt and siege came later; in early summer 1575 Shigisan remained his defended seat, not an Oda prize. Retainers guarded the approaches and maintained the works along the elevated ridge.",
+        "detail_url": "https://en.wikipedia.org/wiki/Shigisan_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 323,
+        "node_id": 295,
+        "name": "Tamonyama Castle",
+        "slug": "tamonyama-castle-yamato-1575",
+        "alternate_spellings": [
+            "多聞山城"
+        ],
+        "description_long": "In early summer 1575 Tamonyama Castle stood under Oda authority, with Hanawa Naomasa as its newly appointed lord and governor of Yamato. Nobunaga had taken the castle from Matsunaga Hisahide after his surrender, and Naomasa's appointment placed the compound at the center of Oda administration in the province. Its finished residential buildings and fortified hilltop commanded roads north of Nara and signaled a more direct Oda presence than Hisahide's earlier rule.\n\nNaomasa had followed a succession of Oda retainers who occupied the castle after the handover. The compound accommodated his residence and official duties as well as its garrison; its halls and gardens had been celebrated during Hisahide's tenure. In early summer the fortress remained firmly in Oda hands under Naomasa. Local Tsutsui authority remained distinct, and Matsunaga Hisahide no longer held Tamonyama.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%9A%E8%81%9E%E5%B1%B1%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 324,
+        "node_id": 296,
+        "name": "Tsutsui Castle",
+        "slug": "tsutsui-castle-yamato-1560",
+        "alternate_spellings": [
+            "筒井城"
+        ],
+        "description_long": "In 1560 Tsutsui Castle stood at the center of an active contest in Yamato. Tsutsui Junkei's family claim and residential base faced pressure from Matsunaga Hisahide, whose expansion challenged established houses. The fortified settlement combined the lord's residence with a market and defensive moats, making control important to the local community as well as to rival commanders.\n\nMatsunaga's campaign challenged Junkei's hold on the province, and local control shifted amid the rivalry. Neither household maintained an uncontested claim throughout the conflict. Junkei later served Nobunaga and moved his principal seat to Yamato-Kōriyama, but in 1560 the two houses were still struggling for influence around Tsutsui.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E7%AD%92%E4%BA%95%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 325,
+        "node_id": 296,
+        "name": "Tsutsui Castle",
+        "slug": "tsutsui-castle-yamato-1575",
+        "alternate_spellings": [
+            "筒井城"
+        ],
+        "description_long": "In early summer 1575 Tsutsui Junkei held the castle as an Oda-aligned lord in Yamato. After years of conflict with Matsunaga Hisahide, Junkei's position had been strengthened by his relationship with Nobunaga, though local authority remained in Junkei's hands. The castle continued as the traditional seat of the Tsutsui house, with moats and a settlement reflecting its older provincial role.\n\nJunkei still governed from Tsutsui; Yamato-Kōriyama had not yet become his principal residence. He served Nobunaga while retaining local command, and the castle remained the traditional seat of his house. Hisahide's later revolt and the subsequent rearrangement of Yamato had not yet ended Junkei's service to Nobunaga.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E7%AD%92%E4%BA%95%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 326,
+        "node_id": 297,
+        "name": "Yamato-Kōriyama Castle",
+        "slug": "yamato-koriyama-castle-yamato-1600",
+        "alternate_spellings": [
+            "郡山城"
+        ],
+        "description_long": "At the start of the Sekigahara crisis in 1600 Yamato-Kōriyama was held by Masuda Nagamori, a senior Toyotomi administrator. The castle had succeeded Tsutsui's seat as the province's major political center and had been expanded under Hidenaga. Its defenses embodied Toyotomi power in Yamato, even after Hidenaga's death and the transfer of day-to-day authority to other officials.\n\nMasuda had held the Toyotomi administration of Yamato since the late 1590s and remained the castle's lord as the Sekigahara crisis opened. Junkei's earlier construction did not make the Tsutsui house its ruler in 1600; the transfer to Toyotomi administrators had already taken place.",
+        "detail_url": "https://en.wikipedia.org/wiki/K%C5%8Driyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 327,
+        "node_id": 297,
+        "name": "Yamato-Kōriyama Castle",
+        "slug": "yamato-koriyama-castle-yamato-1614",
+        "alternate_spellings": [
+            "郡山城"
+        ],
+        "description_long": "By 1614 Yamato-Kōriyama had passed into the Tokugawa political order, and Tsutsui Sadayoshi was recorded as its lord. The transfer showed that the Tsutsui name reappeared in Yamato after Junkei's relocation and death, and his lordship followed a separate course from Junkei's earlier rule. The castle remained a regional administrative seat while Tokugawa power prepared for conflict at Osaka.\n\nMasuda Nagamori's Toyotomi tenure had ended, and Tsutsui Sadayoshi governed under the Tokugawa order. His return to Yamato marked a distinct phase from Junkei's earlier rule; the castle had passed among Tsutsui, Toyotomi administrators, and Tokugawa clients as the province's political balance changed. Its command reached across the Yamato basin.",
+        "detail_url": "https://en.wikipedia.org/wiki/K%C5%8Driyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 328,
+        "node_id": 298,
+        "name": "Ōta Castle (Kii)",
+        "slug": "ota-castle-kii-1575",
+        "alternate_spellings": [
+            "太田城"
+        ],
+        "description_long": "In early summer 1575 Ōta remained a local fortified seat in Kii, before Hideyoshi's later invasion and water siege. Its recorded association with the Ōta family gives it a distinct local history; later links with Saika and Negoro resistance did not prove that a unified coalition or siege was already underway. Kii's regional strongholds retained considerable autonomy.\n\nThe Ōta family held a local stronghold in the Wakayama lowlands, where regional lords retained considerable autonomy. Its position protected routes between inland settlements and the coast. The castle's later role in Kii's conflicts did not erase its separate local lordship, and no siege or capture threatened it during the early summer of 1575.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E7%94%B0%E5%9F%8E_(%E7%B4%80%E4%BC%8A%E5%9B%BD)",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 329,
+        "node_id": 299,
+        "name": "Negoro-ji",
+        "slug": "negoroji-fortress-kii-1575",
+        "alternate_spellings": [
+            "根来寺"
+        ],
+        "description_long": "In 1575 Negoro-ji remained a powerful autonomous religious community in Kii. Its large precinct housed clerics, retainers, and armed followers, with resources from estates and regional networks. Connections with neighboring Saika communities made it an important part of Kii's military landscape, while the monastery retained its own religious leadership and institutional identity.\n\nNegoro-ji remained a durable fortified institution, with its own monastic leadership and military resources. Its ties to neighboring Saika communities shaped Kii's defenses, but the temple did not become a Saika clan residence. Its leaders coordinated followers and supplies among surrounding communities, while the monastery's authority remained distinct from a daimyo's rule.",
+        "detail_url": "https://en.wikipedia.org/wiki/Negoro-ji",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 330,
+        "node_id": 300,
+        "name": "Saika Castle",
+        "slug": "saika-castle-kii-1575",
+        "alternate_spellings": [
+            "雑賀城"
+        ],
+        "description_long": "In early summer 1575 the Saika communities maintained regional autonomy in Kii through interconnected leaders, settlements, and defensive works. The fortification associated with Saika stood within that landscape, while the Ota and Negoro communities retained distinct institutions and local interests. Kii's military strength rested on that network rather than on one centralized castle domain.\n\nNo single lord's command over the site was firmly established in contemporary accounts. Saika's defensive network had not been identical to Negoro-ji's monastery, and local affiliation remained separate from the neighboring temple's organization. The communities guarded their own strongholds and maintained the ability to mobilize across Kii when threatened.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%9B%91%E8%B3%80%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 331,
+        "node_id": 301,
+        "name": "Kishiwada Castle",
+        "slug": "kishiwada-castle-izumi-1600",
+        "alternate_spellings": [
+            "岸和田城"
+        ],
+        "description_long": "At the Sekigahara crisis in 1600 Kishiwada Castle was held by Koide Hidemasa, whose house sided with the Eastern Army. Its position south of Osaka made it a local strongpoint in Izumi, but it was no longer Nakamura Kazuuji's Toyotomi-era seat. The transfer from Nakamura to Koide reflected reorganization of lordships before the decisive outcome at Sekigahara.\n\nHidemasa's Eastern alignment placed the Koide house among the smaller lords supporting Tokugawa before the battle's outcome. Kishiwada had passed from Nakamura Kazuuji's Toyotomi-era tenure to Koide control, although Hideyoshi's earlier rule had shaped the castle's regional importance. The earlier defense against Saika and Negoro forces remained part of its history, while the castle continued as Hidemasa's seat during the crisis.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kishiwada_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 332,
+        "node_id": 302,
+        "name": "Miki Castle",
+        "slug": "miki-castle-harima-1575",
+        "alternate_spellings": [
+            "三木城"
+        ],
+        "description_long": "In early summer 1575 Miki Castle was a principal stronghold of the Bessho house in eastern Harima. Bessho Nagaharu controlled a network of local fortifications and the routes connecting the Miki district with the surrounding plains. The riverside heights gave his seat natural protection, while the nearby settlement benefited from movement along land and water routes.\n\nThe Bessho had risen from the ranks of the Akamatsu regional order and were substantial local powers in their own right. The castle was not yet undergoing the famous starvation siege, and Nagaharu's later breach with Hashiba Hideyoshi had not occurred. Miki illustrated an established Harima lordship before the campaigns that subsequently transformed the province.",
+        "detail_url": "https://en.wikipedia.org/wiki/Miki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 333,
+        "node_id": 303,
+        "name": "Kōzuki Castle",
+        "slug": "kozuki-castle-harima-1575",
+        "alternate_spellings": [
+            "上月城"
+        ],
+        "description_long": "In early summer 1575 Kōzuki Castle remained a western Harima stronghold of the Akamatsu branch established there in the preceding decades. Akamatsu Masanori's family held territory around Sayo, and the hilltop castle watched routes linking Harima to the neighboring provinces of Mimasaka and Bizen. Its situation gave its lord a defensible position within a region contested by more powerful houses.\n\nThis was an Akamatsu phase, not yet the short-lived Amago restoration garrison. The sieges associated with Hashiba Hideyoshi, Amago Katsuhisa and the Mōri lay ahead. The castle's importance rested on its existing local lordship and strategic setting, not on treating the later campaigns as already finished.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E6%9C%88%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 334,
+        "node_id": 304,
+        "name": "Tottori Castle",
+        "slug": "tottori-castle-inaba-1575",
+        "alternate_spellings": [
+            "鳥取城"
+        ],
+        "description_long": "In early summer 1575 Tottori Castle was a contested military center in Inaba. Amago restoration forces, Yamana Toyokuni and the Mōri were involved in the struggle for control. The surviving histories recorded the withdrawal of Amago forces and Toyokuni's accession under Mōri pressure during the year, but did not securely date the handover relative to Nagashino. The precise early-summer garrison therefore remained uncertain.\n\nThe mountain position was important because rival coalitions sought influence over Inaba and routes toward the San'in coast. The fortress and its approaches formed part of a broader contest over provincial authority. The devastating blockade commanded by Hashiba Hideyoshi, and Kikkawa Tsuneie's death, belonged to a subsequent campaign rather than this scene.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 335,
+        "node_id": 305,
+        "name": "Kuroi Castle",
+        "slug": "kuroi-castle-tanba-1575",
+        "alternate_spellings": [
+            "黒井城"
+        ],
+        "description_long": "In early summer 1575 Kuroi Castle was held by Akai Naomasa, the powerful lord of the Hikami basin in Tanba. Naomasa had taken the fortress in the preceding decades and expanded its defenses as his influence grew. The castle's mountain ridges protected the basin and linked the Akai stronghold to surrounding territories and retainers.\n\nNaomasa's challenge to neighboring interests had attracted Oda Nobunaga's attention, but the well-known Akechi campaign against Kuroi had not yet reached its later outcome. The siege and the Hatano intervention belonged to the following phase of the conflict. The fortress remained the Akai's established base before that campaign unfolded.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kuroi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 336,
+        "node_id": 306,
+        "name": "Yakami Castle",
+        "slug": "yakami-castle-tanba-1575",
+        "alternate_spellings": [
+            "八上城"
+        ],
+        "description_long": "In early summer 1575 Yakami Castle served as the Hatano stronghold in the Sasayama basin. Hatano Hideharu had recovered it in the preceding decade, with support from Akai Naomasa of neighboring Kuroi. A network of enclosures and subsidiary defenses made the mountain site a substantial base for a local house competing for influence in Tanba.\n\nThe Hatano operated amid the growing authority of Oda Nobunaga and the rival ambitions of Tanba lords. At this point the later protracted siege of Yakami had not taken place. Neither the castle's fall nor Hideharu's execution had yet occurred; Yakami remained the existing Hatano seat before the conquest.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yakami_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 337,
+        "node_id": 307,
+        "name": "Tanba-Kameyama Castle",
+        "slug": "tanba-kameyama-castle-tanba-1600",
+        "alternate_spellings": [
+            "亀山城"
+        ],
+        "description_long": "In 1600 Tanba-Kameyama Castle was a functioning administrative and military center under Maeda Gen'i, an important Toyotomi administrator who held the Kameyama domain. His family was distinct from the Maeda house of Kaga. The castle stood on the Kyoto approach to Tanba and had already outlived its original Akechi phase, remaining significant to the surrounding province.\n\nMitsuhide's departure for Honnō-ji was part of its established past, not an event taking place at the time of Sekigahara. The castle's lordship under Gen'i reflected the territorial order created after his defeat. Later large-scale reconstruction under a different lord had not yet given the site its early Edo appearance.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kameyama_Castle_%28Kyoto%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 338,
+        "node_id": 308,
+        "name": "Tenjinyama Castle",
+        "slug": "tenjinyama-castle-bizen-1575",
+        "alternate_spellings": [
+            "天神山城"
+        ],
+        "description_long": "In early summer 1575 Tenjinyama remained associated with Uragami Munekage, whose headquarters occupied the mountain above the Yoshii River. His former subordinate Ukita Naoie had turned against him, and pressure on the Uragami stronghold was part of a wider struggle for Bizen. The long ridgeline enclosures provided the defensive setting for Munekage's resistance and overlooked approaches along the river.\n\nThe castle's abandonment and Ukita victory belonged to a later stage of the year. They were not yet complete at the time of Nagashino. The Uragami conflict with an ambitious former retainer was distinct from the Mimura struggle against the Mōri in Bitchū.",
+        "detail_url": "https://en.wikipedia.org/wiki/Tenjinyama_Castle_%28Bizen%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 339,
+        "node_id": 309,
+        "name": "Okayama Castle",
+        "slug": "okayama-castle-bizen-1600",
+        "alternate_spellings": [
+            "岡山城"
+        ],
+        "description_long": "At the time of the Sekigahara campaign in 1600, Okayama Castle was the principal seat of Ukita Hideie. Its great keep, completed only a few years earlier, embodied the wealth and status acquired by the Ukita house under the Toyotomi regime. The river and surrounding castle town made Okayama a center of administration as well as a fortified residence.\n\nHideie's commitment to the western coalition placed the domain in jeopardy, but the subsequent award to Kobayakawa Hideaki was a post-battle settlement, not the castle's prior condition. Ukita authority still characterized the crisis. The castle's earlier development under Ukita Naoie formed the foundation of Hideie's imposing complex.",
+        "detail_url": "https://en.wikipedia.org/wiki/Okayama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 340,
+        "node_id": 310,
+        "name": "Bitchū Takamatsu Castle",
+        "slug": "bitchu-takamatsu-castle-bitchu-1560",
+        "alternate_spellings": [
+            "高松城"
+        ],
+        "description_long": "In 1560 Bitchū Takamatsu Castle belonged to the regional network of the Mimura through their Ishikawa retainers. The Ishikawa fortification occupied low-lying ground between the Okayama area and the Takahashi River, near the route of the San'yōdō. Marshes around the earthen defenses formed natural obstacles and made the site useful for guarding approaches through the plain.\n\nThe Ishikawa were local lords within a wider Mimura sphere, rather than the Mōri-aligned garrison remembered for the water siege. At the time of Okehazama that later siege had not taken place, and the Mōri conquest of the Mimura was still ahead. The castle's military value rested on its existing terrain and regional connections.",
+        "detail_url": "https://en.wikipedia.org/wiki/Takamatsu_Castle_%28Bitch%C5%AB%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 341,
+        "node_id": 311,
+        "name": "Tsuneyama Castle",
+        "slug": "tsuneyama-castle-bizen-1575",
+        "alternate_spellings": [
+            "常山城"
+        ],
+        "description_long": "At the early-summer Nagashino campaign in 1575, Tsuneyama was still the castle of Ueno Takanori, whose family was connected by marriage to the Mimura house. Ueno resistance formed part of the wider conflict over Bitchū and Bizen after the Mimura broke with the Mōri. The mountain fortress was a local lord's position, not an Uragami seat or an Ukita headquarters.\n\nThe Mōri siege and fall occurred later in the year, so the Ueno had not yet lost the stronghold. Their relationship to the Mimura was an important family and political connection, not proof that the castle was already Mōri-held. Stories about the final defense concerned the subsequent siege.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B8%B8%E5%B1%B1%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 342,
+        "node_id": 312,
+        "name": "Hiroshima Castle",
+        "slug": "hiroshima-castle-aki-1600",
+        "alternate_spellings": [
+            "広島城"
+        ],
+        "description_long": "During the Sekigahara crisis in 1600, Hiroshima Castle remained the great delta headquarters of Mōri Terumoto's domain. Its comparatively recent construction represented a shift from older inland mountain strongholds to a castle town connected to the waterways and shipping routes of the Inland Sea. Terumoto's authority extended well beyond the immediate city before the postwar settlement.\n\nThe Mōri held the castle before the division of lands following the battle. Fukushima Masanori received Hiroshima afterward; that transfer had not yet occurred at the start of the crisis. The castle was already established, unlike Hagi, whose construction would begin only after the Mōri had lost most of their former territories.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hiroshima_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 343,
+        "node_id": 314,
+        "name": "Yamabuki Castle",
+        "slug": "yamabuki-castle-iwami-1560",
+        "alternate_spellings": [
+            "山吹城"
+        ],
+        "description_long": "In 1560 Yamabuki Castle protected Iwami Ginzan under the Amago-aligned commander Honjō Tsunemitsu. The silver district had changed hands repeatedly between western rivals, and control of the mountain fortress supported access to valuable ore and routes through the surrounding valleys. Its garrison formed part of the Amago defensive network facing the Mōri.\n\nHonjō had repulsed a Mōri attack before this date. The final Mōri capture of Yamabuki came later and had not been achieved at the time of Okehazama. The castle's importance lay in the exceptionally valuable mining district it defended, not in association with a later Mōri residential castle.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%90%B9%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 344,
+        "node_id": 315,
+        "name": "Hagi Castle",
+        "slug": "hagi-castle-nagato-1614",
+        "alternate_spellings": [
+            "萩城"
+        ],
+        "description_long": "By 1614 Hagi Castle was the established seat of the Mōri in Nagato. Its position beneath Mount Shizuki combined a lowland castle and residence with a fortified mountain refuge. The castle town gave the reduced Mōri domain a new center after the family had lost Hiroshima and extensive territories in the Sekigahara settlement.\n\nThe castle was a post-Sekigahara foundation, not the base from which earlier Mōri warlords had conquered Aki or Iwami. While the Osaka sieges took place elsewhere, Hagi functioned as a domain capital and was not itself under siege. The family retained its lordship, though over a much smaller territory than before the great settlement.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hagi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 345,
+        "node_id": 316,
+        "name": "Okō Castle",
+        "slug": "oko-castle-tosa-1560",
+        "alternate_spellings": [
+            "岡豊城"
+        ],
+        "description_long": "In early summer 1560 Okō Castle was the Chōsokabe stronghold in central Tosa. Chōsokabe Kunichika had restored the family's position after an earlier defeat and had begun pressing neighboring rivals. The hill above the plain gave the household a defensible base close to routes leading toward the coast and eastern Shikoku, and its enclosures sheltered a local seat of power.\n\nThe transition from Kunichika to his son Motochika belongs to this period, and exact timing should not be inferred merely from the year. Motochika's later unification campaigns were not yet complete. Chōsokabe control of Okō did not mean the house already governed all of Tosa or the rest of Shikoku.",
+        "detail_url": "https://en.wikipedia.org/wiki/Ok%C5%8D_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 346,
+        "node_id": 317,
+        "name": "Urado Castle",
+        "slug": "urado-castle-tosa-1600",
+        "alternate_spellings": [
+            "浦戸城"
+        ],
+        "description_long": "At the time of the Sekigahara campaign in 1600, Urado Castle was the Tosa seat of the Chōsokabe house under Morichika. Rebuilt by his father Motochika, the coastal complex commanded the entrance to Urado Bay and stood within a harbor-centered political landscape. It was distinct from the older Chōsokabe mountain base at Okō, from which the family had earlier expanded.\n\nThe transfer to Yamauchi Kazutoyo followed the battle and met resistance from former Chōsokabe retainers. Yamauchi did not enter the castle until the following year. Chōsokabe authority still characterized the opening crisis; the later grant and the difficult handover had not already been completed.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%B5%A6%E6%88%B8%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 347,
+        "node_id": 318,
+        "name": "Nakamura (Tosa Ichijō seat)",
+        "slug": "nakamura-residence-tosa-1560",
+        "alternate_spellings": [
+            "中村城"
+        ],
+        "description_long": "In 1560 Nakamura Gosho was the western Tosa residence of the Tosa Ichijō house. Descended from the Kyoto court family, its lords had built a regional power around the Hata estates after Ichijō Norifusa's arrival in the previous century. The residence connected a provincial center of government with the prestige and cultural practices of the court.\n\nIchijō authority also shaped relations among Tosa's warrior families; earlier, the house had helped restore Chōsokabe Kunichika. The palace remained an Ichijō center at this date. The subsequent displacement of Ichijō Kanesada and the Chōsokabe takeover had not happened, and the residence should not be conflated with a later castle reconstruction.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%A2%9D%E7%A5%9E%E7%A4%BE",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 348,
+        "node_id": 319,
+        "name": "Aki Castle",
+        "slug": "aki-castle-tosa-1560",
+        "alternate_spellings": [
+            "安芸城"
+        ],
+        "description_long": "In early summer 1560 Aki Castle was the seat of the Aki house in eastern Tosa. The Aki were one of the local families whose territories divided the province, and their castle guarded the district and its approaches along the coast. Its fortifications supported the household's independence while neighboring Chōsokabe power grew in central Tosa.\n\nAki Kunitora's later confrontation with Chōsokabe Motochika was not yet the completed siege remembered in the castle's history. At this stage the site belonged to the Tosa Aki house, not to the unrelated Aki province or the Chōsokabe victors of the later campaign. The stronghold remained the center of a locally rooted lordship.",
+        "detail_url": "https://en.wikipedia.org/wiki/Aki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 349,
+        "node_id": 320,
+        "name": "Kurose Castle",
+        "slug": "kurose-castle-iyo-1575",
+        "alternate_spellings": [
+            "黒瀬城"
+        ],
+        "description_long": "In early summer 1575 Kurose Castle was a Saionji stronghold in southern Iyo. The mountain site and its subsidiary forts supported the family's local authority in a region contested by houses from both Shikoku and Kyushu. The castle had already faced an Ōtomo attack earlier in the decade, showing the military pressures surrounding the Iyo Saionji.\n\nSaionji Kinhiro's later submission to Chōsokabe Motochika was still in the future, and the family retained its own seat. Sources differ on the exact sequence of the castle's initial construction, but they support an established Saionji presence at Kurose by this date. It was one of several strongholds underpinning their control in the district.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%BB%92%E7%80%AC%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 350,
+        "node_id": 321,
+        "name": "Sogō Castle",
+        "slug": "sogo-castle-sanuki-1575",
+        "alternate_spellings": [
+            "十河城"
+        ],
+        "description_long": "In early summer 1575 Sogō Castle was a stronghold of the Sogō branch associated with the Miyoshi in eastern Sanuki. The family's authority rested on local territory and its place within the wider Miyoshi network, rather than on Chōsokabe rule. Its fortified position gave the branch a base from which to defend the surrounding district and its local dependents.\n\nThe later Chōsokabe invasions had not yet brought the prolonged assaults described in the castle's history. Those campaigns and the subsequent changes of allegiance had not been accomplished at the time of Nagashino. The Miyoshi-related Sogō house was distinct from the larger Miyoshi family and from the Tosa Chōsokabe.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%8D%81%E6%B2%B3%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 351,
+        "node_id": 322,
+        "name": "Usuki (Niujima) Castle",
+        "slug": "usuki-castle-bungo-1575",
+        "alternate_spellings": [
+            "臼杵城"
+        ],
+        "description_long": "In 1575, Nyūjima had become the Ōtomo house’s central stronghold on the Bungo coast. Sōrin’s authority reached across northern Kyushu, and this castle connected his political seat to a usable harbor and the sea lanes of the bay. Its strength came from the island position and controlled approaches, rather than from the later stone-walled castle. The original geography made the site useful for communication as well as protection.\n\nThe political order still belonged to Sōrin’s house. Usuki served as an active regional seat, sheltering the Ōtomo court and making their authority tangible in Bungo. The coastal position also offered refuge when military pressure reached the province. The castle’s island setting joined political authority and maritime access in a way that shaped the Ōtomo presence on the bay.",
+        "detail_url": "https://en.wikipedia.org/wiki/Usuki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 352,
+        "node_id": 322,
+        "name": "Usuki (Niujima) Castle",
+        "slug": "usuki-castle-bungo-1600",
+        "alternate_spellings": [
+            "臼杵城"
+        ],
+        "description_long": "In 1600, Usuki remained a functioning castle and the seat of Ōtomo Yoshimune’s Bungo domain. The house had recovered the province after Hideyoshi’s Kyushu campaign, and Yoshimune still held it before the postwar forfeiture. The island stronghold anchored local government and coastal defense, although the Ōtomo no longer held the broad regional power they had under Sōrin. Its harbor-facing position retained value in a province closely linked to maritime routes.\n\nIn 1600, the castle belonged to the last Ōtomo domain holder, not to its later Edo-period rulers. Yoshimune governed from Usuki while the national crisis unfolded, and the subsequent transfer to Inaba Sadamichi had not yet occurred. The site’s geographic position continued to connect the Bungo seat with sea traffic and the surrounding settlements.",
+        "detail_url": "https://en.wikipedia.org/wiki/Usuki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 353,
+        "node_id": 323,
+        "name": "Iwaya Castle",
+        "slug": "iwaya-castle-chikuzen-1575",
+        "alternate_spellings": [
+            "岩屋城"
+        ],
+        "description_long": "In 1575, Iwaya belonged to the Ōtomo defensive system in Chikuzen. Takahashi Jōun, a senior Ōtomo retainer, held the castle and the related Hōman stronghold, protecting Dazaifu and the routes toward the coast. Its importance lay in coordinating a network of hill forts, not in serving as an isolated provincial capital. The Ōtomo entrusted this frontier command to Jōun because defense depended on a capable subordinate house with detailed knowledge of the terrain.\n\nThe Shimazu assault had not yet occurred, so Iwaya remained an active Ōtomo position rather than a site of destruction. Its mountain location and outworks made it an obstacle to an army advancing north, while its garrison connected Ōtomo political claims with control on the ground. This earlier role explains why the castle could later become the focus of a desperate defense.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%B1%8B%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 354,
+        "node_id": 324,
+        "name": "Kosho-san (Akizuki) Castle",
+        "slug": "koshosan-castle-chikuzen-1575",
+        "alternate_spellings": [
+            "古処山城"
+        ],
+        "description_long": "In 1575, Koshosan was the Akizuki house’s mountain base in Chikuzen. The clan held substantial territory in the interior and had restored itself after earlier Ōtomo pressure, making the high stronghold a center of local authority and a defensive refuge. Its summit commanded the approaches through surrounding highlands. The castle’s role belonged to a regional power whose fortunes were tied to larger rivalries across northern Kyushu.\n\nThe Akizuki held this functioning mountain fortress and its valley approaches. Their later foot-of-mountain residence was a separate structure of a different age. The mountain citadel’s earthworks and terraces reflected a landscape-oriented form of defense, and the family exercised its local authority from this stronghold. The castle remained central to Akizuki power before the later submission and relocation.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E5%87%A6%E5%B1%B1%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 355,
+        "node_id": 325,
+        "name": "Saga (Muranaka) Castle",
+        "slug": "saga-castle-hizen-1560",
+        "alternate_spellings": [
+            "佐賀城"
+        ],
+        "description_long": "In 1560, the Muranaka fortification was a Ryūzōji seat in the northern Kyushu lowlands. It served the family before the Nabeshima reconstruction created the castle now commonly called Saga Castle. The old site’s value came from its position in the productive Saga plain and its connections to nearby settlements, not from the broad moats and ramparts of the later form. A fortified village and local power center better describe this stage than a completed early-modern castle.\n\nRyūzōji Takanobu later built a regional power from this base, but the Nabeshima form had not yet appeared. Muranaka’s fortified settlement preceded the castle Nabeshima built here after the crisis. Local authority and defense belonged to the Ryūzōji while northern Kyushu houses competed for provincial dominance.",
+        "detail_url": "https://en.wikipedia.org/wiki/Saga_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 356,
+        "node_id": 325,
+        "name": "Saga (Muranaka) Castle",
+        "slug": "saga-castle-hizen-1600",
+        "alternate_spellings": [
+            "佐賀城"
+        ],
+        "description_long": "In 1600, Nabeshima Naoshige controlled the former Muranaka site after Ryūzōji power had fallen. The Tokugawa settlement had not yet produced the finished Saga Castle: construction under Nabeshima patronage began after this year, and the principal works were completed later. The site served as a political seat inherited from the Ryūzōji, poised for transformation into a domain center. The later keep and moat system did not yet stand.\n\nNaoshige had served Hideyoshi and cultivated ties with powerful commanders, while his house maneuvered through the uncertainty surrounding Sekigahara. The Nabeshima’s eventual confirmation in Hizen secured resources to reshape the lowland stronghold. In 1600, the earlier fortified settlement and the later domain castle remained distinct phases of the same site.",
+        "detail_url": "https://en.wikipedia.org/wiki/Saga_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 357,
+        "node_id": 326,
+        "name": "Hinoe Castle",
+        "slug": "hinoe-castle-hizen-1575",
+        "alternate_spellings": [
+            "日野江城"
+        ],
+        "description_long": "In 1575, Hinoe was the Arima house’s principal stronghold on the Shimabara Peninsula. The commanding ridge, enclosed terraces, and control of coastal routes made it an effective seat for a regional power surrounded by larger rivals. Arima authority was local and strategically exposed: the family negotiated with neighboring houses while maintaining its own defenses. Hinoe’s fortifications anchored that policy in terrain favoring a compact mountain castle over a broad plain-side enclosure.\n\nThe Arima and Ryūzōji had not yet fought at Okitanawate. Hinoe instead served as the Arima base on the peninsula, connecting their political authority to a well-defended ridge and the southern coastal routes. The family faced pressure from northern Kyushu and rivals around the peninsula, but the castle remained an active residence and military center.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hinoe_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 358,
+        "node_id": 326,
+        "name": "Hinoe Castle",
+        "slug": "hinoe-castle-hizen-1600",
+        "alternate_spellings": [
+            "日野江城"
+        ],
+        "description_long": "In 1600, the Arima still held Hinoe, their family seat on the Shimabara Peninsula. Harunobu’s house had survived the conflicts of previous decades and retained its local domain. The castle connected Arima political authority with control of the peninsula’s southern approaches. Its terraced defenses were inherited from an older period but continued to serve the household.\n\nThe Arima governed from Hinoe before their subsequent relocation. Their medieval fortress remained a working seat, while the family’s later residence at Nobeoka belonged to a new stage of its history. The ridge and its enclosures anchored Arima administration in the peninsula at the time of the national crisis, linking the family to a territory it had held for generations.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hinoe_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 359,
+        "node_id": 327,
+        "name": "Hirado Castle",
+        "slug": "hirado-castle-hizen-1600",
+        "alternate_spellings": [
+            "平戸城"
+        ],
+        "description_long": "In 1600, the Matsura had recently established Hinotake-jō on the hill above Hirado Bay. Shigenobu’s residence was a new fortification on the site of the later castle, and the hill offered a defensible position above the port. Hirado’s foreign trade gave the Matsura a role beyond ordinary inland lordship, but this remained their late-sixteenth-century seat rather than a completed coastal fortress of the Edo period.\n\nThe later tower complex had not been built. Shigenobu kept Hinotake-jō in service as the Matsura residence, overlooking the port and bay. The short-lived fortification connected the family’s political seat with Hirado’s maritime commerce, while the hilltop position guarded the harbor approaches. Its architecture and scale differed from the later castle reconstructed by Matsura Takashi.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hirado_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 360,
+        "node_id": 328,
+        "name": "Kumamoto Castle",
+        "slug": "kumamoto-castle-higo-1600",
+        "alternate_spellings": [
+            "熊本城"
+        ],
+        "description_long": "In 1600, Katō Kiyomasa held Higo and was preparing to turn the earlier fortification into a far larger headquarters. The new castle had not yet reached its completed form. Kiyomasa planned an expansive complex of bailey walls, gates, moats, and a commanding keep on the older site. It already marked his position in the province and his intent to establish a durable political center after Hideyoshi’s Kyushu campaign.\n\nKiyomasa aligned with the eastern coalition, but the castle’s role extended beyond the battle to come. It was the emerging seat of a house that had gained a major western province and was consolidating authority there. The seventeenth-century complex belonged to the subsequent construction phase; in 1600 Kumamoto was the older stronghold poised for that transformation.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kumamoto_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 361,
+        "node_id": 328,
+        "name": "Kumamoto Castle",
+        "slug": "kumamoto-castle-higo-1614",
+        "alternate_spellings": [
+            "熊本城"
+        ],
+        "description_long": "In 1614, Kiyomasa’s successor had inherited a completed early-modern castle and a stable Higo domain. The vast complex served as the Katō house’s seat, with layered enclosures and a strong central citadel embodying administrative authority and military readiness. Kiyomasa’s construction transformed the older site into one of western Japan’s major castles. Its defensive system did not depend on a single keep: gates, baileys, moats, and controlled approaches worked together.\n\nKiyomasa himself had died, but his works remained the clearest expression of the house’s power. The castle was not on the Osaka battlefield, yet the national crisis made every major domain center a sign of Tokugawa order. Later destruction and modern reconstruction belong to different periods and do not alter the castle’s status in this early-seventeenth-century setting.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kumamoto_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 362,
+        "node_id": 329,
+        "name": "Hitoyoshi Castle",
+        "slug": "hitoyoshi-castle-higo-1543",
+        "alternate_spellings": [
+            "人吉城"
+        ],
+        "description_long": "In 1543, Hitoyoshi remained the Sagara family’s established base in the southern Higo basin. The house’s authority rested on generations of local tenure, with the Kuma River corridor connecting its fortified seat to settlements and routes across the basin. Its position at a river junction offered natural protection, but the Sagara also depended on political relationships with more powerful neighbors. The castle served as a durable regional headquarters, not as a new fortress created in response to European weapons.\n\nHitoyoshi’s defenses formed an evolving medieval complex. The projecting stonework and several features associated with the site belonged to a later domain period. At this earlier stage, the Sagara governed from a stronghold whose strength derived from geography, local legitimacy, and the persistence of the family’s residence. The castle anchored a notably long continuity of Sagara presence.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hitoyoshi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 363,
+        "node_id": 330,
+        "name": "Takajō (Niiro)",
+        "slug": "takajo-castle-hyuga-1575",
+        "alternate_spellings": [
+            "高城"
+        ],
+        "description_long": "In 1575, Takajō belonged to the Itō house as one of its Hyuga strongholds. Its hilltop position on the edge of the Miyazaki plain gave the Itō a defensible point along routes through the province, and the castle formed part of their network of local seats. The family still held this northern part of Hyuga after its earlier victories over neighboring powers; Shimazu control followed the Itō retreat from the province.\n\nThe castle’s later fame came from the battle fought there when the Ōtomo advanced against a Shimazu garrison, but that contest had not yet occurred. In 1575 the local authority was Itō, not the force that later defended the castle at Mimikawa. The castle remained part of the Itō domain in early summer.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%9F%8E_%28%E6%96%B0%E7%B4%8D%E9%99%A2%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 364,
+        "node_id": 331,
+        "name": "Tonokōri Castle",
+        "slug": "tonokori-castle-hyuga-1575",
+        "alternate_spellings": [
+            "都於郡城"
+        ],
+        "description_long": "In 1575, Tonokōri was still the Itō house’s principal seat in Hyuga. The elevated plateau and surrounding slopes gave the family a formidable base from which to administer its territory and monitor movement across the province. Itō Yoshisuke’s government depended on a chain of local strongholds, and Tonokōri was the clearest expression of that authority. Its defensive advantage came from the landform and enclosures rather than later stone construction.\n\nThe Itō still held the castle and the surrounding landscape. Their continuing contest with the Shimazu gave the plateau strategic value, while their northern domain remained a serious regional force. Tonokōri served as a working seat, occupied and politically significant, with its elevated position supporting the family’s control of central Hyuga.",
+        "detail_url": "https://en.wikipedia.org/wiki/Tonok%C5%8Dri_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 365,
+        "node_id": 332,
+        "name": "Iwatsurugi Castle",
+        "slug": "iwatsurugi-castle-osumi-1560",
+        "alternate_spellings": [
+            "岩剣城"
+        ],
+        "description_long": "In 1560, Iwatsurugi had passed into the hands of Shimazu Takahisa. The famous firearm-assisted siege was already in the past; the castle was a secured foothold in Ōsumi, not a battlefield where the earlier attack was still underway. Its capture enlarged the Shimazu position against the Kimotsuki, and the stronghold formed part of an expanding chain of local defenses. The steep site retained value after the assault ended.\n\nThe Shimazu presence marked the outcome of a local territorial contest during a period of broader conflict across Japan. Iwatsurugi served as a point of consolidation and a means of holding newly acquired ground. Firearms had not become universal; the stronghold remained a small fortified hill, important chiefly through Shimazu expansion and its rivalry with the Kimotsuki.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iwatsurugi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 366,
+        "node_id": 333,
+        "name": "Takayama Castle (Ōsumi)",
+        "slug": "takayama-castle-osumi-1575",
+        "alternate_spellings": [
+            "高山城"
+        ],
+        "description_long": "In 1575, Takayama had ceased to be an independent Kimotsuki seat. The family’s submission the prior year brought its former stronghold into the Shimazu political system, so Shimazu authority prevailed over the former Kimotsuki headquarters. The hilltop position remained useful for holding newly consolidated territory in Ōsumi, but the change in ownership altered the castle’s political meaning. It marked Shimazu power, not a still-sovereign Kimotsuki domain.\n\nThe Kimotsuki headquarters phase still defined the castle’s local history, but the family no longer ruled it. The Shimazu victory formed part of a sequence of submissions and campaigns that strengthened their command of southern Kyushu. The Kimotsuki had submitted the year before, and the Shimazu used their former seat to consolidate control of the peninsula.",
+        "detail_url": "https://en.wikipedia.org/wiki/K%C5%8Dyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 367,
+        "node_id": 334,
+        "name": "Kaneishi Castle",
+        "slug": "kaneishi-castle-tsushima-1543",
+        "alternate_spellings": [
+            "金石城"
+        ],
+        "description_long": "In 1543, Kaneishi was the Sō family’s seat on Tsushima. The island house occupied an unusual position between Japan and Korea, and its authority included managing practical and diplomatic channels linking the two shores. The castle marked Sō presence, while the family’s power rested as much on negotiation and trade as on fortified defense. Kaneishi served a different role from inland strongholds whose histories were dominated by sieges.\n\nThe Sō already governed from a strategic position that made their services valuable. Kaneishi served as a seat of island government with regional responsibilities. Kaneishi served as the Sō political center in the mid-sixteenth century, linking island administration to trade and diplomacy across the Korea Strait.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kaneishi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 368,
+        "node_id": 334,
+        "name": "Kaneishi Castle",
+        "slug": "kaneishi-castle-tsushima-1600",
+        "alternate_spellings": [
+            "金石城"
+        ],
+        "description_long": "In 1600, the Sō continued to rule Tsushima from their island seat. Their position differed from the inland contests dominating the central battlefield: the house’s responsibilities included preserving order on Tsushima and maintaining diplomatic and commercial channels with Korea. The island’s importance gave the Sō a role that neither depended on large mainland holdings nor disappeared with the political conflict around Sekigahara.\n\nThe Sō remained a recognized ruling family through the transition to Tokugawa authority, adapting their service to the new regime. Kaneishi represented an enduring island government when many mainland houses faced displacement. The castle architecture had accumulated over several phases; the Sō seat connected island administration with trade and diplomacy across the Korea Strait.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kaneishi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 369,
+        "node_id": 336,
+        "name": "Yonezawa Castle",
+        "slug": "yonezawa-castle-dewa-1575",
+        "alternate_spellings": [
+            "米沢城"
+        ],
+        "description_long": "In 1575, Yonezawa was a Date stronghold and a core of the family’s northern power. Its position in the basin supported administration of surrounding territory and controlled routes through inland Dewa. The Date had made it a political center over generations; Masamune, born at Yonezawa in 1567, was already a child. The Date family’s control rested on established rule across the basin and an interconnected network of strongholds.\n\nThe Date held Yonezawa before Hideyoshi’s later territorial reorganization moved them elsewhere. The Uesugi transfer belonged to a subsequent period. At this time the castle served as a living provincial headquarters within the Date network, anchoring their authority in the basin and linking the surrounding settlements to the family’s wider holdings.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yonezawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 370,
+        "node_id": 336,
+        "name": "Yonezawa Castle",
+        "slug": "yonezawa-castle-dewa-1600",
+        "alternate_spellings": [
+            "米沢城"
+        ],
+        "description_long": "In 1600, Yonezawa belonged to the Uesugi holdings centered at Aizu. After the 1598 transfer of Aizu to Uesugi Kagekatsu, Yonezawa belonged to the Uesugi holdings, and Naoe Kanetsugu served as its castellan. The Uesugi controlled this territory before the Sekigahara crisis; their postwar reduction and the later re-centering of Kagekatsu’s principal seat at Yonezawa were subsequent developments. The castle was therefore already Uesugi territory, even though Aizu remained the house’s main seat.\n\nYonezawa functioned as a significant Uesugi stronghold and administrative center within the wider domain. Its defenses and local command helped hold the eastern edge of Kagekatsu’s extensive lands. The Date period belonged to the preceding generation, while the reduced Yonezawa domain took shape only after the political settlement. In the crisis itself, however, the Uesugi held both the castle and its surrounding territory.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yonezawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 371,
+        "node_id": 337,
+        "name": "Nihonmatsu Castle",
+        "slug": "nihonmatsu-castle-mutsu-1600",
+        "alternate_spellings": [
+            "二本松城"
+        ],
+        "description_long": "In 1600, Nihonmatsu formed part of Uesugi Kagekatsu’s Aizu holdings. The castle had passed from the Date to Gamō Ujisato under Hideyoshi, then to the Uesugi when Gamō territory was redistributed. It was no longer a Date stronghold or an independent Hatakeyama seat. The high fortress guarded the southern edge of the Aizu-centered domain, connecting the castle to Uesugi administration and the contested routes of northern Mutsu.\n\nKagekatsu sided with the western coalition, and his forces still controlled Nihonmatsu during the Sekigahara crisis. The postwar reduction of the Uesugi domain and the later assignment of the castle to Matsushita belonged to the settlement after the battle. The Uesugi retained their territory, and Nihonmatsu served as one of its northern defenses.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nihonmatsu_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 372,
+        "node_id": 338,
+        "name": "Shirakawa-Komine Castle",
+        "slug": "shirakawa-komine-castle-mutsu-1575",
+        "alternate_spellings": [
+            "白河小峰城"
+        ],
+        "description_long": "In 1575, Shirakawa-Komine remained the stronghold of the Shirakawa Yūki house. Its position above the Abukuma valley gave the family a defensible center on a corridor linking northern Mutsu with the Kantō. The castle served as a local political seat and frontier fortress, reflecting the Yūki’s established authority rather than the later structure rebuilt under Tokugawa rule. Its medieval enclosures made use of the hill and surrounding terrain.\n\nThe Yūki still held the medieval Komine stronghold. Niwa Nagashige’s later rebuilding belonged to a new castle administration and followed the loss of Yūki tenure. The family’s control of the site connected its local domain with a strategic passage between regions, before Hideyoshi’s reorganization ended that long-standing authority.",
+        "detail_url": "https://en.wikipedia.org/wiki/Komine_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 373,
+        "node_id": 339,
+        "name": "Odaka Castle",
+        "slug": "odaka-castle-mutsu-1600",
+        "alternate_spellings": [
+            "小高城"
+        ],
+        "description_long": "In 1600, the Sōma remained in possession of their Mutsu domain and Odaka continued as an important family stronghold. The house had not been removed by Hideyoshi, and its political continuity carried into Tokugawa rule. The castle’s value lay in holding northeastern territory and maintaining authority over local settlements, while the family’s principal seat remained at Odaka.\n\nThe crisis did not erase the Sōma presence or make Odaka an abandoned site. Its medieval role as a family base continued alongside national political change. The move to Nakamura came in a later phase. The Sōma still held their ancestral stronghold through the national conflict, preserving the old house’s presence in northeastern Mutsu.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%AB%98%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 374,
+        "node_id": 340,
+        "name": "Hasedō Castle",
+        "slug": "hasedo-castle-dewa-1600",
+        "alternate_spellings": [
+            "長谷堂城"
+        ],
+        "description_long": "In 1600, Hasedō was a Mogami fortress under attack by Uesugi forces advancing from the south. Naoe Kanetsugu’s siege challenged Mogami control over the approaches to Yamagata, while commander Shimura Takaharu organized a determined defense. The strong position on rising ground and the garrison’s resistance made the site a significant obstacle in the campaign. Its importance came from a live military contest, not merely from later commemoration.\n\nThe Uesugi withdrawal left Hasedō in Mogami hands; the siege did not transfer it to the attackers. The siege ended without a transfer of Hasedō to the attackers; postwar domain redistribution came afterward. At the crisis itself, the Mogami still held the fortress and surrounding territory, while the attack formed part of the larger struggle accompanying Sekigahara. Hasedō remained under Mogami control throughout the siege.",
+        "detail_url": "https://en.wikipedia.org/wiki/Siege_of_Hased%C5%8D",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 375,
+        "node_id": 341,
+        "name": "Ōura Castle (Shōnai)",
+        "slug": "oura-castle-dewa-1560",
+        "alternate_spellings": [
+            "高館山"
+        ],
+        "description_long": "In 1560, the Takadate-yama stronghold belonged to the Daihōji sphere in Shōnai. It anchored local authority on the plain and gave its holders a defensible position between coastal approaches and inland routes. This Shōnai site was far from Ōura Castle in Tsugaru, a distinct stronghold associated with a different northern lineage. The Takadate ridge formed part of Dewa’s fragmented political landscape, where local houses faced pressure from both the Mogami and the Uesugi.\n\nThe Daihōji still held their residence on the ridge, while their later alliance with the Uesugi had not yet reshaped control of the region. The castle served as a local seat within a competitive provincial network. Its role was tied to the prosperous Shōnai plain and access to the coast, not to the Tsugaru region or the later political map established after the Jūgorihara campaign.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%A4%A8%E5%B1%B1",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 376,
+        "node_id": 341,
+        "name": "Ōura Castle (Shōnai)",
+        "slug": "oura-castle-dewa-1600",
+        "alternate_spellings": [
+            "高館山"
+        ],
+        "description_long": "In 1600, Shōnai remained under Uesugi authority after the Uesugi-Daihōji victory over the Mogami forces at Jūgorihara. Honjō Shigenaga and allied Mutō forces had restored the region to Uesugi influence, and the Takadate-yama stronghold belonged to that domain. It was not then held by the Mogami, nor was this the Tsugaru Ōura Castle. The fortress overlooked routes across a valuable plain that linked coastal trade with inland settlements.\n\nThe Tokugawa settlement that followed Sekigahara later transferred Shōnai to the Mogami. At the crisis itself, the Uesugi still held the region and its local strongholds. This period of Uesugi rule followed the 1588 victory and preceded the postwar reallocation; the castle’s contemporary allegiance therefore differed from both its earlier Daihōji phase and its later Mogami administration.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E9%A4%A8%E5%B1%B1",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 377,
+        "node_id": 342,
+        "name": "Teraike Castle",
+        "slug": "teraike-castle-mutsu-1575",
+        "alternate_spellings": [
+            "寺池城"
+        ],
+        "description_long": "In 1575, Teraike was still the Kasai family’s seat in northern Mutsu. The clan’s local authority rested on its castle and relationships with communities across the surrounding river valleys. Teraike was not a national capital, but it provided a fortified center from which the Kasai administered their territory and responded to neighboring powers. Its role belonged to a functioning local lordship.\n\nThe Kasai governed from Teraike before Hideyoshi’s intervention and the rising that followed their dispossession. The castle served ordinary political and defensive functions in northern Mutsu, with the family’s authority based in its relationships with the surrounding settlements. Its later transformation into a Date stronghold began only after the Kasai lost control.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E6%B1%A0%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 378,
+        "node_id": 342,
+        "name": "Teraike Castle",
+        "slug": "teraike-castle-mutsu-1600",
+        "alternate_spellings": [
+            "寺池城"
+        ],
+        "description_long": "In 1600, Teraike belonged to Date Masamune’s northern territory. The Kasai had been removed, and Date forces had restored control after the Kasai–Ōsaki rebellion. The castle therefore no longer served as a Kasai seat; it stood within the Date domain in Mutsu. Its position gave the Date authority over the local settlements and routes that had earlier supported the Kasai household.\n\nThe later Shiraishi residence had not yet been established at Teraike. Shiraishi Munezumi moved there and rebuilt the stronghold after this crisis, creating the form that became the Tōme Date seat. In 1600, the site remained under Date control before that branch-house administration took shape. The political transfer from Kasai to Date had already occurred, while the later internal Date succession was still ahead.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%AF%BA%E6%B1%A0%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 379,
+        "node_id": 343,
+        "name": "Kunohe Castle",
+        "slug": "kunohe-castle-mutsu-1575",
+        "alternate_spellings": [
+            "九戸城"
+        ],
+        "description_long": "In 1575, Kunohe was a powerful stronghold of the Kunohe branch within the wider Nanbu sphere. The branch maintained autonomy, and its extensive earthworks expressed a local power base that could not be reduced to the Nanbu chief house. The castle guarded northern routes and served as Kunohe Masazane’s command center. It remained an active seat and major military center in northern Mutsu.\n\nThe Kunohe rebellion still lay in the future; Masazane’s branch held the castle and exercised considerable autonomy within the Nanbu federation. The relationship between a powerful branch family and the central house shaped the site’s political role. Kunohe was a living fortress with substantial local authority, rather than the ruined stronghold left by the later campaign.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kunohe_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 380,
+        "node_id": 344,
+        "name": "Yokote Castle",
+        "slug": "yokote-castle-dewa-1575",
+        "alternate_spellings": [
+            "横手城"
+        ],
+        "description_long": "In 1575, Yokote remained an Onodera seat in the basin. Its high position helped the family defend its core territory and oversee routes through southern Dewa. The castle’s role was local but significant: the Onodera depended on a web of strongholds to preserve authority in a region bordered by stronger neighbors. Yokote connected that military structure with the nearby settlement and the resources of the basin.\n\nThe Onodera still held their basin seat and maintained the chain of castles used to defend southern Dewa. Their authority had not yet been extinguished by the later campaign and confiscation. Yokote served as a working stronghold, linking the family’s military organization to the surrounding agricultural communities and the routes across the province.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yokote_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 381,
+        "node_id": 344,
+        "name": "Yokote Castle",
+        "slug": "yokote-castle-dewa-1600",
+        "alternate_spellings": [
+            "横手城"
+        ],
+        "description_long": "In 1600, Yokote was still an Onodera stronghold before the campaign and confiscation that ended the family’s rule. The castle anchored their authority in the basin and was not yet a Mogami possession. The distinction mattered because the Onodera defeat and redistribution of their lands followed the national battle within the broader crisis year.\n\nThe Onodera’s military position was threatened but not yet extinguished at the crisis itself. Yokote remained useful for defending the family’s territory and monitoring routes across Dewa. The later Mogami takeover belonged to the aftermath. The Onodera held the castle at this point, before the political settlement changed control of southern Akita.",
+        "detail_url": "https://en.wikipedia.org/wiki/Yokote_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 382,
+        "node_id": 345,
+        "name": "Matsumae (Tokuyama-dachi)",
+        "slug": "tokuyama-fortress-ezo-1575",
+        "alternate_spellings": [
+            "松前城"
+        ],
+        "description_long": "In 1575, Tokuyama-dachi served as the Kakizaki family’s fortified residence in southern Ezo. The family’s authority depended on its coastal position and negotiated relations with neighboring Ainu communities, whose trade and political ties shaped the region. This was not a Japanese-style domain castle comparable to the later Matsumae keep, but a center of local power at the edge of the Japanese political order. Its harbor-facing location made exchange central to its function.\n\nThe Kakizaki governed from this earlier stronghold. Their later adoption of the Matsumae name did not alter Tokuyama-dachi’s character as a fortified residence. The nineteenth-century keep had not been built; this site supported Kakizaki authority and trade in Ezo, rather than the later Matsumae domain’s formal castle regime.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%89%8D%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 383,
+        "node_id": 345,
+        "name": "Matsumae (Tokuyama-dachi)",
+        "slug": "tokuyama-fortress-ezo-1600",
+        "alternate_spellings": [
+            "松前城"
+        ],
+        "description_long": "In 1600, the Matsumae house, renamed from Kakizaki in 1599, was shifting its seat from Tokuyama-dachi to the early Fukuyama residence at this location. The new seat was a fortified residence, not the stone-and-tower keep built centuries later. Its position in southern Ezo connected the house to coastal exchange and its political relations with Ainu communities, which remained central to Matsumae authority.\n\nThe Tokugawa confirmation of the family’s rule came later; the Matsumae name was already in use during the Sekigahara crisis. The residence at this site marked a transition between the older Kakizaki stronghold and the Fukuyama domain center. The nineteenth-century castle answered a different political and military situation, and its keep belonged to a later phase.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%89%8D%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
     }
 ]

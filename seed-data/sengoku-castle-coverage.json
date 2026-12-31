@@ -1,0 +1,974 @@
+[
+    {
+        "name": "Odawara Castle",
+        "province": "Sagami",
+        "kind": "castle",
+        "node_slug": "odawara-castle"
+    },
+    {
+        "name": "Edo Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "edo-castle"
+    },
+    {
+        "name": "Kawagoe Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "kawagoe-castle"
+    },
+    {
+        "name": "Hachiōji Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "hachioji-castle-musashi"
+    },
+    {
+        "name": "Oshi Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "oshi-castle-musashi"
+    },
+    {
+        "name": "Hachigata Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "hachigata-castle-musashi"
+    },
+    {
+        "name": "Iwatsuki Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "iwatsuki-castle-musashi"
+    },
+    {
+        "name": "Musashi-Matsuyama Castle",
+        "province": "Musashi",
+        "kind": "castle",
+        "node_slug": "matsuyama-castle-musashi"
+    },
+    {
+        "name": "Minowa Castle",
+        "province": "Kozuke",
+        "kind": "castle",
+        "node_slug": "minowa-castle-kozuke"
+    },
+    {
+        "name": "Hirai Castle",
+        "province": "Kozuke",
+        "kind": "castle",
+        "node_slug": "hirai-castle-kozuke"
+    },
+    {
+        "name": "Numata Castle",
+        "province": "Kozuke",
+        "kind": "castle",
+        "node_slug": "numata-castle-kozuke"
+    },
+    {
+        "name": "Nagurumi Castle",
+        "province": "Kozuke",
+        "kind": "castle",
+        "node_slug": "nagurumi-castle-kozuke"
+    },
+    {
+        "name": "Umayabashi (Maebashi) Castle",
+        "province": "Kozuke",
+        "kind": "castle",
+        "node_slug": "umayabashi-castle-kozuke"
+    },
+    {
+        "name": "Kanayama Castle",
+        "province": "Kozuke",
+        "kind": "castle",
+        "node_slug": "kanayama-castle-kozuke"
+    },
+    {
+        "name": "Kōnodai Castle",
+        "province": "Shimosa",
+        "kind": "castle",
+        "node_slug": "konodai-castle-shimosa"
+    },
+    {
+        "name": "Kururi Castle",
+        "province": "Kazusa",
+        "kind": "castle",
+        "node_slug": "kururi-castle-kazusa"
+    },
+    {
+        "name": "Tateyama Castle",
+        "province": "Awa (Boso)",
+        "kind": "castle",
+        "node_slug": "tateyama-castle-awa"
+    },
+    {
+        "name": "Koga Castle",
+        "province": "Shimosa",
+        "kind": "castle",
+        "node_slug": "koga-castle"
+    },
+    {
+        "name": "Utsunomiya Castle",
+        "province": "Shimotsuke",
+        "kind": "castle",
+        "node_slug": "utsunomiya-castle"
+    },
+    {
+        "name": "Karasawayama Castle",
+        "province": "Shimotsuke",
+        "kind": "castle",
+        "node_slug": "karasawayama-castle-shimotsuke"
+    },
+    {
+        "name": "Mito Castle",
+        "province": "Hitachi",
+        "kind": "castle",
+        "node_slug": "mito-castle"
+    },
+    {
+        "name": "Hitachi-Ōta Castle",
+        "province": "Hitachi",
+        "kind": "castle",
+        "node_slug": "ota-castle-hitachi"
+    },
+    {
+        "name": "Oda Castle",
+        "province": "Hitachi",
+        "kind": "castle",
+        "node_slug": "oda-castle-hitachi"
+    },
+    {
+        "name": "Ueda Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "ueda-castle-shinano"
+    },
+    {
+        "name": "Kaizu (Matsushiro) Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "kaizu-castle-shinano"
+    },
+    {
+        "name": "Katsurao Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "katsurao-castle-shinano"
+    },
+    {
+        "name": "Toishi Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "toishi-castle-shinano"
+    },
+    {
+        "name": "Fukashi (Matsumoto) Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "fukashi-castle-shinano"
+    },
+    {
+        "name": "Takatō Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "takato-castle-shinano"
+    },
+    {
+        "name": "Uehara Castle",
+        "province": "Shinano",
+        "kind": "castle",
+        "node_slug": "uehara-castle-shinano"
+    },
+    {
+        "name": "Tsutsujigasaki Yakata",
+        "province": "Kai",
+        "kind": "residence",
+        "node_slug": "tsutsujigasaki-yakata"
+    },
+    {
+        "name": "Shinpu Castle",
+        "province": "Kai",
+        "kind": "castle",
+        "node_slug": "shinpu-castle-kai"
+    },
+    {
+        "name": "Iwadono Castle",
+        "province": "Kai",
+        "kind": "castle",
+        "node_slug": "iwadono-castle-kai"
+    },
+    {
+        "name": "Kasugayama Castle",
+        "province": "Echigo",
+        "kind": "castle",
+        "node_slug": "kasugayama-castle"
+    },
+    {
+        "name": "Samegao Castle",
+        "province": "Echigo",
+        "kind": "castle",
+        "node_slug": "samegao-castle-echigo"
+    },
+    {
+        "name": "Uozu Castle",
+        "province": "Etchu",
+        "kind": "castle",
+        "node_slug": "uozu-castle-etchu"
+    },
+    {
+        "name": "Toyama Castle",
+        "province": "Etchu",
+        "kind": "castle",
+        "node_slug": "toyama-castle-etchu"
+    },
+    {
+        "name": "Matsukura Castle (Etchū)",
+        "province": "Etchu",
+        "kind": "castle",
+        "node_slug": "matsukura-castle-etchu"
+    },
+    {
+        "name": "Nanao Castle",
+        "province": "Noto",
+        "kind": "castle",
+        "node_slug": "nanao-castle"
+    },
+    {
+        "name": "Kanazawa Castle (Oyama Gobō)",
+        "province": "Kaga",
+        "kind": "castle",
+        "node_slug": "kanazawa-castle-kaga"
+    },
+    {
+        "name": "Takao Castle (Kaga)",
+        "province": "Kaga",
+        "kind": "castle",
+        "node_slug": "takao-castle-kaga"
+    },
+    {
+        "name": "Ichijōdani (Asakura castle town)",
+        "province": "Echizen",
+        "kind": "castle town",
+        "node_slug": "ichijodani"
+    },
+    {
+        "name": "Kanegasaki Castle",
+        "province": "Echizen",
+        "kind": "castle",
+        "node_slug": "kanegasaki-castle-echizen"
+    },
+    {
+        "name": "Kitanoshō Castle (site of later Fukui Castle)",
+        "province": "Echizen",
+        "kind": "castle",
+        "node_slug": "kitanosho-castle-echizen"
+    },
+    {
+        "name": "Matsukura Castle (Hida)",
+        "province": "Hida",
+        "kind": "castle",
+        "node_slug": "matsukura-castle-hida"
+    },
+    {
+        "name": "Odani Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "odani-castle-omi"
+    },
+    {
+        "name": "Kannonji Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "kannonji-castle"
+    },
+    {
+        "name": "Azuchi Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "azuchi-castle-omi"
+    },
+    {
+        "name": "Sakamoto Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "sakamoto-castle-omi"
+    },
+    {
+        "name": "Nagahama Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "nagahama-castle-omi"
+    },
+    {
+        "name": "Sawayama Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "sawayama-castle-omi"
+    },
+    {
+        "name": "Ōtsu Castle",
+        "province": "Omi",
+        "kind": "castle",
+        "node_slug": "otsu-castle-omi"
+    },
+    {
+        "name": "Inabayama (Gifu) Castle",
+        "province": "Mino",
+        "kind": "castle",
+        "node_slug": "inabayama-castle"
+    },
+    {
+        "name": "Ōgaki Castle",
+        "province": "Mino",
+        "kind": "castle",
+        "node_slug": "ogaki-castle-mino"
+    },
+    {
+        "name": "Iwamura Castle",
+        "province": "Mino",
+        "kind": "castle",
+        "node_slug": "iwamura-castle-mino"
+    },
+    {
+        "name": "Kiyosu Castle",
+        "province": "Owari",
+        "kind": "castle",
+        "node_slug": "kiyosu-castle"
+    },
+    {
+        "name": "Iwakura Castle",
+        "province": "Owari",
+        "kind": "castle",
+        "node_slug": "iwakura-castle-owari"
+    },
+    {
+        "name": "Komakiyama Castle",
+        "province": "Owari",
+        "kind": "castle",
+        "node_slug": "komakiyama-castle-owari"
+    },
+    {
+        "name": "Ōtaka Castle",
+        "province": "Owari",
+        "kind": "castle",
+        "node_slug": "otaka-castle-owari"
+    },
+    {
+        "name": "Okazaki Castle",
+        "province": "Mikawa",
+        "kind": "castle",
+        "node_slug": "okazaki-castle-mikawa"
+    },
+    {
+        "name": "Nagashino Castle",
+        "province": "Mikawa",
+        "kind": "castle",
+        "node_slug": "nagashino-castle-mikawa"
+    },
+    {
+        "name": "Yoshida Castle (Mikawa)",
+        "province": "Mikawa",
+        "kind": "castle",
+        "node_slug": "yoshida-castle-mikawa"
+    },
+    {
+        "name": "Hamamatsu Castle",
+        "province": "Totomi",
+        "kind": "castle",
+        "node_slug": "hamamatsu-castle-totomi"
+    },
+    {
+        "name": "Takatenjin Castle",
+        "province": "Totomi",
+        "kind": "castle",
+        "node_slug": "takatenjin-castle-totomi"
+    },
+    {
+        "name": "Futamata Castle",
+        "province": "Totomi",
+        "kind": "castle",
+        "node_slug": "futamata-castle-totomi"
+    },
+    {
+        "name": "Kakegawa Castle",
+        "province": "Totomi",
+        "kind": "castle",
+        "node_slug": "kakegawa-castle-totomi"
+    },
+    {
+        "name": "Sunpu Castle",
+        "province": "Suruga",
+        "kind": "castle",
+        "node_slug": "sunpu-castle-suruga"
+    },
+    {
+        "name": "Kōkokuji Castle",
+        "province": "Suruga",
+        "kind": "castle",
+        "node_slug": "kokokuji-castle-suruga"
+    },
+    {
+        "name": "Nirayama Castle",
+        "province": "Izu",
+        "kind": "castle",
+        "node_slug": "nirayama-castle-izu"
+    },
+    {
+        "name": "Yamanaka Castle",
+        "province": "Izu",
+        "kind": "castle",
+        "node_slug": "yamanaka-castle-izu"
+    },
+    {
+        "name": "Nagashima",
+        "province": "Ise",
+        "kind": "castle",
+        "node_slug": "nagashima-fortress-ise"
+    },
+    {
+        "name": "Kanbe Castle",
+        "province": "Ise",
+        "kind": "castle",
+        "node_slug": "kanbe-castle-ise"
+    },
+    {
+        "name": "Ōkawachi Castle",
+        "province": "Ise",
+        "kind": "castle",
+        "node_slug": "okawachi-castle-ise"
+    },
+    {
+        "name": "Kiriyama Castle",
+        "province": "Ise",
+        "kind": "castle",
+        "node_slug": "kirisuyama-castle"
+    },
+    {
+        "name": "Tsu (Anotsu) Castle",
+        "province": "Ise",
+        "kind": "castle",
+        "node_slug": "tsu-castle-ise"
+    },
+    {
+        "name": "Kashiwara Castle (Iga)",
+        "province": "Iga",
+        "kind": "castle",
+        "node_slug": "kashiwara-castle-iga"
+    },
+    {
+        "name": "Iga Ueno Castle",
+        "province": "Iga",
+        "kind": "castle",
+        "node_slug": "ueno-castle-iga"
+    },
+    {
+        "name": "Nijō Castle",
+        "province": "Yamashiro",
+        "kind": "castle",
+        "node_slug": "nijo-castle-yamashiro"
+    },
+    {
+        "name": "Fushimi Castle",
+        "province": "Yamashiro",
+        "kind": "castle",
+        "node_slug": "fushimi-castle-yamashiro"
+    },
+    {
+        "name": "Shōryūji Castle",
+        "province": "Yamashiro",
+        "kind": "castle",
+        "node_slug": "shoryuji-castle-yamashiro"
+    },
+    {
+        "name": "Makishima Castle",
+        "province": "Yamashiro",
+        "kind": "castle",
+        "node_slug": "makishima-castle-yamashiro"
+    },
+    {
+        "name": "Akutagawayama Castle",
+        "province": "Settsu",
+        "kind": "castle",
+        "node_slug": "akutagawa-castle"
+    },
+    {
+        "name": "Iimoriyama Castle",
+        "province": "Kawachi",
+        "kind": "castle",
+        "node_slug": "iimoriyama-castle-kawachi"
+    },
+    {
+        "name": "Ishiyama Hongan-ji",
+        "province": "Settsu",
+        "kind": "temple fortress",
+        "node_slug": "ishiyama-honganji-settsu"
+    },
+    {
+        "name": "Osaka Castle",
+        "province": "Settsu",
+        "kind": "castle",
+        "node_slug": "osaka-castle-settsu"
+    },
+    {
+        "name": "Takatsuki Castle",
+        "province": "Settsu",
+        "kind": "castle",
+        "node_slug": "takatsuki-castle-settsu"
+    },
+    {
+        "name": "Arioka (Itami) Castle",
+        "province": "Settsu",
+        "kind": "castle",
+        "node_slug": "itami-castle-settsu"
+    },
+    {
+        "name": "Takaya Castle",
+        "province": "Kawachi",
+        "kind": "castle",
+        "node_slug": "takaya-castle-kawachi"
+    },
+    {
+        "name": "Shōgaku-ji (Hatakeyama camp)",
+        "province": "Kawachi",
+        "kind": "temple fortress",
+        "node_slug": "shogakuji-fortress-kawachi"
+    },
+    {
+        "name": "Shigisan Castle",
+        "province": "Yamato",
+        "kind": "castle",
+        "node_slug": "shigisan-castle-yamato"
+    },
+    {
+        "name": "Tamonyama Castle",
+        "province": "Yamato",
+        "kind": "castle",
+        "node_slug": "tamonyama-castle-yamato"
+    },
+    {
+        "name": "Tsutsui Castle",
+        "province": "Yamato",
+        "kind": "castle",
+        "node_slug": "tsutsui-castle-yamato"
+    },
+    {
+        "name": "Yamato-Kōriyama Castle",
+        "province": "Yamato",
+        "kind": "castle",
+        "node_slug": "yamato-koriyama-castle-yamato"
+    },
+    {
+        "name": "Ōta Castle (Kii)",
+        "province": "Kii",
+        "kind": "castle",
+        "node_slug": "ota-castle-kii"
+    },
+    {
+        "name": "Negoro-ji",
+        "province": "Kii",
+        "kind": "temple fortress",
+        "node_slug": "negoroji-fortress-kii"
+    },
+    {
+        "name": "Saika Castle",
+        "province": "Kii",
+        "kind": "castle",
+        "node_slug": "saika-castle-kii"
+    },
+    {
+        "name": "Kishiwada Castle",
+        "province": "Izumi",
+        "kind": "castle",
+        "node_slug": "kishiwada-castle-izumi"
+    },
+    {
+        "name": "Himeji Castle",
+        "province": "Harima",
+        "kind": "castle",
+        "node_slug": "himeji-castle"
+    },
+    {
+        "name": "Miki Castle",
+        "province": "Harima",
+        "kind": "castle",
+        "node_slug": "miki-castle-harima"
+    },
+    {
+        "name": "Kōzuki Castle",
+        "province": "Harima",
+        "kind": "castle",
+        "node_slug": "kozuki-castle-harima"
+    },
+    {
+        "name": "Okishio Castle",
+        "province": "Harima",
+        "kind": "castle",
+        "node_slug": "okishio-castle"
+    },
+    {
+        "name": "Tottori Castle",
+        "province": "Inaba",
+        "kind": "castle",
+        "node_slug": "tottori-castle-inaba"
+    },
+    {
+        "name": "Takeda Castle (Tajima)",
+        "province": "Tajima",
+        "kind": "castle",
+        "node_slug": "takeda-castle-tajima"
+    },
+    {
+        "name": "Konosumiyama Castle",
+        "province": "Tajima",
+        "kind": "castle",
+        "node_slug": "konosumiyama-castle"
+    },
+    {
+        "name": "Kuroi Castle",
+        "province": "Tanba",
+        "kind": "castle",
+        "node_slug": "kuroi-castle-tanba"
+    },
+    {
+        "name": "Yakami Castle",
+        "province": "Tanba",
+        "kind": "castle",
+        "node_slug": "yakami-castle-tanba"
+    },
+    {
+        "name": "Tanba-Kameyama Castle",
+        "province": "Tanba",
+        "kind": "castle",
+        "node_slug": "tanba-kameyama-castle-tanba"
+    },
+    {
+        "name": "Tenjinyama Castle",
+        "province": "Bizen",
+        "kind": "castle",
+        "node_slug": "tenjinyama-castle-bizen"
+    },
+    {
+        "name": "Okayama Castle",
+        "province": "Bizen",
+        "kind": "castle",
+        "node_slug": "okayama-castle-bizen"
+    },
+    {
+        "name": "Bitchū Takamatsu Castle",
+        "province": "Bitchu",
+        "kind": "castle",
+        "node_slug": "bitchu-takamatsu-castle-bitchu"
+    },
+    {
+        "name": "Bitchū Matsuyama Castle",
+        "province": "Bitchu",
+        "kind": "castle",
+        "node_slug": "bitchu-matsuyama-castle"
+    },
+    {
+        "name": "Tsuneyama Castle",
+        "province": "Bizen",
+        "kind": "castle",
+        "node_slug": "tsuneyama-castle-bizen"
+    },
+    {
+        "name": "Yoshida-Kōriyama Castle",
+        "province": "Aki",
+        "kind": "castle",
+        "node_slug": "yoshida-koriyama-castle-aki"
+    },
+    {
+        "name": "Hiroshima Castle",
+        "province": "Aki",
+        "kind": "castle",
+        "node_slug": "hiroshima-castle-aki"
+    },
+    {
+        "name": "Satō-Kanayama Castle",
+        "province": "Aki",
+        "kind": "castle",
+        "node_slug": "kanayama-castle-aki"
+    },
+    {
+        "name": "Miyao Castle (Itsukushima)",
+        "province": "Aki",
+        "kind": "castle",
+        "node_slug": "miyao-castle-aki"
+    },
+    {
+        "name": "Ōuchi Residence (Yamaguchi)",
+        "province": "Suo",
+        "kind": "residence",
+        "node_slug": "ouchi-shi-yakata"
+    },
+    {
+        "name": "Gassan-Toda Castle",
+        "province": "Izumo",
+        "kind": "castle",
+        "node_slug": "gassantoda-castle"
+    },
+    {
+        "name": "Yamabuki Castle (Iwami Ginzan)",
+        "province": "Iwami",
+        "kind": "castle",
+        "node_slug": "yamabuki-castle-iwami"
+    },
+    {
+        "name": "Hagi Castle",
+        "province": "Nagato",
+        "kind": "castle",
+        "node_slug": "hagi-castle-nagato"
+    },
+    {
+        "name": "Okō Castle",
+        "province": "Tosa",
+        "kind": "castle",
+        "node_slug": "oko-castle-tosa"
+    },
+    {
+        "name": "Urado Castle",
+        "province": "Tosa",
+        "kind": "castle",
+        "node_slug": "urado-castle-tosa"
+    },
+    {
+        "name": "Nakamura (Tosa Ichijō seat)",
+        "province": "Tosa",
+        "kind": "residence",
+        "node_slug": "nakamura-residence-tosa"
+    },
+    {
+        "name": "Aki Castle (Tosa)",
+        "province": "Tosa",
+        "kind": "castle",
+        "node_slug": "aki-castle-tosa"
+    },
+    {
+        "name": "Shōzui Castle",
+        "province": "Awa (Shikoku)",
+        "kind": "castle",
+        "node_slug": "shozui-castle"
+    },
+    {
+        "name": "Yuzuki Castle",
+        "province": "Iyo",
+        "kind": "castle",
+        "node_slug": "yuzuki-castle"
+    },
+    {
+        "name": "Kurose Castle",
+        "province": "Iyo",
+        "kind": "castle",
+        "node_slug": "kurose-castle-iyo"
+    },
+    {
+        "name": "Sogō Castle",
+        "province": "Sanuki",
+        "kind": "castle",
+        "node_slug": "sogo-castle-sanuki"
+    },
+    {
+        "name": "Usuki (Niujima) Castle",
+        "province": "Bungo",
+        "kind": "castle",
+        "node_slug": "usuki-castle-bungo"
+    },
+    {
+        "name": "Tachibanayama Castle",
+        "province": "Chikuzen",
+        "kind": "castle",
+        "node_slug": "tachibanayama-castle-chikuzen"
+    },
+    {
+        "name": "Iwaya Castle",
+        "province": "Chikuzen",
+        "kind": "castle",
+        "node_slug": "iwaya-castle-chikuzen"
+    },
+    {
+        "name": "Kosho-san (Akizuki) Castle",
+        "province": "Chikuzen",
+        "kind": "castle",
+        "node_slug": "koshosan-castle-chikuzen"
+    },
+    {
+        "name": "Saga (Muranaka) Castle",
+        "province": "Hizen",
+        "kind": "castle",
+        "node_slug": "saga-castle-hizen"
+    },
+    {
+        "name": "Hinoe Castle",
+        "province": "Hizen",
+        "kind": "castle",
+        "node_slug": "hinoe-castle-hizen"
+    },
+    {
+        "name": "Hirado Castle",
+        "province": "Hizen",
+        "kind": "castle",
+        "node_slug": "hirado-castle-hizen"
+    },
+    {
+        "name": "Kumamoto Castle",
+        "province": "Higo",
+        "kind": "castle",
+        "node_slug": "kumamoto-castle-higo"
+    },
+    {
+        "name": "Hitoyoshi Castle",
+        "province": "Higo",
+        "kind": "castle",
+        "node_slug": "hitoyoshi-castle-higo"
+    },
+    {
+        "name": "Waifu (Kikuchi) Castle",
+        "province": "Higo",
+        "kind": "castle",
+        "node_slug": "waifu-castle"
+    },
+    {
+        "name": "Takajō (Niiro)",
+        "province": "Hyuga",
+        "kind": "castle",
+        "node_slug": "takajo-castle-hyuga"
+    },
+    {
+        "name": "Tonokōri Castle",
+        "province": "Hyuga",
+        "kind": "castle",
+        "node_slug": "tonokori-castle-hyuga"
+    },
+    {
+        "name": "Shimizu Castle",
+        "province": "Satsuma",
+        "kind": "castle",
+        "node_slug": "shimizu-castle-satsuma"
+    },
+    {
+        "name": "Uchi Castle (Kagoshima)",
+        "province": "Satsuma",
+        "kind": "residence",
+        "node_slug": "uchi-castle-satsuma"
+    },
+    {
+        "name": "Iwatsurugi Castle",
+        "province": "Osumi",
+        "kind": "castle",
+        "node_slug": "iwatsurugi-castle-osumi"
+    },
+    {
+        "name": "Takayama Castle (Ōsumi)",
+        "province": "Osumi",
+        "kind": "castle",
+        "node_slug": "takayama-castle-osumi"
+    },
+    {
+        "name": "Kaneishi Castle",
+        "province": "Tsushima",
+        "kind": "castle",
+        "node_slug": "kaneishi-castle-tsushima"
+    },
+    {
+        "name": "Nagoya Castle (Hizen)",
+        "province": "Hizen",
+        "kind": "castle",
+        "node_slug": "nagoya-castle-hizen"
+    },
+    {
+        "name": "Moji Castle",
+        "province": "Buzen",
+        "kind": "castle",
+        "node_slug": "moji-castle"
+    },
+    {
+        "name": "Kurokawa (Aizu-Wakamatsu) Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "kurokawa-castle"
+    },
+    {
+        "name": "Yonezawa Castle",
+        "province": "Dewa",
+        "kind": "castle",
+        "node_slug": "yonezawa-castle-dewa"
+    },
+    {
+        "name": "Kuwaori-Nishiyama Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "kori-nishiyama-castle"
+    },
+    {
+        "name": "Nihonmatsu Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "nihonmatsu-castle-mutsu"
+    },
+    {
+        "name": "Shirakawa-Komine Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "shirakawa-komine-castle-mutsu"
+    },
+    {
+        "name": "Odaka Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "odaka-castle-mutsu"
+    },
+    {
+        "name": "Yamagata Castle",
+        "province": "Dewa",
+        "kind": "castle",
+        "node_slug": "yamagata-castle"
+    },
+    {
+        "name": "Hasedō Castle",
+        "province": "Dewa",
+        "kind": "castle",
+        "node_slug": "hasedo-castle-dewa"
+    },
+    {
+        "name": "Ōura Castle (Shōnai)",
+        "province": "Dewa",
+        "kind": "castle",
+        "node_slug": "oura-castle-dewa"
+    },
+    {
+        "name": "Teraike Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "teraike-castle-mutsu"
+    },
+    {
+        "name": "Sannohe Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "sannohe-castle"
+    },
+    {
+        "name": "Kunohe Castle",
+        "province": "Mutsu",
+        "kind": "castle",
+        "node_slug": "kunohe-castle-mutsu"
+    },
+    {
+        "name": "Minato Castle",
+        "province": "Dewa",
+        "kind": "castle",
+        "node_slug": "minato-castle-dewa"
+    },
+    {
+        "name": "Yokote Castle",
+        "province": "Dewa",
+        "kind": "castle",
+        "node_slug": "yokote-castle-dewa"
+    },
+    {
+        "name": "Matsumae (Tokuyama-dachi)",
+        "province": "Ezo",
+        "kind": "castle",
+        "node_slug": "tokuyama-fortress-ezo"
+    }
+]

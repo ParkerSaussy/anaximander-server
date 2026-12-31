@@ -105,7 +105,7 @@ importer resolves it to the live UUID after creating the types.
 | `slug` | varchar | Yes | Type slug. |
 | `name` | varchar | Yes | Type name. |
 | `description` | varchar | No | Type description. |
-| `icon_name` | varchar | No | Lucide icon name, such as `castle`; existing rows may be null. |
+| `icon_name` | varchar | No | Lucide icon name, such as `castle`, or an HTTP(S) image URL (including S3); URL images require browser-readable CORS headers. Existing rows may be null. |
 | `parent_node_type_id` | uuid FK → `NodeType.id` | No | Parent classification; deleting the parent clears this link. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |

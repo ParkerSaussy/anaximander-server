@@ -908,7 +908,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/sagara.svg",
         "slug": "sagara-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Sagara_clan",
-        "description": "The Sagara were a warrior house from Tōtōmi that received the Kuma district of southern Higo in the early Kamakura period. From Hitoyoshi, in a mountain basin, they held the same country for some seven centuries, an unusual record of continuity.\n\nIn the Sengoku period the Sagara expanded toward the Yatsushiro coast, gaining access to overseas trade, and issued their own house laws. Pressure from the Shimazu forced them into submission in 1581. They survived the Toyotomi and Tokugawa settlements and remained lords of Hitoyoshi until the end of the Edo period.",
+        "description": "The Sagara came from Tōtōmi and received the Kuma district of southern Higo in the Kamakura period. Their base at Hitoyoshi lay in a mountain basin linked by the Kuma River to the Yatsushiro coast. Successive generations retained a foothold there despite the fragmentation of authority in Kyushu. The mountains separated Kuma from the major plains, but river routes also connected it to the sea and to commercial centers beyond the basin.\n\nDuring the Sengoku period they extended their influence toward Yatsushiro and its maritime commerce, while regulating relations among their followers through house laws. Their position between the powers of Higo and Satsuma made negotiation as important as military resistance. The expanding Shimazu compelled their submission in 1581. The family nevertheless survived the subsequent changes of regime and remained lords of Hitoyoshi throughout the Edo period, an exceptional continuity in a region repeatedly reorganized by conquest.",
         "layer_type_id": 1
     },
     {
@@ -920,7 +920,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/murakami.svg",
         "slug": "murakami-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Murakami_Yoshikiyo",
-        "description": "The Murakami of northern Shinano traced themselves to the Seiwa Genji and had long been among the most independent warrior families of the province, resisting outside control from their mountain strongholds around Katsurao.\n\nUnder Murakami Yoshikiyo they became the leading power of northern Shinano and twice defeated Takeda Shingen, at Uedahara and Toishi. Further Takeda pressure drove Yoshikiyo to seek refuge in Echigo in 1553. His appeal helped draw Nagao Kagetora into Shinano and into the long contest at Kawanakajima, and the family afterwards served the Uesugi.",
+        "description": "The Murakami of Shinano traced their descent to the Seiwa Genji and established themselves in the northern part of the province. Their stronghold at Katsurao overlooked routes through the Chikuma valley, and their authority depended on ties with other local warrior houses. Unlike a single centralized provincial government, Shinano contained numerous families whose fortified positions and local connections gave them room to act.\n\nMurakami Yoshikiyo opposed the Takeda advance from Kai and defeated Takeda forces at Uedahara and Toishi. Both engagements showed the strength of the resistance that faced Takeda Harunobu in northern Shinano, despite his earlier successes farther south. Continued pressure eventually forced Yoshikiyo out of Shinano in 1553. He sought the support of the Echigo lord Nagao Kagetora, later Uesugi Kenshin, drawing his family's fortunes into the larger struggle for northern Shinano and the approaches to Kawanakajima.",
         "layer_type_id": 1
     },
     {
@@ -932,7 +932,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/anegakoji.svg",
         "slug": "anegakoji-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Anenokōji_clan",
-        "description": "The Anegakōji were a court family appointed as provincial governors of Hida, a remote mountain province where they behaved as territorial warlords while keeping aristocratic rank.\n\nFamily quarrels and local rivals weakened the old line, and in the mid-sixteenth century the Mitsuki, a Hida warrior house, took up the Anegakōji name. Mitsuki Yoshiyori, known as Anegakōji Yoritsuna, extended control over much of the province by balancing among the Takeda, Uesugi and Oda. In 1585 Hideyoshi's general Kanamori Nagachika overran Hida and ended their rule.",
+        "description": "The Anegakōji were a courtly family with claims to authority in mountainous Hida. Rival branches and locally rooted warrior families competed for its scattered valleys, where distance from the capital gave provincial politics a strongly local character. Their aristocratic standing distinguished them from neighboring military families, but it did not remove the need for local alliances and control of castles.\n\nDuring the sixteenth century the Mitsuki rose among those warriors and assumed the Anegakōji name. Mitsuki Yoshiyori, also known as Anegakōji Yoritsuna, built a wider position by negotiating with the Takeda, Uesugi and Oda. The adoption of an established name joined the prestige of the older family to a different warrior lineage. His family's control ended in 1585 when Kanamori Nagachika entered Hida on Toyotomi Hideyoshi's behalf.",
         "layer_type_id": 1
     },
     {
@@ -944,7 +944,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/ashikaga.svg",
         "slug": "osaki-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Ōsaki,_Miyagi",
-        "description": "The Ōsaki were a branch of the Shiba family who held the hereditary office of Ōshū tandai, the shogunate's representative in Mutsu. Their title gave them great prestige among the northeastern houses.\n\nBy the Sengoku period their actual power was largely confined to a few districts of what is now northern Miyagi, and retainers' quarrels invited the intervention of the Date. Although the Ōsaki repulsed a Date army in 1588, they failed to attend Hideyoshi's Odawara campaign and were deprived of their lands in 1590.",
+        "description": "The Ōsaki descended from the Shiba and inherited the office of Ōshū tandai, a shogunal appointment associated with Mutsu. Their rank distinguished them among northeastern warrior houses, although the office did not guarantee obedience throughout the region. As ties with the central shogunate weakened, effective authority depended increasingly on the house's position among the warriors of its own districts.\n\nIn the Sengoku period the family's practical power rested on districts in northern Mutsu and the cooperation of local retainers. Internal disputes brought intervention by the neighboring Date, whose kinship links extended into other northeastern houses. The Ōsaki resisted a Date invasion in 1588 but lost their lands after failing to appear for Hideyoshi's Odawara campaign in 1590. The dispossession contributed to wider unrest among former Ōsaki and Kasai followers.",
         "layer_type_id": 1
     },
     {
@@ -956,7 +956,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/saionji.svg",
         "slug": "saionji-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Saionji_family",
-        "description": "The Iyo Saionji were a provincial branch of the great Saionji court family. Their long connection with estates in the Uwa district led a line to settle there and govern as warrior lords.\n\nThrough the Sengoku period they led a confederation of local families in southern Iyo, under pressure from the Ōtomo across the Bungo Channel, the Ichijō of Tosa and later the Chōsokabe. They submitted to Chōsokabe Motochika, then lost their position when Hideyoshi conquered Shikoku, and the line ended soon afterwards.",
+        "description": "The Saionji of Iyo were a provincial branch of a prominent court family. Their connection with estates in Uwa brought a branch to southern Iyo, where its members built a position among local warrior families rather than relying solely on court rank. The district faced the Bungo Channel, placing its coastal settlements within reach of both Shikoku and Kyushu politics.\n\nAcross the Sengoku period the house negotiated with its own followers and with powers across the channel and in neighboring Tosa. These relationships involved the Ōtomo of Bungo and the Tosa Ichijō as well as local Iyo interests. Chōsokabe expansion eventually brought the Saionji under outside pressure. The settlement following Hideyoshi's conquest of Shikoku displaced the family from its old territorial position.",
         "layer_type_id": 1
     },
     {
@@ -968,7 +968,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/ito.svg",
         "slug": "ito-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Itō_clan",
-        "description": "The Itō of Hyūga descended from the eastern Japanese warrior Kudō family and received lands in southern Kyushu in the Kamakura period. Over generations they became rivals of the Shimazu for control of Hyūga, above all for the port district of Obi.\n\nItō Yoshisuke brought the house to its height in the mid-sixteenth century, but defeat at Kizakihara in 1572 began a rapid collapse, and he fled to the Ōtomo. His son Suketake served Hideyoshi and recovered Obi, which the family held through the Edo period.",
+        "description": "The Itō of Hyūga descended from the Kudō warrior lineage and acquired lands in southern Kyushu during the Kamakura period. Over time their interests centered on eastern Hyūga, where they competed with the Shimazu and other local houses for castles, land and access to the coast. Obi became a particularly persistent object of rivalry, linking the defense of the southern frontier to control of coastal districts.\n\nUnder Itō Yoshisuke the family assembled a substantial domain. Its struggle with the Shimazu culminated in serious defeat at Kizakihara in 1572 and the subsequent loss of its territories. Yoshisuke fled toward the Ōtomo sphere in Bungo rather than retaining his former position in Hyūga. His son Suketake served Toyotomi Hideyoshi and recovered Obi; his descendants remained there as Edo-period domain lords.",
         "layer_type_id": 1
     },
     {
@@ -980,7 +980,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/amago.svg",
         "slug": "amago-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Amago_clan",
-        "description": "The Amago were a branch of the Sasaki Kyōgoku who served as deputy military governors of Izumo. From the mountain castle of Gassan-Toda, Amago Tsunehisa turned that office into independent power after recovering the fortress in 1486.\n\nUnder Tsunehisa and his grandson Haruhisa the family became one of the great powers of western Honshū, contesting the Iwami silver mines with the Ōuchi and then the Mōri. Gassan-Toda surrendered to Mōri Motonari in 1566. Loyalists led by Yamanaka Shikanosuke fought to restore the house until their final defeat in 1578.",
+        "description": "The Amago began as a branch of the Kyōgoku and served as deputies in Izumo. Amago Tsunehisa transformed the family's position after regaining Gassan-Toda Castle in the late fifteenth century. From that mountain fortress his successors built connections across the San'in region. Their expansion depended on local lords whose support could shift when competing armies approached.\n\nTheir rivalry with the Ōuchi drew in local lords and valuable Iwami silver-producing districts. Haruhisa repelled a major Ōuchi invasion in 1543, following an earlier setback against the Mōri in Aki. The Mōri later displaced the Amago from much of their territory. Gassan-Toda surrendered in 1566, and attempts by Amago loyalists, including Yamanaka Shikanosuke, to restore the family ended in defeat.",
         "layer_type_id": 1
     },
     {
@@ -992,7 +992,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/kiso.svg",
         "slug": "kiso-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Kiso_Yoshimasa",
-        "description": "The Kiso were lords of the Kiso valley in southwestern Shinano, a forested corridor carrying the inland road between eastern and western Japan. They claimed descent from the Heian-period general Kiso Yoshinaka.\n\nTakeda Shingen forced their submission in the mid-sixteenth century and bound them by marriage. In 1582 Kiso Yoshimasa turned to Oda Nobunaga, opening the way for the destruction of the Takeda. The family was later moved to the Kantō and lost its domain around 1600.",
+        "description": "The Kiso held a forested valley in southwestern Shinano and claimed descent from the celebrated warrior Kiso Yoshinaka. Their position lay along the inland route between eastern and central Japan, making their cooperation important to neighboring powers seeking passage through the mountains. Their home territory consisted of a chain of settlements along a narrow corridor rather than an extensive open plain.\n\nThe Takeda brought the family into their orbit and reinforced the connection by marriage. Kiso Yoshimasa changed sides during Oda Nobunaga's campaign against the Takeda in 1582, giving the attackers access through a strategically important frontier. The family's subsequent history took it away from its ancestral valley, and it lost its later domain around the turn of the seventeenth century.",
         "layer_type_id": 1
     },
     {
@@ -1004,7 +1004,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/shirakawa-yu%CC%84ki.svg",
         "slug": "shirakawa-yuki-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Yūki_clan",
-        "description": "The Shirakawa Yūki were a branch of the Yūki of Shimōsa established at Shirakawa, the historic gateway to the northern provinces. In the fourteenth and fifteenth centuries they were among the most influential houses of southern Mutsu.\n\nInternal divisions weakened them in the sixteenth century, while the Ashina and the Satake competed for their territory. Reduced to dependence on stronger neighbors, the Shirakawa family failed to satisfy Hideyoshi's demand for attendance at Odawara and lost its lands in 1590. Later generations served the Date.",
+        "description": "The Shirakawa Yūki were a branch of the Yūki family established at Shirakawa in southern Mutsu. Their position near the traditional gateway between the Kantō and the northern provinces gave their alliances and rivalries importance beyond the immediate district. They were distinct from the main Yūki house of Shimōsa, even though their shared ancestry connected them to the politics of eastern Japan.\n\nIn the Sengoku period the house faced competing claims from stronger neighbors, including the Ashina and Satake, as well as divisions among its own connections. Its independent standing contracted as the balance of power changed in southern Mutsu. After failing to meet Hideyoshi's requirements for the Odawara campaign in 1590, the family lost its lands; later members served the Date.",
         "layer_type_id": 1
     },
     {
@@ -1016,7 +1016,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/nasu.svg",
         "slug": "nasu-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Karasuyama_Domain",
-        "description": "The Nasu were an old warrior family of northern Shimotsuke, famous in literature for Nasu no Yoichi, the archer of the Genpei War. Their power rested on a group of closely related local houses.\n\nDuring the Sengoku period the Nasu contended with the Utsunomiya, the Satake and their own branches and retainers. Late arrival at Hideyoshi's Odawara campaign cost the head of the house his domain, but the family's line was allowed to continue with a smaller holding and lasted into the Edo period.",
+        "description": "The Nasu were a long-established warrior house of northern Shimotsuke. Their lineage was associated with Nasu no Yoichi, the archer celebrated in accounts of the Genpei War, while their actual power rested on lands and related families in the Nasu district. Their position near the approaches to Mutsu linked them to both the Kantō and the southern Tōhoku frontier.\n\nSengoku politics repeatedly drew the main house into conflicts involving its own branches, retainers, the Utsunomiya and the Satake. Family disputes could affect relations with neighboring lords because kinsmen and retainers controlled separate local positions. The family did not retain its former domain intact through Hideyoshi's settlement, but a Nasu line continued with a reduced holding and survived into the Edo period.",
         "layer_type_id": 1
     },
     {
@@ -1028,7 +1028,7 @@
         "label_icon_url": null,
         "slug": "north-ise-houses",
         "detail_url": "https://en.wikipedia.org/wiki/Ise_Province",
-        "description": "Northern Ise was divided among many small warrior families, often called the forty-eight houses. The Kanbe, Seki and Nagano of the surrounding districts and their lesser neighbors held small castles along the roads linking the capital region with the Bay of Ise.\n\nNo single lord ruled them. They allied and fought among themselves while dealing with the Kitabatake to the south and the Rokkaku across the mountains. Oda Nobunaga brought the region under his control in the late 1560s, partly by placing his sons as heirs of leading families.",
+        "description": "Northern Ise contained numerous small warrior lordships rather than a single stable territorial state. The Kanbe and Seki were among families whose castles and kinship networks controlled districts along the approaches to Ise Bay and the roads toward Ōmi. Contemporary and later accounts grouped many such families among the province's numerous local houses, but their interests and allegiances were not identical.\n\nTheir relationships involved both cooperation and local warfare. The Kitabatake of southern Ise and the Rokkaku across the mountains also sought influence among them, while the Nagano held a substantial position in central Ise. In the late 1560s Oda Nobunaga imposed a wider settlement, using military pressure and the placement of relatives in leading houses to draw the region under his authority.",
         "layer_type_id": 1
     },
     {
@@ -1040,7 +1040,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/daihoji.svg",
         "slug": "daihoji-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Dewa_Province",
-        "description": "The Daihōji, also known as the Mutō, were lords of the Shōnai plain in Dewa, a rich rice district with access to the Sea of Japan through Sakata. Their standing was strengthened by ties to the mountain shrine complex of Haguro.\n\nIn the sixteenth century retainer revolts and pressure from the Mogami undermined the house, and it sought support from the Uesugi and their vassals in Echigo. The Daihōji lost Shōnai in the struggles of the 1580s and ceased to exist as territorial lords around 1590.",
+        "description": "The Daihōji, also called the Mutō, held the Shōnai district of Dewa on the Sea of Japan. Their power rested on an agricultural plain, connections with the port of Sakata and relationships with local religious and warrior interests, including the Haguro shrine complex. The coastal plain had political connections different from those of the inland Yamagata and Yokote basins.\n\nDisputes among retainers complicated their position during the sixteenth century. The family sought support across the mountains in Echigo while confronting pressure from other Dewa lords, including the Mogami. These external relationships could strengthen a claimant without resolving rivalries among Shōnai's own warriors. Warfare in the 1580s broke the family's hold on Shōnai and ended its position as an independent territorial house.",
         "layer_type_id": 1
     },
     {
@@ -1052,7 +1052,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/matsuura.svg",
         "slug": "matsuura-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Matsura_clan",
-        "description": "The Matsuura grew out of a league of seafaring warriors along the deeply indented coast and islands of northwestern Hizen. The Hirado branch gradually emerged as its leader.\n\nIn the sixteenth century Hirado became a port for Chinese merchants and then for the Portuguese, bringing firearms, wealth and Christianity, which the family viewed with suspicion. The Matsuura submitted to Hideyoshi, fought in Korea and remained lords of Hirado through the Edo period, hosting Dutch and English trading posts in the early seventeenth century.",
+        "description": "The Matsuura emerged from the maritime warrior networks of northwestern Hizen. Different branches held positions along its indented coast and islands, with the Hirado line becoming especially prominent through its access to shipping and overseas exchange. The sea joined the family's island base to coastal communities and foreign merchants, while competition among related houses remained a feature of local politics.\n\nChinese merchants and later Europeans made Hirado an important sixteenth-century port. The family navigated opportunities for commerce alongside disputes over Christianity and regional authority. Portuguese contact brought new goods and religious influences, but the Matsuura did not become simply a Christian lordship. After submitting to Hideyoshi, they remained lords of Hirado under the Tokugawa; Dutch and English merchants subsequently maintained trading establishments there.",
         "layer_type_id": 1
     },
     {
@@ -1064,7 +1064,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/kasai.svg",
         "slug": "kasai-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Kasai_clan",
-        "description": "The Kasai were eastern warriors who received extensive lands in northern Japan after Minamoto no Yoritomo's campaign of 1189. They ruled a broad territory on the border of later Miyagi and Iwate along the Kitakami River.\n\nThroughout the Sengoku period they struggled with restless retainers, the neighboring Ōsaki and the growing influence of the Date. Their failure to join Hideyoshi's Odawara campaign led to confiscation in 1590, and a great uprising of former Kasai and Ōsaki followers broke out soon afterwards.",
+        "description": "The Kasai acquired extensive northern lands after Minamoto no Yoritomo's late twelfth-century campaigns. Their territories followed the Kitakami River and its tributaries across districts of northern Mutsu, linking inland communities to the Pacific coast. The house's position depended on connections across a wide river system rather than on a single compact castle town.\n\nThe breadth of that territory required cooperation from numerous local warrior families. During the Sengoku period the Kasai contended with retainer disputes and the influence of neighboring powers, including the Date and Ōsaki. Hideyoshi confiscated their lands in 1590 after their failure to join his Odawara campaign. Unrest soon spread among former Kasai and Ōsaki followers, demonstrating the difficulty of imposing a new settlement on their former territories.",
         "layer_type_id": 1
     },
     {
@@ -1076,7 +1076,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/ashikaga.svg",
         "slug": "nikki-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Iga_ikki",
-        "description": "The Nikki were a branch of the Ashikaga family who served the Muromachi shogunate as military governors of several provinces, including Tango and Iga.\n\nTheir power was modest compared with that of the leading governor houses. In Iga their authority was especially thin, since local samurai managed their own districts through mutual agreements. As the Sengoku period advanced the Nikki faded from political importance, and the Iga warriors organized a self-governing league.",
+        "description": "The Nikki were an Ashikaga-related warrior house that served the Muromachi shogunate as provincial governors. Their appointments included Iga and Tango, though the practical force of a governorship varied with the strength of local deputies and landholders. Iga's mountain basin contained many small warrior settlements, separated from the major political centers of the Kinai by difficult approaches.\n\nIn Iga, warriors based in small fortified residences increasingly managed affairs through local agreements. The Nikki did not create an effective centralized domain there, and their political weight diminished during the Sengoku period. The province's collective institutions reflected the importance of its resident families rather than a continuation of strong Nikki rule. Their experience contrasted with provincial deputies elsewhere who converted office into lasting territorial power.",
         "layer_type_id": 1
     },
     {
@@ -1088,7 +1088,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/ikko-ikki.svg",
         "slug": "ikko-ikki",
         "detail_url": "https://en.wikipedia.org/wiki/Ikkō-ikki",
-        "description": "The Ikkō-ikki were armed leagues of followers of the Jōdo Shinshū school of Buddhism, joining peasants, townspeople and local samurai around temple communities under the influence of the Hongan-ji.\n\nTheir most famous success came in Kaga, where they destroyed the military governor Togashi Masachika in 1488 and went on to govern the province for nearly a century. Other leagues rose in Mikawa, Echizen, Ise and around Osaka.\n\nOda Nobunaga fought them in a series of brutal campaigns. The Hongan-ji gave up its Osaka fortress in 1580, and the last Kaga strongholds fell the same decade.",
+        "description": "The Ikkō-ikki were associations of Jōdo Shinshū followers that brought together temple communities, cultivators, townspeople and warrior families. Their connections with the Hongan-ji gave them religious ties across provincial boundaries, although individual leagues had their own local interests. Religious affiliation did not erase differences of wealth, rank or political aims among the people who joined them.\n\nIn Kaga an uprising defeated the governor Togashi Masachika in 1488, inaugurating an unusually durable form of league government. Other communities took part in conflicts in Echizen, Mikawa and Ise, with their own regional circumstances and opponents. Oda Nobunaga attacked several centers; the Hongan-ji surrendered its fortified Ishiyama headquarters in 1580, and Kaga's remaining resistance was subsequently defeated.",
         "layer_type_id": 1
     },
     {
@@ -1100,7 +1100,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/aki-tosa.svg",
         "slug": "aki-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Aki_Castle",
-        "description": "The Aki were a long-established family of the eastern Tosa coast, ranked among the leading local lords known as the seven houses of Tosa.\n\nFrom Aki Castle they dominated the approaches toward Cape Muroto and maintained ties with the Ichijō, the court nobles of western Tosa. As the Chōsokabe expanded eastward from the central plain, Aki Kunitora resisted them. Defeated in 1569, he took his own life, and his territory passed to Chōsokabe Motochika.",
+        "description": "The Aki were an established warrior family of eastern Tosa, with a stronghold at Aki near the Pacific coast. They were counted among the province's leading local houses, whose power was rooted in separate districts rather than a single effective provincial government. Their lands faced coastal routes toward Cape Muroto, with mountains limiting easy movement into the interior.\n\nThe family maintained relations with the Ichijō of western Tosa while competing with other warrior houses. As the Chōsokabe expanded across the central plain, Aki Kunitora resisted their advance. His defeat and death in 1569 brought the eastern district under Chōsokabe control and marked a major change in Tosa's balance among its local houses.",
         "layer_type_id": 1
     },
     {
@@ -1112,7 +1112,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/toda.svg",
         "slug": "toda-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Tahara_Domain",
-        "description": "The Toda were warriors of the Atsumi peninsula in eastern Mikawa. From Tahara they controlled sea traffic between Mikawa Bay and the Pacific coast.\n\nTheir position between the Imagawa and the Matsudaira made shifting alliances unavoidable. In a well-known episode Toda Yasumitsu seized the young Matsudaira hostage later known as Tokugawa Ieyasu and delivered him to the Oda. The Imagawa took Tahara in 1547. Related Toda lines survived and later became fudai lords under the Tokugawa.",
+        "description": "The Toda were a Mikawa warrior family whose Tahara base stood on the Atsumi peninsula between Mikawa Bay and the Pacific. Maritime connections and the peninsula's position made their allegiance valuable to competing powers in the surrounding region. They were neither the principal Matsudaira house of Okazaki nor the Imagawa rulers of Suruga and Tōtōmi.\n\nThe Imagawa, Matsudaira and Oda all influenced the family's choices during the Sengoku period. Toda Yasumitsu became associated with the seizure of the young Matsudaira hostage later known as Tokugawa Ieyasu, who was delivered to the Oda. Imagawa forces took Tahara in 1547; related Toda lines later served the Tokugawa and continued as domain lords.",
         "layer_type_id": 1
     },
     {
@@ -1124,7 +1124,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/yamashiro-ikki.svg",
         "slug": "yamashiro-ikki",
         "detail_url": "https://en.wikipedia.org/wiki/Yamashiro_ikki",
-        "description": "The Yamashiro Ikki was a league of local samurai, supported by villagers, in the southern part of Yamashiro Province near the capital. It formed in 1485, when residents tired of fighting between rival Hatakeyama armies demanded that both withdraw.\n\nFor several years the league administered its districts through assemblies and its own regulations. Divisions among its members and the appointment of a new shogunal governor led to its submission in 1493. It became a notable example of local self-government in medieval Japan.",
+        "description": "The Yamashiro league arose in the southern part of the province immediately south of Kyōto. Local warriors and inhabitants faced prolonged devastation from rival armies of the Hatakeyama, whose succession dispute had outlasted the principal fighting of the Ōnin War. The armies' presence burdened communities living along routes between the capital and the southern Kinai.\n\nIn 1485 the league demanded the armies' withdrawal and took responsibility for local administration. Its members met in assemblies and issued rules, although their cooperation was not free of divisions. Their achievement involved a negotiated local order, not the creation of a hereditary warrior domain. A new shogunal appointment and internal disagreements contributed to the end of the league's autonomous government in 1493.",
         "layer_type_id": 1
     },
     {
@@ -1136,7 +1136,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/arima.svg",
         "slug": "arima-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Hizen-Arima_clan",
-        "description": "The Arima were lords of the Shimabara peninsula in Hizen, facing the sheltered Ariake Sea and the trading waters off western Kyushu.\n\nThey reached their greatest influence in the early sixteenth century before the rise of the Ryūzōji. Arima Harunobu became a Christian, sought Portuguese trade, and with Shimazu help defeated Ryūzōji Takanobu at Okita-Nawate in 1584. The family was transferred away from Shimabara in 1614 and continued as domain lords elsewhere.",
+        "description": "The Arima were a warrior house based on the Shimabara peninsula in Hizen, between the Ariake Sea and the waters of western Kyushu. Their influence rested on local castles, family connections and access to maritime commerce. The peninsula's ports linked its rulers to trade and diplomatic contacts beyond the immediate Hizen mainland.\n\nThe house was a significant regional force before the Ryūzōji expanded across Hizen. Arima Harunobu accepted Christianity and sought Portuguese trade; with Shimazu assistance he defeated Ryūzōji Takanobu at Okita-Nawate in 1584. That victory checked a powerful regional rival but did not end the larger reorganization of Kyushu under Hideyoshi. The family later left Shimabara and continued as domain lords elsewhere.",
         "layer_type_id": 1
     },
     {
@@ -1148,7 +1148,7 @@
         "label_icon_url": null,
         "slug": "south-hitachi-houses",
         "detail_url": "https://en.wikipedia.org/wiki/Hitachi_Province",
-        "description": "Southern Hitachi was held by several small independent families, among them the Oda of Hitachi, the Daijō and the Edo, around the lagoons and plains near Mount Tsukuba.\n\nThese houses, unrelated to the Oda of Owari, were heirs of old provincial lineages and fought one another while the Satake advanced from the north and the Koga kubō and Hōjō intervened from the south. Around 1590 the Satake, with Hideyoshi's approval, eliminated most of them and unified the province.",
+        "description": "Southern Hitachi contained a number of competing warrior houses around the lowlands, lakes and routes near Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō were distinct local lineages; the Hitachi Oda were not the Oda family of Owari. Their castles and connections with neighboring families gave each a separate base within a politically divided province.\n\nTheir rivalries unfolded alongside intervention by the Satake to the north and the Koga kubō and later Hōjō to the south. These larger powers sought allies among local lords as well as territory. The balance changed as the Satake expanded. By the time of Hideyoshi's settlement around 1590, much of the province had been brought under their authority.",
         "layer_type_id": 1
     },
     {
@@ -1160,7 +1160,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/ichijo.svg",
         "slug": "ichijo-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Ichijō_family",
-        "description": "The Tosa Ichijō were a branch of the Ichijō, one of the five regent families of the Kyōto court. Ichijō Norifusa withdrew from the war-torn capital to the family's estates in western Tosa in 1468 and built a town at Nakamura.\n\nHis successors combined courtly prestige with territorial power and trade, standing above the warrior houses of Tosa. Chōsokabe Motochika, whose family they had once sheltered, forced Ichijō Kanesada out in 1574 and defeated his attempt to return the following year.",
+        "description": "The Tosa Ichijō were a provincial branch of one of Kyōto's five regent families. Ichijō Norifusa went to the family's western Tosa estates during the Ōnin War, and his descendants established a political center at Nakamura while retaining aristocratic connections. The provincial branch developed separately from the principal regent-house line that continued at court.\n\nThe branch combined court status with alliances among local warriors and influence over the district's economic life. Ichijō Fusamoto succeeded his father Fusafuyu in 1541 and held the Nakamura position during the following decade. The family's relationship with the Chōsokabe changed as that warrior house grew stronger. Chōsokabe Motochika displaced Ichijō Kanesada in the 1570s, ending the branch's effective rule in western Tosa.",
         "layer_type_id": 1
     },
     {
@@ -1172,7 +1172,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/suwa.svg",
         "slug": "suwa-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Suwa_clan",
-        "description": "The Suwa were hereditary priests of the great Suwa Shrine who also led a powerful warrior band in the mountain basin around Lake Suwa in Shinano. Religious office and military leadership were closely joined.\n\nIn 1542 Takeda Shingen conquered Suwa and forced Suwa Yorishige to death; Takato Yoritsugu, a kinsman who had aided him, soon turned against the Takeda and was beaten. Shingen's son Katsuyori, born to Yorishige's daughter, inherited the Suwa connection. A Suwa line later recovered the domain under the Tokugawa.",
+        "description": "The Suwa combined hereditary religious authority at Suwa Shrine with warrior leadership around Lake Suwa in Shinano. Their position joined control of a strategic basin to the prestige and obligations of a major shrine, while related houses held neighboring districts. The basin connected Kai with other parts of Shinano and became a focus of competition among local and outside lords.\n\nTakeda forces conquered the Suwa basin in 1542, and Suwa Yorishige died after his defeat. His relative Takato Yoritsugu, initially aligned with the Takeda, also came into conflict with them. Marriage connected the conquerors to the defeated family: a son of Takeda Shingen and Yorishige's daughter carried a Suwa connection. Another Suwa line later recovered a domain under the Tokugawa.",
         "layer_type_id": 1
     },
     {
@@ -1184,7 +1184,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/onodera.svg",
         "slug": "onodera-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Onodera_Yoshimichi",
-        "description": "The Onodera came from Shimotsuke and acquired lands in southern Dewa in the Kamakura period. From strongholds around Yokote they ruled the Ogachi district and its surroundings.\n\nIn the Sengoku period they competed with the Andō, the Mogami and the Daihōji, reaching a high point under Onodera Kagemichi before suffering internal strife. They kept part of their lands under Hideyoshi but were dispossessed after the Sekigahara campaign, ending their rule in Dewa.",
+        "description": "The Onodera traced their origins to Shimotsuke and acquired lands in southern Dewa in the Kamakura period. Their power grew around Yokote and the Ogachi district, with mountain routes linking their territory to neighboring valleys. Onodera Tanemichi held a position at Yuzawa and cultivated relationships with warriors across the southern Dewa basin.\n\nDuring the Sengoku period the family dealt with the Andō, Daihōji and Mogami as well as rival interests among local warriors. Tanemichi's son Kagemichi rebuilt the family position after a violent retainer dispute and became associated with Yokote. Their territory survived Hideyoshi's settlement in reduced circumstances, but the family lost its Dewa holdings after the Sekigahara campaign.",
         "layer_type_id": 1
     },
     {
@@ -1196,7 +1196,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/hojo.svg",
         "slug": "hojo-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Later_Hōjō_clan",
-        "description": "The Later Hōjō were founded by Ise Sōzui, remembered as Hōjō Sōun, a man of the Ise family with ties to the shogunal administration who seized Izu and then Sagami. His successors adopted the name of the former Kamakura regents.\n\nFrom Odawara, Ujitsuna, Ujiyasu and Ujimasa built one of the best-administered domains in Japan, with land surveys, regulated taxes and a network of branch castles, and they overcame both Uesugi lines to dominate the Kantō.\n\nHideyoshi besieged Odawara in 1590. Ujimasa was ordered to take his own life, ending the house as a great territorial power.",
+        "description": "The Later Hōjō began with Ise Sōzui, commonly known as Hōjō Sōun, whose connections to the shogunal world preceded his acquisition of Izu and expansion into Sagami. His descendants adopted the prestigious Hōjō name and made Odawara their principal seat. The new name recalled the Kamakura regents but did not make Sōzui a direct continuation of their medieval government.\n\nUjitsuna, Ujiyasu and their successors developed a large Kantō domain through campaigns, alliances, branch castles and administrative measures. Their rivals included both Uesugi lines and the Satomi, while the Koga kubō's prestige also mattered to eastern politics. Land surveys and regulated obligations supported rule over a growing network of retainers and districts. Toyotomi Hideyoshi's siege of Odawara in 1590 ended the family's position as a major territorial power.",
         "layer_type_id": 1
     },
     {
@@ -1208,7 +1208,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/nagao.svg",
         "slug": "nagao-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Nagao_clan",
-        "description": "The Nagao served the Uesugi as deputy military governors, with branches in Echigo and the Kantō. The Echigo line came to hold the real power in that province from Kasugayama Castle.\n\nNagao Tamekage overthrew the Uesugi governor in 1507, though control of Echigo remained contested. His son Kagetora reunited the province, took up the cause of the exiled Kantō deputy and in 1561 inherited the Uesugi name and office. As Uesugi Kenshin he became one of the most celebrated commanders of the age.",
+        "description": "The Nagao included several branches that served the Uesugi as deputy governors. In Echigo, the line based at Kasugayama became a provincial power in its own right, although other Nagao branches and local warriors remained significant. The distinction between formal Uesugi governorship and the military resources of their deputies shaped struggles within the province.\n\nNagao Tamekage challenged and defeated his Uesugi superior in the early sixteenth century. His son Kagetora eventually consolidated his position in Echigo and took up the cause of the displaced Kantō deputy Uesugi Norimasa. The family also became involved across the mountains in Shinano, where Takeda expansion threatened local lords. After assuming the Uesugi name and office, Kagetora became known as Uesugi Kenshin.",
         "layer_type_id": 1
     },
     {
@@ -1220,7 +1220,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/saito.svg",
         "slug": "saito-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Saitō_clan",
-        "description": "The Saitō were deputy military governors of Mino under the Toki. In the sixteenth century the name passed to an ambitious family from outside the old line, represented above all by Saitō Dōsan.\n\nDōsan drove out the Toki governor and ruled Mino from Inabayama. His son Yoshitatsu rebelled and killed him in 1556. Under Yoshitatsu's young heir Tatsuoki the retainers drifted away, and Oda Nobunaga captured Inabayama in 1567, renaming it Gifu.",
+        "description": "The Saitō name was associated with deputy governors serving the Toki in Mino. The rise of Saitō Dōsan involved a different, ambitious family whose origins and ascent were later embellished in popular accounts; the transfer of power was not simply a single retainer's instantaneous coup. Mino's position between Owari and the routes to Kyōto made its internal struggles a matter of interest to neighboring lords.\n\nDōsan displaced Toki authority and ruled from Inabayama, but his own son Yoshitatsu rebelled and defeated him in 1556. The conflict divided the house and its following despite its recent gains. Under Yoshitatsu's heir Tatsuoki, Oda Nobunaga captured Inabayama in 1567 and made the former Saitō center, renamed Gifu, a base for his own expansion.",
         "layer_type_id": 1
     },
     {
@@ -1232,7 +1232,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/nagano-kudo.svg",
         "slug": "nagano-kudo-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Nagano_Narimasa",
-        "description": "The Nagano of central Ise belonged to the Kudō line and were among the strongest local families of the province, based in the hills west of the bay.\n\nFor generations they resisted the Kitabatake, the noble governors of southern Ise, in repeated local wars. In the mid-sixteenth century they accepted a Kitabatake son as heir, and after Nobunaga's invasion of Ise an Oda relative was installed at the head of the house, ending its independence.",
+        "description": "The Nagano of central Ise belonged to the Kudō lineage and held a network of mountain strongholds west of Ise Bay. They were distinct from the Nagano of Minowa in Kōzuke, despite the similarity of their names. Their territory lay between the smaller warrior houses of northern Ise and the Kitabatake sphere in the south.\n\nTheir relations with the Kitabatake of southern Ise involved prolonged rivalry as well as family arrangements. A Kitabatake son entered the house as heir, turning a relationship between opponents into a question of succession within the Nagano family. The Oda later imposed another succession arrangement as they extended their control over Ise. These changes reduced the independence of a family whose strength had rested on local alliances.",
         "layer_type_id": 1
     },
     {
@@ -1244,7 +1244,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/mimura.svg",
         "slug": "mimura-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Mimura_Iechika",
-        "description": "The Mimura were warriors of Bitchū whose rise began in the hill country around Nariwa.\n\nMimura Iechika allied with the Mōri and became the dominant figure in Bitchū, but was shot dead in 1566 by agents of Ukita Naoie. When the Mōri later made terms with the Ukita, Mimura Motochika turned to Oda Nobunaga. The Mōri besieged Matsuyama Castle, and the family was destroyed in 1575.",
+        "description": "The Mimura rose from the Nariwa district in Bitchū, a province whose river valleys connected the Inland Sea with the mountain interior. Their early territorial position was one among many local lordships exposed to the rivalry of larger western powers. The family built its strength in a political landscape that also included the Shō and other Bitchū houses.\n\nMimura Iechika expanded through alliance with the Mōri before his assassination in 1566. His son Motochika later opposed the Mōri after they reached an accommodation with the Ukita, whose interests conflicted with those of the Mimura. A prolonged siege of Matsuyama ended in the family's defeat in 1575, breaking its independent position in Bitchū.",
         "layer_type_id": 1
     },
     {
@@ -1256,7 +1256,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/kimotsuki.svg",
         "slug": "kimotsuki-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Kimotsuki_Kanetsugu",
-        "description": "The Kimotsuki were an ancient family of the Ōsumi peninsula in southern Kyushu, with their seat at Kōyama.\n\nSometimes allied with the Shimazu by marriage and often at war with them, they were their most persistent rivals in Ōsumi, cooperating with the Itō of Hyūga. Kimotsuki Kanetsugu pressed the Shimazu hard in the mid-sixteenth century. After his death the family's position collapsed, and it submitted in 1574.",
+        "description": "The Kimotsuki were a long-established house of the Ōsumi peninsula, with a principal base at Kōyama. They controlled a substantial local following and dealt with other southern Kyushu families through warfare, marriage and temporary alliances. Their districts lay across Kagoshima Bay from much of the Shimazu homeland in Satsuma, while routes northward connected them to Hyūga.\n\nTheir relationship with the Shimazu was especially consequential: kinship did not eliminate competition for land and influence. Kimotsuki Kanetsugu resisted Shimazu expansion and maintained connections with the Itō of Hyūga, another family threatened by Shimazu ambitions. After further campaigns the Kimotsuki submitted in the 1570s, bringing their independent territorial role to an end.",
         "layer_type_id": 1
     },
     {
@@ -1268,7 +1268,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/shiina.svg",
         "slug": "shiina-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Shiina_Yasutane",
-        "description": "The Shiina were deputies in eastern Etchū, serving the Hatakeyama governors from their stronghold at Matsukura.\n\nWith their superiors far away, they acted as local lords and contended with the Jinbō in the west of the province, leaning on the Nagao of Echigo for support. Later in the sixteenth century they wavered between the Uesugi and their enemies, lost Matsukura and ceased to be an independent power.",
+        "description": "The Shiina served the Hatakeyama governors in eastern Etchū and established a local base at Matsukura. Their authority grew from the distance between the province and its formal governors, and from relationships with the district's resident warriors. Their territory faced the mountains separating Etchū from Echigo and the routes west toward the Toyama plain.\n\nThe Jinbō of western Etchū became important competitors. The Shiina sought outside assistance, particularly from the Nagao of neighboring Echigo, but their alliances did not remain fixed. As the Nagao became the Uesugi, Echigo's intervention brought provincial struggles into a wider contest with other regional powers. Later conflict eroded Shiina independence and ultimately cost them their stronghold.",
         "layer_type_id": 1
     },
     {
@@ -1280,7 +1280,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/jinbo.svg",
         "slug": "jinbo-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Jinbō_Nagamoto",
-        "description": "The Jinbō were leading retainers of the Hatakeyama who administered western Etchū as deputy governors.\n\nJinbō Nagamoto rebuilt the family's strength in the sixteenth century, establishing Toyama Castle and pushing into the territory of the Shiina. This drew Nagao forces from Echigo against him. Caught between the Uesugi, the Ikkō leagues and later the Oda, the family lost its independent standing, though some members served later regimes.",
+        "description": "The Jinbō were Hatakeyama retainers whose deputy governorship gave them a base in western Etchū. As central control weakened, the family sought to turn its provincial office and local following into independent authority. Its sphere included the Toyama plain, while the Shiina held a competing position farther east.\n\nJinbō Nagamoto restored the family's position and established a center at Toyama. Competition with the Shiina brought intervention from Echigo, while religious leagues and other local powers complicated the struggle. The Nagao, later known as the Uesugi, could cross the mountains in support of allies, making Etchū's disputes part of a larger regional rivalry. The family eventually lost its autonomous position amid contests involving the Uesugi and the Oda.",
         "layer_type_id": 1
     },
     {
@@ -1292,7 +1292,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/motoyama.svg",
         "slug": "motoyama-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Chōsokabe_Motochika",
-        "description": "The Motoyama came from the mountains of central Tosa and grew into one of the strongest of the seven leading houses of the province.\n\nUnder Motoyama Shigetoki they descended toward the fertile coastal plain, where their advance brought them into lasting conflict with the Chōsokabe. After years of war Chōsokabe Motochika compelled the Motoyama to surrender in the 1560s and absorbed them into his own following.",
+        "description": "The Motoyama were a warrior house rooted in the mountainous interior of central Tosa. They ranked among the province's principal local families, whose separate power bases made control of the central plain a matter of continuing competition. The family's movement between mountain strongholds and lowland districts brought it into contact with other houses seeking the same resources.\n\nUnder Motoyama Shigetoki the family extended its interests toward the more fertile lowlands. This movement brought it into conflict with the Chōsokabe, another house recovering strength in central Tosa after earlier defeat. Chōsokabe Motochika eventually defeated the Motoyama and incorporated their territory and followers into his growing domain. The change formed part of his wider consolidation of Tosa.",
         "layer_type_id": 1
     },
     {
@@ -1304,7 +1304,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/hatano.svg",
         "slug": "hatano-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Hatano_Hideharu",
-        "description": "The Hatano rose in Tanba as supporters of the Hosokawa, holding the mountain castle of Yakami.\n\nThrough the wars of the capital region they shifted allegiance among Hosokawa factions and the Miyoshi. Hatano Hideharu at first accepted Oda Nobunaga but broke with him in 1576. Akechi Mitsuhide reduced Yakami after a long blockade, and Hideharu was executed in 1579.",
+        "description": "The Hatano became an important warrior house in Tanba, the mountainous region northwest of Kyōto. Their principal stronghold at Yakami supported a position built through local alliances and involvement in the struggles of the Hosokawa and Miyoshi. Tanba's routes connected the capital region to the interior and gave its castles strategic value to outside coalitions.\n\nThe family's Sengoku loyalties shifted with the balance of power around the capital. Hatano Hideharu initially dealt with Oda Nobunaga but later resisted his authority. Akechi Mitsuhide's prolonged campaign brought Yakami down in 1579, and Hideharu was executed after its surrender. The loss helped end the independence of the major Tanba houses during the Oda advance.",
         "layer_type_id": 1
     },
     {
@@ -1316,7 +1316,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/urakami.svg",
         "slug": "urakami-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Ukita_Naoie",
-        "description": "The Urakami were leading retainers and deputies of the Akamatsu in Harima and Bizen. Urakami Norimune was among the most influential men in the Akamatsu restoration.\n\nUrakami Muramune later turned on his lords and built independent power. His son Munekage ruled from Tenjinyama in Bizen until his own retainer, Ukita Naoie, drove him out in the 1570s, an often-cited example of subordinates overthrowing their superiors.",
+        "description": "The Urakami served the Akamatsu as important retainers and deputies in the Inland Sea provinces. Urakami Norimune played a part in restoring Akamatsu influence, but the relationship between the families later changed as deputies acquired independent resources. Their history linked the politics of Harima to those of neighboring Bizen, where local warriors held competing castles.\n\nUrakami Muramune challenged his former masters and built a power base of his own. His son Munekage held Tenjinyama in Bizen, where he depended in turn on capable retainers. Ukita Naoie eventually displaced him in the 1570s, ending the Urakami's principal territorial rule. The reversal illustrated how a deputy's rise could be followed by the growing independence of his own subordinate.",
         "layer_type_id": 1
     },
     {
@@ -1328,7 +1328,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/sho.svg",
         "slug": "sho-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Bitchū_Matsuyama_Castle",
-        "description": "The Shō were an old warrior family of Bitchū, descended from eastern retainers who settled in the province in the Kamakura period.\n\nIn the Sengoku era they held strongholds including Matsuyama Castle, which commands the Takahashi River route through the mountains. Squeezed by the Amago, the Ōuchi and Mōri, and the rising Mimura, they accepted a Mimura heir and gradually lost their separate identity in the wars for Bitchū.",
+        "description": "The Shō were an old warrior family of Bitchū, associated with eastern retainers who established themselves in western Japan during the Kamakura period. Their strongholds included Matsuyama, commanding the Takahashi River corridor through the province. The castle's position linked the inland mountain country with routes toward the Inland Sea.\n\nSengoku Bitchū was contested by local houses and by larger powers approaching from Izumo and western Honshū. The Shō had to navigate these pressures alongside the rising Mimura. A succession involving a Mimura heir tied the families together, and the Shō gradually lost their separate political standing. Control of Matsuyama later became central to the struggle between the Mimura and the Mōri.",
         "layer_type_id": 1
     },
     {
@@ -1340,7 +1340,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/iga-ikki.svg",
         "slug": "iga-ikki",
         "detail_url": "https://en.wikipedia.org/wiki/Iga_ikki",
-        "description": "The Iga league was a self-governing confederation of local samurai in the mountain basin of Iga. Its members held many small fortified residences and agreed on rules for common defense.\n\nThe province became associated with skills in scouting and irregular warfare, later celebrated as ninja traditions. The league repulsed an invasion by Oda Nobukatsu in 1579, but Nobunaga's great army overran Iga in 1581, with heavy loss of life and the end of its autonomy.",
+        "description": "The Iga league consisted of local warrior families in a mountain basin between Ise, Yamato and Ōmi. Their numerous fortified residences and collective arrangements supported local autonomy in a province where outside governors exercised limited direct control. Its members held distinct lands and interests, and cooperation rested on agreements among those local families.\n\nThe associations developed rules for common action without becoming a single hereditary lordship. Iga's military traditions later became closely associated with accounts of ninja, though the league itself encompassed a wider body of local warriors. An invasion by Oda Nobukatsu failed in 1579, but Nobunaga returned with a much larger force in 1581 and crushed organized resistance at great human cost.",
         "layer_type_id": 1
     },
     {
@@ -1352,7 +1352,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/azai.svg",
         "slug": "azai-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Azai_clan",
-        "description": "The Azai were local warriors of northern Ōmi who served the Kyōgoku before supplanting them. From Odani Castle they built a regional domain between Echizen and the capital.\n\nAzai Nagamasa threw off Rokkaku pressure and married Oichi, the sister of Oda Nobunaga. In 1570 he sided with the Asakura against Nobunaga and fought at the Anegawa. Odani fell in 1573 and Nagamasa took his own life. His three daughters went on to hold prominent places in later politics.",
+        "description": "The Azai began as local warriors of northern Ōmi and rose at the expense of the Kyōgoku, whose deputies and supporters had divided the region. Odani Castle became the center of their power between Lake Biwa and the mountains toward Echizen. Control of northern Ōmi brought the family into the politics of the principal routes between the capital and the northeast.\n\nThe family faced persistent pressure from the Rokkaku of southern Ōmi and maintained ties with the Asakura across the mountains. Azai Nagamasa later married Oda Nobunaga's sister Oichi, but sided with the Asakura when Nobunaga attacked Echizen. Odani fell to Oda forces in 1573, and Nagamasa and his father Hisamasa died there.",
         "layer_type_id": 1
     },
     {
@@ -1364,7 +1364,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/toyama.svg",
         "slug": "toyama-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Iwamura_Castle",
-        "description": "The Tōyama held the eastern districts of Mino near the Shinano border through several related houses, the chief of them at Iwamura and Naegi.\n\nTheir frontier position led them to keep ties with both the Takeda and the Oda. The Iwamura line became a focus of the struggle between those powers in the 1570s. Another branch recovered Naegi in 1600 and held it through the Edo period.",
+        "description": "The Tōyama comprised related warrior houses in eastern Mino, near the approaches to Shinano. Branches associated with Iwamura and Naegi held distinct local bases; their shared name did not make their political choices identical. The mountain routes through their districts linked the Mino plain with the inland road system of Shinano.\n\nTheir frontier placed them between the expanding Takeda and Oda. Iwamura became a contested stronghold during the wars between those powers in the 1570s, when control of castles along the border mattered to both sides. A separate branch regained Naegi in 1600 and remained there as domain lords during the Edo period.",
         "layer_type_id": 1
     },
     {
@@ -1376,7 +1376,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/akai.svg",
         "slug": "akai-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Akai_Naomasa",
-        "description": "The Akai, closely associated with the Ogino name, were warriors of the Hikami district in western Tanba, with Kuroi Castle as their great stronghold.\n\nAkai Naomasa made the family a formidable power and resisted Akechi Mitsuhide's invasion of Tanba with notable success. After Naomasa's death in 1578 the defense weakened, and Kuroi fell in 1579.",
+        "description": "The Akai, also associated with the Ogino name, were warriors of the Hikami district in western Tanba. Their mountain stronghold at Kuroi anchored a network of local relationships in a region where control by distant governors was uncertain. Their district connected routes toward Tajima and Harima with those leading east through Tanba to the capital region.\n\nAkai Naomasa made the family a significant opponent of outside intervention and resisted Akechi Mitsuhide's campaigns for Oda Nobunaga. Naomasa died in 1578, and Kuroi fell the following year. The defeat ended the family's independent position as Tanba was incorporated into the emerging Oda order, alongside the reduction of the Hatano at Yakami.",
         "layer_type_id": 1
     },
     {
@@ -1388,7 +1388,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/miyoshi.svg",
         "slug": "miyoshi-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Miyoshi_clan",
-        "description": "The Miyoshi were retainers of the Hosokawa from Awa in Shikoku who rose to dominate the central provinces.\n\nMiyoshi Nagayoshi overcame Hosokawa Harumoto and governed the capital region, with his brothers controlling Awa, Sanuki and Awaji and their sea lanes. His regime is often regarded as a forerunner of Nobunaga's.\n\nDeaths in the family and quarrels among his successors and leading retainers weakened it. Nobunaga's advance to Kyōto in 1568 ended Miyoshi supremacy, and the Shikoku branches were later overcome by the Chōsokabe.",
+        "description": "The Miyoshi were an Awa warrior family who served the Hosokawa and gained influence on both sides of the Inland Sea. Military resources from Shikoku and control of routes toward the capital helped their leaders become central participants in Kinai politics. Their rise depended on networks of kinsmen and followers rather than on the Awa branch alone.\n\nMiyoshi Nagayoshi defeated his former lord Hosokawa Harumoto and built a coalition governing much of the capital region. His brothers held important positions in Awa, Sanuki and Awaji, linking Shikoku and its sea lanes to the Kinai. Deaths and disputes weakened the coalition after his rise, and Oda Nobunaga's entry into Kyōto in 1568 displaced its central authority.",
         "layer_type_id": 1
     },
     {
@@ -1400,7 +1400,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/nagano-ko%CC%84zuke.svg",
         "slug": "nagano-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Nagano_Narimasa",
-        "description": "The Nagano of western Kōzuke were lords of Minowa Castle and leaders of the warrior bands of that district, supporting the Yamanouchi Uesugi.\n\nNagano Narimasa became famous for defending Minowa against repeated Takeda attacks as Uesugi power in the Kantō collapsed. After his death his son Narimori could not hold out, and Takeda Shingen took the castle in 1566, ending the house as a territorial power.",
+        "description": "The Nagano of western Kōzuke were based at Minowa and supported the Yamanouchi Uesugi. They were a different family from the Kudō Nagano of central Ise. Their position depended on local warrior ties in a district exposed to rival powers approaching from Shinano and the Kantō plain. The castle guarded access between the mountain frontier and the lands farther east.\n\nNagano Narimasa became known for resisting Takeda pressure while Uesugi influence contracted. His position was tied to the fortunes of the Yamanouchi house, whose Kantō deputy had faced the expanding Hōjō. After Narimasa's death, his son Narimori faced renewed attack, and Takeda Shingen captured Minowa in 1566. The loss ended the family's independent control of its principal stronghold.",
         "layer_type_id": 1
     },
     {
@@ -1412,7 +1412,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/ryuzoji.svg",
         "slug": "ryuzoji-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Ryūzōji_clan",
-        "description": "The Ryūzōji were a warrior family of the Saga plain in Hizen who began as followers of the Shōni.\n\nRyūzōji Takanobu overthrew his former lords and defeated a large Ōtomo army at Imayama in 1570, going on to dominate much of northwestern Kyushu. He was killed fighting the Arima and Shimazu at Okita-Nawate in 1584. His retainers the Nabeshima then assumed control of the domain.",
+        "description": "The Ryūzōji were warriors of the Saga plain in Hizen and initially operated within a political world dominated by the Shōni and their opponents. Their advancement depended on control of local followers as well as the weakening of older patrons. Their home territory lay near the Ariake Sea, among numerous competing Hizen houses.\n\nRyūzōji Takanobu overcame the Shōni and defeated an Ōtomo force at Imayama in 1570. His influence extended across much of northwestern Kyushu, but he was killed at Okita-Nawate in 1584 against an Arima and Shimazu alliance. The Nabeshima, formerly leading retainers, subsequently took effective control of the domain, preserving much of the political organization under different leadership.",
         "layer_type_id": 1
     },
     {
@@ -1424,7 +1424,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/bessho.svg",
         "slug": "bessho-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Bessho_Nagaharu",
-        "description": "The Bessho were a branch connected with the Akamatsu who became the leading power of eastern Harima from Miki Castle.\n\nAs Akamatsu authority faded they dealt independently with the Miyoshi, the Mōri and the Oda. Bessho Nagaharu at first cooperated with Nobunaga, then rebelled in 1578. Hashiba Hideyoshi starved Miki into surrender in 1580, and Nagaharu took his own life to save the garrison.",
+        "description": "The Bessho were connected to the Akamatsu and became influential in eastern Harima from Miki Castle. As the older governor family's authority weakened, they conducted their own relations with neighboring lords and the powers contesting western Japan. Harima lay between the Kinai and the Inland Sea provinces, making its castles important in campaigns toward the west.\n\nBessho Nagaharu initially cooperated with Oda Nobunaga but rebelled in 1578. Hashiba Hideyoshi responded with a lengthy blockade of Miki rather than a quick assault. The castle surrendered in 1580, and Nagaharu took his own life under the terms of its capitulation, ending the family's independent rule there.",
         "layer_type_id": 1
     },
     {
@@ -1436,7 +1436,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/matsunaga.svg",
         "slug": "matsunaga-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Matsunaga_Hisahide",
-        "description": "The Matsunaga rose through Matsunaga Hisahide, a man of obscure origins who became the most prominent retainer of Miyoshi Nagayoshi.\n\nHisahide conquered much of Yamato and built a notable castle on Mount Shigi and another at Tamon. He was also a connoisseur of tea. After serving and twice rebelling against Oda Nobunaga, he died at Shigisan in 1577. His brother Nagayori campaigned in Tanba under the Naitō name.",
+        "description": "The Matsunaga rose through service to the Miyoshi in the central provinces. Matsunaga Hisahide became one of Miyoshi Nagayoshi's most important associates, while his brother Nagayori, also known by the Naitō name, campaigned in Tanba. Their careers followed the expansion of Miyoshi influence from Shikoku into the political struggles surrounding Kyōto.\n\nHisahide built power in Yamato and maintained notable strongholds at Tamon and Shigisan. His political and military career intersected with religious institutions and the tea culture of the capital region. He dealt with local warrior-clerical families as well as the larger coalitions fighting for the Kinai. After serving and rebelling against Oda Nobunaga, he died during the attack on Shigisan in 1577.",
         "layer_type_id": 1
     },
     {
@@ -1448,7 +1448,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/horinouchi-kumano.svg",
         "slug": "horinouchi-clan",
         "detail_url": "https://en.wikipedia.org/wiki/Kumano_region",
-        "description": "The Horinouchi were leading warriors of the Kumano region in southern Kii, a mountainous coast famous for its three great shrines and its seafarers.\n\nHorinouchi Ujiyoshi brought much of the district under his influence, relying on both local military followers and ships. He cooperated with Nobunaga and Hideyoshi and held his lands into the Toyotomi period, but lost them after choosing the western side in 1600.",
+        "description": "The Horinouchi were a leading warrior family of Kumano in southern Kii, a district of rugged coastal routes, maritime communities and important shrines. Local power there depended on connections across both the mountains and the sea. The region's shrine centers and seafaring communities formed part of a landscape in which authority was divided among several interests.\n\nHorinouchi Ujiyoshi extended his influence in Kumano and dealt with the larger regimes of Oda Nobunaga and Toyotomi Hideyoshi. His following included local warriors and maritime resources suited to the coast. The family's position survived into the Toyotomi period, but Ujiyoshi lost his lands after supporting the western coalition in the conflict of 1600.",
         "layer_type_id": 1
     },
     {
@@ -1460,7 +1460,7 @@
         "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/saika-negoro.svg",
         "slug": "saika-negoro",
         "detail_url": "https://en.wikipedia.org/wiki/Saika_Ikki",
-        "description": "The Saika leagues and the Negoro temple were independent military communities of the lower Ki River valley in Kii. Both became renowned for the large numbers of firearms they could field and for service as hired troops.\n\nMany Saika warriors were devout followers of the Hongan-ji and defended Osaka against Oda Nobunaga, while the Negoro monks often pursued their own course. Hideyoshi's campaign of 1585 destroyed the Negoro complex and ended the independence of both.",
+        "description": "The Saika communities and Negoro temple formed distinct centers of military strength in Kii, around the lower Ki River and its approaches to the sea. Their organization drew on local warriors, religious institutions and economic networks rather than a single hereditary domain. Saika's connections with the Hongan-ji differed from Negoro's position as a major temple complex with its own interests.\n\nFirearms became an important part of their sixteenth-century military reputation. Many Saika fighters supported the Hongan-ji against Oda Nobunaga, while Negoro's leadership pursued its own alliances. Toyotomi Hideyoshi's invasion of Kii in 1585 devastated Negoro and brought the independent power of both communities to an end. The campaigns also changed the balance of power along the approaches to Osaka.",
         "layer_type_id": 1
     }
 ]

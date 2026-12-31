@@ -197,6 +197,27 @@ test('layer image captions describe each image in one sentence and follow instan
     assert.notEqual(akita.image_caption, ando.image_caption);
 });
 
+test('expanded Sengoku descriptions provide substantial overviews and view-specific accounts', () => {
+    const layers = require('../seed-data/layer.json');
+    const instances = require('../seed-data/layer-instance.json');
+    const byId = new Map(layers.map((layer) => [layer.id, layer]));
+    for (const [records, key, maximum] of [
+        [layers.filter((layer) => layer.id >= 76), 'description', 3],
+        [instances.filter((instance) => instance.id >= 180), 'description_long', 4],
+    ]) {
+        for (const record of records) {
+            const description = record[key];
+            assert.ok(description.trim().split(/\s+/).length >= 100, record.slug);
+            const paragraphs = description.split(/\n\s*\n/);
+            assert.ok(paragraphs.length >= 2 && paragraphs.length <= maximum, record.slug);
+            assert.doesNotMatch(description, /\b(?:layer|node|polygon|dataset|geojson)s?\b/i, record.slug);
+            if (record.layer_id) {
+                assert.notEqual(description, byId.get(record.layer_id).description, record.slug);
+            }
+        }
+    }
+});
+
 test('clan descriptions distinguish historical overviews from the 1467 view', () => {
     const layers = require('../seed-data/layer.json');
     const instances = require('../seed-data/layer-instance.json');

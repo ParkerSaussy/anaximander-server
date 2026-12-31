@@ -80,6 +80,8 @@ A geographic node's base record. **Links to:** optionally `NodeType`; parent of
 | `size` | integer | Yes | Node size. |
 | `image_url` | varchar | No | Image URL. |
 | `detail_url` | varchar | No | Detail URL. |
+| `startDate` | timestamptz | No | Start date for the node. |
+| `endDate` | timestamptz | No | End date for the node. |
 | `node_type_id` | uuid FK → `NodeType.id` | No | Node classification. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
@@ -113,6 +115,8 @@ optionally `Node`; many-to-many with `LayerInstance` via
 | `image_url` | varchar | No | Image URL. |
 | `detail_url` | varchar | No | Detail URL. |
 | `alternate_spellings` | varchar[] | No | Alternative spellings of the name. |
+| `startDate` | timestamptz | No | Start date for this instance. |
+| `endDate` | timestamptz | No | End date for this instance. |
 | `node_id` | uuid FK → `Node.id` | No | Base node. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |

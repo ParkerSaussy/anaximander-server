@@ -30,6 +30,7 @@ function fakeDatabase() {
         'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson', 'color', 'label_icon_url',
         'icon_name', 'lat', 'long', 'size', 'node_type_id', 'node_id', 'alternate_spellings',
     ].map((key) => [key, { type: { key: key === 'center_lat' ? 'FLOAT' : 'STRING' } }]));
+    attributes.startDate = { type: { key: 'DATE' } };
     const models = {};
     for (const name of names) {
         models[name] = {
@@ -229,6 +230,17 @@ test('new Sengoku views are ordered chronologically and describe their events', 
     assert.match(ordered[3].description_long, /Hosokawa Masamoto/);
     assert.equal(ordered[4].timeframe, '1543 CE');
     assert.match(ordered[4].description_long, /Tanegashima Tokitaka/);
+});
+
+test('seeded date strings match stored dates and detect changed dates', async () => {
+    const db = fakeDatabase();
+    const data = fixture();
+    data.node[0].startDate = '1467-01-01T00:00:00Z';
+    await seedDatabase(db, data);
+    db.models.Node.rows[0].startDate = new Date('1467-01-01T00:00:00Z');
+    await seedDatabase(db, data, { verifyOnly: true });
+    db.models.Node.rows[0].startDate = new Date('1468-01-01T00:00:00Z');
+    await assert.rejects(seedDatabase(db, data), /differs in startDate/);
 });
 
 test('conflicts roll back earlier inserts instead of overwriting existing data', async () => {

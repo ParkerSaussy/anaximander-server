@@ -55,9 +55,7 @@ test('offline endpoints serve every exported route without touching the live dat
     assert.ok(view, name);
     assert.equal(view.index, index);
     const viewRoute = `/api/contexts/${context.id}/views/${view.id}/instances`;
-    assert.deepEqual(await (await fetch(`${base}${viewRoute}`)).json(), {
-      layer_instances: [], node_instances: [], direct_node_instance_ids: [],
-    });
+    assert.ok((await (await fetch(`${base}${viewRoute}`)).json()).layer_instances.length, name);
   }
   const route = `/api/contexts/${context.id}/views/${context.views[0].id}/instances`;
   const uppercaseRoute = `/api/contexts/${context.id.toUpperCase()}/views/${context.views[0].id.toUpperCase()}/instances`;

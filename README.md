@@ -244,6 +244,8 @@ The layer-instance seeds cover the 1467, 1477, 1600, and 1614–1615 views. Thei
 boundaries are approximate reconstructions; the 1467 and 1477 sets differ from
 the client repository's earlier clan maps. The source and license of the
 underlying base map are unidentified; review rights before redistribution.
+Coastlines were realigned to Natural Earth 10m (public domain); inland borders
+follow the source tracing and remain approximate.
 A seed may name its parent with `parent_layer_instance_id`, using the parent's
 numeric seed ID. Clans without uploaded artwork have null image fields.
 

@@ -281,8 +281,9 @@ control; the Ashikaga links include rival Koga and Horikoshi branches. The
 data2 sites with later or uncertain 1467 associations are generally left
 unlinked; the battles and data3/data4 sites described below use different
 grouping criteria. These numeric references also require UUID mapping on import.
-The initially empty [view–node join seeds](./seed-data/view-node-instance.json)
-accept `{ "view_id": 1, "node_instance_id": 1 }` using the numeric seed IDs.
+The [view–node join seeds](./seed-data/view-node-instance.json) use entries such
+as `{ "view_id": 1, "node_instance_id": 116 }` with numeric seed IDs. Battle
+nodes are currently linked this way, not through clan layers.
 
 For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
 modern town-center coordinates are approximate. Later or insufficiently
@@ -296,9 +297,9 @@ coordinates. Historical references include [Yagi Castle](https://ja.wikipedia.or
 [Tachibanayama Castle](https://en.wikipedia.org/wiki/Tachibana_Castle), and
 [Yoshida-Kōriyama Castle](https://en.wikipedia.org/wiki/Yoshida-K%C5%8Driyama_Castle).
 
-The Ōnin War battle seeds cover engagements from 1467 through 1477. Their
-clan associations reflect participants or a substantive historical connection
-to the event rather than the approximate polygon containing each marker.
+The Ōnin War battle seeds cover engagements from 1467 through 1477. They are
+linked directly to the 1467 view, so they stay visible when clan layers are
+hidden.
 Several locations use a temple, castle, or wider district as an approximation;
 separate events at the same castle share coordinates and may overlap on a map.
 The 1467 view is not date-filtered, so it also returns these later battles.

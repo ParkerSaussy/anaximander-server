@@ -189,6 +189,18 @@ test('node instances do not repeat their parent node descriptions', () => {
     }
 });
 
+test('battle node instances link directly to a view rather than through layers', () => {
+    const [types, nodes, instances, layerLinks, viewLinks] = [
+        'node-type', 'node', 'node-instance', 'layer-instance-node-instance', 'view-node-instance',
+    ].map((file) => require(`../seed-data/${file}.json`));
+    const battleType = types.find((type) => type.slug === 'battle').id;
+    const battleNodes = new Set(nodes.filter((node) => node.node_type_id === battleType).map((node) => node.id));
+    for (const instance of instances.filter((item) => battleNodes.has(item.node_id))) {
+        assert.ok(viewLinks.some((link) => link.node_instance_id === instance.id), instance.slug);
+        assert.ok(!layerLinks.some((link) => link.node_instance_id === instance.id), instance.slug);
+    }
+});
+
 test('view descriptions provide substantial event context in three or four paragraphs', () => {
     const views = require('../seed-data/view.json');
     for (const view of views) {

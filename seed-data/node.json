@@ -57,7 +57,7 @@
         "description_long": "Akutagawayama Castle was a mountain fortress above the Akutagawa valley in Settsu, in present-day Takatsuki. Its elevated position overlooked routes between Kyōto and the western Kinai.\n\nThe castle is dated around 1515–1516 and was associated with the Hosokawa and later the Miyoshi. It is distinct from an earlier castle of the same name on the plain.",
         "founded": "1515–1516 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 6,
@@ -69,7 +69,7 @@
         "description_long": "Yagi Castle was a mountain fortification in Tanba Province near present-day Nantan. Its ridges overlooked routes between Kyōto and the interior of Tanba.\n\nIt was associated with the Naitō, deputy governors for the Hosokawa, and later figures in 16th-century conflicts. Its early development and succession of occupants are little documented.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 7,
@@ -81,7 +81,7 @@
         "description_long": "Bitchū Matsuyama Castle stands on a mountain above the Takahashi River in western Japan. The medieval fortification commanded Bitchū Province and was associated with successive local warrior families.\n\nThe surviving keep belongs to a much later phase. Later holders were the Shō and Mimura, whose histories are distinct from the castle's earliest occupation.",
         "founded": "Medieval period",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/bitchu%CC%84-matsuyama-castle.jpeg"
     },
     {
@@ -94,7 +94,7 @@
         "description_long": "Wakae Castle was a lowland fortification in Kawachi Province east of Ōsaka Bay. It lay near routes connecting the coastal Kinai with inland Yamato.\n\nThe castle became important in struggles between rival branches of the Hatakeyama. It changed hands during the Ōnin War and remained contested in the region.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 9,
@@ -106,7 +106,7 @@
         "description_long": "Takaya Castle was a fortification in Kawachi Province associated with the Hatakeyama family. It stood in southern Kawachi, within the region's network of castles and routes toward Yamato.\n\nThe site's early chronology and phases of occupation are uncertain. Its later association with the Kawachi Hatakeyama cannot prove its use at every earlier date.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 10,
@@ -130,7 +130,7 @@
         "description_long": "Nanao Castle was a large mountain fortification above Nanao Bay in Noto Province. It overlooked the bay and surrounding routes on the Noto peninsula.\n\nThe castle was a stronghold of the Noto branch of the Hatakeyama. Its remains are a protected historic site, preserving traces of a mountain fortress rather than an intact medieval keep.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/nanao-castle.jpeg"
     },
     {
@@ -143,7 +143,7 @@
         "description_long": "Kiyosu Castle was a fortified center in Owari Province west of modern Nagoya. It was associated with the province's Shiba administration and later became an important base of the Oda.\n\nIts role changed as Owari's political landscape shifted in the Sengoku period. The modern reconstructed tower is a later interpretation, not the 15th-century castle appearance.",
         "founded": "Early 15th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 13,
@@ -191,7 +191,7 @@
         "description_long": "Kannonji Castle was a mountain stronghold on Mount Kinugasa in southern Ōmi. It gave its occupants a commanding position near routes east of Lake Biwa.\n\nThe castle was associated with the Rokkaku and came under attack during the Ōnin War. Its remains reflect a long history of construction and conflict; the exact site is approximate.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 17,
@@ -203,7 +203,7 @@
         "description_long": "Gassantoda Castle was a mountain stronghold in eastern Izumo near present-day Yasugi. It overlooked the valley and approaches to the coast.\n\nIt became the principal stronghold of the Amago, who had served the Kyōgoku before establishing independent regional power. Its best-known history belongs to 16th-century conflicts.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/gassantoda-castle.jpeg"
     },
     {
@@ -216,7 +216,7 @@
         "description_long": "Tage Gosho was the Kitabatake family's residence and administrative center in southern Ise. It formed part of a regional complex associated with the family's authority in the province.\n\nA mountain fortification above the residence provided a separate defensive site. The complex reflected the courtly standing of its occupants.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 19,
@@ -228,7 +228,7 @@
         "description_long": "Kiriyama Castle was a mountain fortification above the Kitabatake residence at Tage in Ise. It is also known as Tage Castle and is distinct from the residence below.\n\nIts elevated position served as a defensive counterpart to the Kitabatake administrative center. Its precise medieval layout and phases of use are uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 20,
@@ -240,7 +240,7 @@
         "description_long": "Kawarade Castle was a fortified residence in Mino near the Nagara River, in present-day Gifu. It was associated with the Toki, shugo of Mino.\n\nThe residence belonged to a changing political landscape in which the Toki and their deputies competed for influence. It is distinct from the Mino castles that became prominent later.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 21,
@@ -252,7 +252,7 @@
         "description_long": "Sagiyama Castle was a hilltop fortification in Mino, in present-day Gifu. Its elevated site was one of several castles associated with medieval warrior families.\n\nIt is connected with the Toki and later the Saitō, whose rise changed Mino's balance of power. The later association does not describe every phase of the castle's earlier history.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 22,
@@ -264,7 +264,7 @@
         "description_long": "Inabayama Castle was a mountain fortress above the Mino plain, later known as Gifu Castle. It overlooked the area that became Gifu.\n\nThe castle was especially associated with the Saitō and Oda Nobunaga in the 16th century. Little is known in detail about its earliest occupation.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 23,
@@ -276,7 +276,7 @@
         "description_long": "Konosumiyama Castle was a mountain fortification in Tajima on the Sea of Japan side of western Honshū. It formed part of a regional network of castles and routes.\n\nThe castle is associated with the Yamana family and their administration of Tajima. Its role belonged to regional power rather than the family's Kyōto residences.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/konosumiyama-castle.jpeg"
     },
     {
@@ -289,7 +289,7 @@
         "description_long": "Takeda Castle stands on a mountain in Tajima, overlooking the surrounding valleys. It is associated with the regional Yamana, not the unrelated Takeda of Kai.\n\nThe dramatic stone walls visible today belong to later rebuilding. They do not reproduce the appearance of the medieval fortification.",
         "founded": "15th century",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/takeda-castle.jpeg"
     },
     {
@@ -302,7 +302,7 @@
         "description_long": "Fuse Tenjinyama Castle was a fortification near Lake Koyama in Inaba, in present-day Tottori. It stood in the coastal region of the province.\n\nThe site is associated with the Yamana of Inaba. Its detailed phases of construction and occupation are uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 26,
@@ -314,7 +314,7 @@
         "description_long": "Ueshi Castle was a mountain fortification in Hōki Province, in western Honshū. Its name is also rendered Ueishi or Ueshi-jō.\n\nThe castle is associated with regional Yamana authority in Hōki. The chronology of its early occupation is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 27,
@@ -326,7 +326,7 @@
         "description_long": "Okishio Castle was a mountain stronghold in Harima, traditionally attributed to Akamatsu Masanori. It overlooked routes and settlements in the province.\n\nTraditional accounts date its construction to 1469. It was not an established Yamana seat before that date.",
         "founded": "1469 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 28,
@@ -338,7 +338,7 @@
         "description_long": "Himeji Castle developed from a fortified site in Harima associated with the Akamatsu and their retainers. It occupies a strategic position on routes west of the Kinai.\n\nThe celebrated white keep and extensive complex came from later rebuilding, especially around 1600. They are not the appearance of the medieval fortification.",
         "founded": "Medieval period",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 29,
@@ -350,7 +350,7 @@
         "description_long": "Shirahata Castle was a mountain stronghold in western Harima. It formed part of the defensive network controlling routes through the region.\n\nThe castle was associated with the Akamatsu and struggles over Harima. Its history is distinct from the later development of nearby Himeji Castle.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 30,
@@ -374,7 +374,7 @@
         "description_long": "Kōnomine Castle was a mountain fortification above Yamaguchi in Suō, associated with the Ōuchi. It is distinct from the family's Yamaguchi residence.\n\nThe castle belongs to the 16th century. Its later military role belongs to the 16th century, not to the Ōuchi seat in 1467.",
         "founded": "16th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 32,
@@ -386,7 +386,7 @@
         "description_long": "Katsuyama Castle was a mountain fortification in Nagato near present-day Shimonoseki. It belongs to the wider history of regional powers in western Honshū.\n\nA later Katsuyama residence stood at the foot of the mountain below the summit works. The early occupation of the site is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 33,
@@ -410,7 +410,7 @@
         "description_long": "Yuzuki Castle was a moated residence and fortification near the Dōgo hot springs in Iyo. It served as a regional center of the Kōno family, with interests across the Inland Sea.\n\nThe remains preserve a medieval warrior residence rather than a later high stone keep. They are protected as a historic site in present-day Matsuyama.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yuzuki-castle.jpeg"
     },
     {
@@ -423,7 +423,7 @@
         "description_long": "Shōzui was a fortified residence and political center in Awa on Shikoku, near a former course of the Yoshino River. Waterways and marshes protected the site and connected it with routes across the Inland Sea.\n\nIt was associated with the Awa Hosokawa and later the Miyoshi. The remains in present-day Aizumi are protected; the river's course has changed.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 36,
@@ -459,7 +459,7 @@
         "description_long": "Tsutsujigasaki Yakata was the fortified residence of the Kai Takeda in present-day Kōfu. Takeda Nobutora established it in 1519 as the family's political center.\n\nIt belongs to the later rise of the Kai Takeda and campaigns across central Japan. It postdates the earlier Takeda centers in the Isawa area.",
         "founded": "1519 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 39,
@@ -483,7 +483,7 @@
         "description_long": "Yōgaiyama Castle was a mountain fortification north of the later Tsutsujigasaki residence in Kai. It is also known as Yōgai Castle.\n\nIt is associated with the Takeda and the defense of their later residence area. Its early chronology and use before Tsutsujigasaki are uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 41,
@@ -495,7 +495,7 @@
         "description_long": "Nochiseyama Castle is a mountain castle overlooking Obama in Wakasa. Takeda Motomitsu began it in 1522. Its position guarded the approaches to Obama, but it is a later Takeda fortification rather than a seat in 1467.",
         "founded": "1522 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 42,
@@ -507,7 +507,7 @@
         "description_long": "Kanayama Castle is a mountain castle in Aki north of modern Hiroshima. It was associated with the Aki Takeda. The exact line of occupation and its medieval plan require caution, since the present landscape and later Aki history can obscure earlier phases.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 43,
@@ -531,7 +531,7 @@
         "description_long": "Hayashi Castle was a mountain castle complex near Matsumoto in Shinano. It is associated with the Ogasawara family. Its ridges and enclosures formed part of the defensive landscape of the Matsumoto basin. Its exact medieval phases require further study.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/hayashi-castle.jpeg"
     },
     {
@@ -544,7 +544,7 @@
         "description_long": "Kasugayama Castle was a mountain castle in Echigo associated with the Nagao deputy governors and later Uesugi Kenshin. Its position controlled access within the Echigo plain and became famous through Kenshin's later career. The 1467 landscape differed from the castle's better-known form.",
         "founded": null,
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/katsugayama-castle.jpeg"
     },
     {
@@ -581,7 +581,7 @@
         "description_long": "Takao Castle was a mountain fortification in Kaga associated with the Togashi family. It controlled a hill position south of the Hokuriku plain. It was destroyed during the Ikkō-ikki revolt of 1488. It was one of several strongpoints tied to the turbulent politics of Kaga.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 49,
@@ -593,7 +593,7 @@
         "description_long": "Koga Castle was a castle in Shimōsa and the seat of the Koga kubō, the eastern Kantō branch of the Ashikaga. Ashikaga Shigeuji ruled from Koga during the Kyōtoku conflict and opposed the shogunate-backed Horikoshi kubō and Uesugi.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/koga-castle.jpeg"
     },
     {
@@ -618,7 +618,7 @@
         "description_long": "Hirai Castle was a fortification in Kōzuke near Fujioka associated with the Yamanouchi Uesugi and the Kantō kanrei. It belonged to the Uesugi's network of eastern campaigns. Little is known of its full medieval plan.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 52,
@@ -630,7 +630,7 @@
         "description_long": "Kawagoe Castle was a castle in Musashi traditionally associated with Ōta Dōkan and his father Dōshin, retainers of the Ōgigayatsu Uesugi. Founded in 1457, it became a strategic base in the Kantō. Its later fortifications and townscape developed after Dōkan's time.",
         "founded": "1457 CE",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/kawagoe-castle.jpeg"
     },
     {
@@ -643,7 +643,7 @@
         "description_long": "Edo Castle was a fortified site in Musashi rebuilt by Ōta Dōkan in 1457. It later became the foundation of the Tokugawa capital. The vast stone-walled castle is a later form. Its first enclosure was modest compared with Edo's Edo-period transformation.",
         "founded": "1457 CE",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/edo-castle.jpg"
     },
     {
@@ -656,7 +656,7 @@
         "description_long": "Odawara Castle was a castle in western Sagami held by the Ōmori before becoming the stronghold of the Later Hōjō. The Hōjō developed it into a major political and military center. The later complex is more elaborate than the medieval fortification known in 1467.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/odawara-castle.jpeg"
     },
     {
@@ -669,7 +669,7 @@
         "description_long": "Ōta Castle was a castle in Hitachi at present-day Hitachiōta associated with the Satake family. Its position controlled the Kuji River and the approaches between northern Hitachi and the interior. The exact medieval plan and 1467 holder are uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 56,
@@ -681,7 +681,7 @@
         "description_long": "Kōri-Nishiyama Castle was a mountain castle in southern Mutsu associated with the Date family before their later relocations. Its hills commanded one of the Date family's early domains. The exact extent and chronology of the medieval fortification remain uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/ko%CC%84ri-nishiyama-castle.jpg"
     },
     {
@@ -694,7 +694,7 @@
         "description_long": "A fortified site at Yanagawa in southern Mutsu Province, within the district historically associated with the Date family.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yanagawa-castle.jpeg"
     },
     {
@@ -707,7 +707,7 @@
         "description_long": "A castle of the Nanbu in northern Mutsu, traditionally built after the destruction of their earlier Seijūji residence in 1539. The castle was not their seat at the outbreak of the Ōnin War.",
         "founded": "16th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 59,
@@ -719,7 +719,7 @@
         "description_long": "The medieval Ashina stronghold in Aizu, later rebuilt and known as Aizuwakamatsu or Tsuruga Castle.",
         "founded": "1384 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 60,
@@ -743,7 +743,7 @@
         "description_long": "A mountain castle at Takasakiyama in Bungo Province, distinct from the later Takasaki Castle in Kōzuke.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 62,
@@ -755,7 +755,7 @@
         "description_long": "A mountain castle in eastern Hizen Province, associated with the Shōni and their retainers.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 63,
@@ -767,7 +767,7 @@
         "description_long": "The castle site at Waifu in Higo Province associated with the Kikuchi family, near present-day Kikuchi.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 64,
@@ -779,7 +779,7 @@
         "description_long": "A castle site in Satsuma Province associated with the Shimazu, north of the center of present-day Kagoshima.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 65,
@@ -791,7 +791,7 @@
         "description_long": "A Shimazu residence in present-day Kagoshima, built by Shimazu Takahisa in 1550 after he left Shimizu Castle. It was not a seat in 1467.",
         "founded": "1550 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 66,
@@ -827,7 +827,7 @@
         "description_long": "The fortified residence of the Ogasawara shugo in Shinano, also known as Igawa Castle. It was established in the Matsumoto area in the 14th century.",
         "founded": "1334 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 69,
@@ -839,7 +839,7 @@
         "description_long": "A Hizen mountain castle near present-day Miyaki, associated with the Shibukawa Kyūshū deputies. A nearby Shōni-associated castle was also called Ayabe, so the identification is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 70,
@@ -851,7 +851,7 @@
         "description_long": "A coastal fortification at Tsuchizaki in Dewa, associated with the Minato branch of the Andō. A traditional 1436 founding date is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 71,
@@ -863,7 +863,7 @@
         "description_long": "An Andō mountain castle and fortified-residence complex near Hiyama in Dewa. Construction is traditionally said to have begun in 1456, with later work completed around 1495.",
         "founded": "15th century",
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 72,
@@ -875,7 +875,7 @@
         "description_long": "An outlying medieval fortification northwest of Hiyama Castle, distinct from the modern city of Ōdate.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 73,
@@ -887,7 +887,7 @@
         "description_long": "A medieval outlying fortification west of Hiyama Castle, forming part of the Hiyama defensive complex.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 74,
@@ -911,7 +911,7 @@
         "description_long": "The principal Mogami castle at Yamagata in Dewa, traditionally founded by Shiba Kaneyori in the 1350s. The extensive later castle layout differed from the medieval fort.",
         "founded": "14th century",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/yamagata-castle.jpeg"
     },
     {
@@ -924,7 +924,7 @@
         "description_long": "A castle on Mount Maizuru at Tendō in Dewa, associated with the Tendō branch of the Mogami. Its origin is traditionally placed in the 14th century.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tendo-castle.jpeg"
     },
     {
@@ -937,7 +937,7 @@
         "description_long": "A castle at Kaminoyama in Dewa associated with later Mogami–Date conflicts. The named castle was founded in 1535; accounts also describe an earlier fort in the area.",
         "founded": "1535 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 78,
@@ -949,7 +949,7 @@
         "description_long": "A fortified residence of the Namioka Kitabatake in northern Mutsu, with enclosures separated by moats and earthen banks. Aomori City dates construction to the 1460s, but the complex's condition in 1467 is uncertain.\n\nExcavations have recovered ceramics and other objects reflecting the community's contacts and daily life. Ōura Tamenobu took the castle in 1578.",
         "founded": "15th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 79,
@@ -961,7 +961,7 @@
         "description_long": "A medieval fortified complex at Hachinohe in Mutsu, traditionally founded by Nanbu Moroyuki in 1334.",
         "founded": "1334 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 80,
@@ -985,7 +985,7 @@
         "description_long": "A mountain castle in Yamato traditionally dated to the 14th century and later associated with the Ochi. The extensive surviving stone fortifications are later.",
         "founded": "14th century",
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 82,
@@ -997,7 +997,7 @@
         "description_long": "A mountain castle in Yamato, historically a principal stronghold of the Ochi family in the Takatori area.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 83,
@@ -1009,7 +1009,7 @@
         "description_long": "A castle traditionally associated with the early Satomi in southern Awa. Its exact location near present-day Shirahama is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 84,
@@ -1021,7 +1021,7 @@
         "description_long": "A Satomi castle in Awa traditionally attributed to construction beginning in 1486 and completed around 1491; the precise dates are uncertain.",
         "founded": "Late 15th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 85,
@@ -1033,7 +1033,7 @@
         "description_long": "A coastal castle in Awa later used by the Satomi and associated with their maritime defenses.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 86,
@@ -1045,7 +1045,7 @@
         "description_long": "A long-established castle and administrative center of the Utsunomiya family in Shimotsuke. Later reconstructions altered its medieval form.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 87,
@@ -1057,7 +1057,7 @@
         "description_long": "A river-terrace fortification near the Kinugawa in Shimotsuke associated with the Haga family.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/tobiyama-castle.jpeg"
     },
     {
@@ -1070,7 +1070,7 @@
         "description_long": "A large mountain castle in Aizu built by Ashina Moriuji, with construction beginning in 1561 and completion traditionally dated to 1568.",
         "founded": "1561–1568 CE",
         "size": 2,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 89,
@@ -1082,7 +1082,7 @@
         "description_long": "A coastal castle in Suruga associated with Imagawa retainers. Its construction is traditionally placed in the Tenbun era, 1532–1555.",
         "founded": "16th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 90,
@@ -1094,7 +1094,7 @@
         "description_long": "A mountain fortification above Sunpu in Suruga associated with the Imagawa; its construction is commonly attributed to the early 15th century.",
         "founded": "Early 15th century",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/shizuhatayama-castle.webp"
     },
     {
@@ -1119,7 +1119,7 @@
         "description_long": "A mountain castle in Tango behind the Isshiki shugo residence at Hatta. The fortress is also called Hatta or Yata Castle; it is not a separate second mountain castle.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 93,
@@ -1143,7 +1143,7 @@
         "description_long": "A medieval fortification at Kumanoshō in southern Higo, now in Kumamoto's Jōnan district. It is distinct from the historic Kumamoto settlement farther north.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 95,
@@ -1239,7 +1239,7 @@
         "description_long": "A fortification on the northern Kyūshū side of the Kanmon Strait, contested by regional powers and associated with the Ōuchi.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 103,
@@ -1251,7 +1251,7 @@
         "description_long": "A castle in Hitachi held for much of the medieval period by the Edo family and captured by the Satake in 1590.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 104,
@@ -1275,7 +1275,7 @@
         "description_long": "A castle associated with the Date in the Yonezawa area of Dewa. The exact site of the stronghold is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 106,
@@ -1287,7 +1287,7 @@
         "description_long": "A castle near Iida in southern Shinano, associated with the Matsuo branch of the Ogasawara by the mid-15th century.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 107,
@@ -1299,7 +1299,7 @@
         "description_long": "A castle near Iida associated with the Suzuoka Ogasawara, a branch distinct from their Matsuo relatives.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/nodes/fortifications/suzuoka-castle.jpg"
     },
     {
@@ -1324,7 +1324,7 @@
         "description_long": "A fortification named in the Izumi area of northern Satsuma. The precise site of the stronghold is uncertain.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 110,
@@ -1336,7 +1336,7 @@
         "description_long": "A castle in southern Hyūga traditionally built in 1375 by Kitagō Yoshihisa, giving its name to the surrounding Miyakonojō area.",
         "founded": "1375 CE",
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 111,
@@ -1372,7 +1372,7 @@
         "description_long": "A mountain castle in northern Mino with traditions of an earlier medieval origin; it became a Toki refuge in the 16th century.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3
+        "node_type_id": 6
     },
     {
         "id": 114,
@@ -2623,7 +2623,7 @@
         "description_long": "Itami Castle was a lowland fortification in northern Settsu, built by the local Itami family in the medieval period. It stood near routes between the Osaka Bay region and inland settlements.\n\nThe site was rebuilt and enlarged by Araki Murashige in the 16th century, when it became known as Arioka Castle. Remains of the fortified complex survive near present-day Itami Station.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "detail_url": "https://en.wikipedia.org/wiki/Itami_Castle"
     },
     {
@@ -2635,7 +2635,7 @@
         "description_long": "Takamatsu Castle was a coastal castle in Sanuki, begun in 1588 by Ikoma Chikamasa. Its seawater moats and position beside the Inland Sea made it a notable example of a Japanese sea castle.\n\nThe castle later served the Matsudaira rulers of Takamatsu. Parts of its defenses and buildings survive in Tamamo Park, although its main keep no longer stands.",
         "founded": "1588 CE",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "detail_url": "https://en.wikipedia.org/wiki/Takamatsu_Castle_(Sanuki)"
     },
     {
@@ -2647,7 +2647,7 @@
         "description_long": "Ōtakasaka refers to the hill in Tosa where earlier fortifications preceded the better-known Kōchi Castle. The site overlooks the plain around the modern city of Kōchi.\n\nChōsokabe Motochika later built on the hill, and the Yamauchi developed Kōchi Castle there in the early 17th century. The Yamauchi castle survives as one of the best-preserved in Japan.",
         "founded": null,
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "detail_url": "https://en.wikipedia.org/wiki/K%C5%8Dchi_Castle"
     },
     {
@@ -2659,7 +2659,7 @@
         "description_long": "Yoshida-Kōriyama Castle was a mountain stronghold of the Mōri family in Aki Province. It began as a smaller medieval fortification above the Yoshida basin and was expanded across the mountain over time.\n\nIn the 16th century the Mōri defended it against the Amago with Ōuchi assistance before becoming a major power in western Japan. The castle was eventually abandoned after the Mōri moved their principal seat and lost Aki.",
         "founded": "14th century",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "detail_url": "https://en.wikipedia.org/wiki/Yoshida-K%C5%8Driyama_Castle"
     },
     {
@@ -2671,7 +2671,7 @@
         "description_long": "Tachibanayama Castle stood on a mountain in Chikuzen overlooking the approaches to Hakata. Traditionally dated to 1330, it occupied a strategic position near the northern Kyūshū coast.\n\nThe Ōtomo, Ōuchi, and Mōri contested the site during the Sengoku period. It was dismantled in the early Edo period, and remains of its defenses and waterworks survive on the mountain.",
         "founded": "1330 CE",
         "size": 1,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "detail_url": "https://en.wikipedia.org/wiki/Tachibana_Castle"
     },
     {
@@ -2756,7 +2756,7 @@
         "description_long": "Hachiōji Castle occupied mountain country in western Musashi, near routes connecting the Kantō with Kai. Hōjō Ujiteru developed the stronghold after the vulnerability of his earlier seat at Takiyama became apparent during the Takeda incursion of 1569. Construction extended over a considerable period, and he moved his residence there by 1587. The complex combined fortified heights with residential areas below.\n\nIn 1590 Ujiteru was away during the struggle against Toyotomi Hideyoshi. Forces associated with Maeda Toshiie and Uesugi Kagekatsu attacked the remaining garrison, and the castle fell in June. It was subsequently abandoned and dismantled. Surviving earthworks and stonework, together with reconstructed features, preserve the character of a late Hōjō mountain stronghold rather than a castle continuously occupied into the Edo period.",
         "founded": "Late sixteenth century; construction began in the 1570s",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2770,7 +2770,7 @@
         "description_long": "Oshi Castle stood in the wet lowlands of northern Musashi around present-day Gyōda. The Narita family established the stronghold in the late fifteenth century, using marshes and waterways as part of its defenses. Their allegiances changed from the Ōgigayatsu Uesugi to the Hōjō as the balance of power shifted across the Kantō.\n\nThe castle became particularly famous for its resistance during Hideyoshi's campaign of 1590. Ishida Mitsunari's forces attempted to overcome the defenses, including through a flood siege, but the garrison did not surrender until the wider Hōjō defeat. Oshi later became an Edo-period domain center. Its present tower is a modern reconstruction, so the visible building should not be mistaken for an intact Sengoku-period keep.",
         "founded": "Approximately 1479 CE",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2784,7 +2784,7 @@
         "description_long": "Hachigata Castle stood above the Arakawa at the western edge of the Musashi plain. Nagao Kageharu established it during the late fifteenth century, and its early history was linked to resistance against the Yamanouchi Uesugi. Later castellans and the expanding Hōjō transformed it into an important northern stronghold.\n\nHōjō Ujikuni enlarged its defenses with enclosures, dry moats and ramparts, exploiting the river and steep approaches. During the Odawara campaign of 1590 the garrison resisted a much larger Toyotomi force before surrendering. The castle subsequently fell out of use. Extensive surviving earthworks and selected reconstructions make the site especially useful for understanding how successive occupants adapted a defensible ridge into a regional military center.",
         "founded": "Approximately 1476 CE",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2798,7 +2798,7 @@
         "description_long": "Iwatsuki Castle occupied low ground in Musashi where waterways and marshes contributed to the defenses. Its foundation has been attributed to different builders, and the early chronology remains disputed. The Ōta family was established there by the early sixteenth century, when changing Uesugi and Hōjō fortunes shaped its regional position.\n\nThe Hōjō acquired the stronghold through the conflicts of the 1560s and expanded it into a substantial defensive complex. It fell during Hideyoshi's campaign of 1590 and subsequently became an Edo-period domain center under successive houses. Much of the former castle ground was later absorbed into the modern town. Remaining earthworks, moats and preserved gates represent different stages of a site whose history extended well beyond its medieval origins.",
         "founded": "Muromachi period; founder and early construction chronology disputed",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2812,7 +2812,7 @@
         "description_long": "Musashi-Matsuyama Castle stood on a defensible hill near the Arakawa in present-day Saitama. The provincial qualifier distinguishes it from the unrelated Matsuyama castles in Bitchū and Iyo. It was associated with the Ōgigayatsu Uesugi and formed part of the contested defensive landscape north of the central Musashi settlements.\n\nAfter the fall of Kawagoe, Uesugi resistance continued around this stronghold. Hōjō and Uesugi forces subsequently contested it, and Takeda participation added another power to the struggle. The castle later remained in Hōjō hands before surrendering during Hideyoshi's campaign in 1590. It was abandoned in the early Edo period. Surviving enclosures and dry moats preserve the layout of a repeatedly fought-over hill fortress rather than a standing stone keep.",
         "founded": "Late fifteenth century; exact date uncertain",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2826,7 +2826,7 @@
         "description_long": "Minowa Castle occupied a ridge in western Kōzuke, near routes leading toward Shinano and Echigo. The Nagano family used it as a principal stronghold, combining a regional warrior following with the protection supplied by the surrounding terrain. Its position made it important to repeated struggles among the Uesugi, Hōjō and Takeda.\n\nTakeda forces captured the castle in 1566 after prolonged Nagano resistance. Successive occupants expanded its defenses, and the site later passed through Oda, Hōjō and Tokugawa-connected hands. Ii Naomasa developed it after the settlement of 1590 before moving his center to Takasaki. The abandoned site retained substantial earthworks, moats and later stonework, illustrating how a medieval regional seat was adapted by several stronger regimes.",
         "founded": "Early sixteenth century; traditionally 1512 CE",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2840,7 +2840,7 @@
         "description_long": "Numata Castle stood in northern Kōzuke above routes connecting the Kantō with the mountains toward Echigo. The local Numata family established the stronghold in the sixteenth century. Its position made it valuable to regional lords seeking to control movement through the upper Tone River country.\n\nSanada Masayuki captured Numata for the Takeda in 1580, and the castle subsequently became a focus of disputes with the Hōjō. Hideyoshi's arbitration in 1589 linked its fate with nearby Nagurumi, before the settlement after the Odawara campaign restored Sanada control. Later rebuilding and Edo-period changes altered the site substantially. Surviving remains in the modern park therefore belong to a long history of successive occupation rather than to one unchanged Sengoku-period fortress.",
         "founded": "1532 CE",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2854,7 +2854,7 @@
         "description_long": "Nagurumi Castle occupied high ground near the upper Tone River in Kōzuke, close to routes and strongholds associated with Numata. Its earlier history was connected with local warrior authority, while the late-sixteenth-century Sanada-Hōjō contest gave it wider political importance. Its earliest fortification and later development belonged to different phases, and the exact founding chronology remained uncertain.\n\nIn 1589 a Hōjō-connected commander seized the castle despite Hideyoshi's territorial ruling, helping provoke the campaign against Odawara the following year. The incident made a relatively small fortified site consequential to a much larger settlement of power. The castle subsequently fell out of use. Earthworks and moats preserve the character of the position, whose uncertain earlier occupation preceded its well-known role in the Sanada dispute.",
         "founded": "Medieval origins; later fortified under the Sanada",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2868,7 +2868,7 @@
         "description_long": "The stronghold later known as Maebashi occupied a bank of the Tone River in central Kōzuke. In the Sengoku period it was associated with the name Umayabashi and with the earlier Ishikura defenses. Its location connected routes toward the Kantō, Shinano and Echigo, making it important to regional military movements.\n\nUesugi, Hōjō, Takeda and Oda interests became involved in the castle's changing occupation. Kitajō Takahiro's shifting allegiance illustrated the independence of commanders who held strategically valuable positions. Subsequent Tokugawa and Edo-period rule brought substantial rebuilding, while flooding and river erosion repeatedly affected the site. The surviving remnants therefore represent a changing riverside stronghold, not an untouched structure from one medieval campaign.",
         "founded": "Fifteenth century; developed from the earlier Ishikura stronghold",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     },
@@ -2882,7 +2882,7 @@
         "description_long": "Kanayama Castle stood on a hill above the northern Kantō plain in Kōzuke, near present-day Ōta. The Iwamatsu established the stronghold in 1469. The Yokose, later known as the Yura, displaced their former overlords and enlarged the position as their influence spread through neighboring districts.\n\nThe castle faced pressure from stronger Uesugi, Hōjō and Takeda powers. Its later history included resistance led by Akai Teruko when Hōjō forces detained her sons, followed by the settlement of the Odawara campaign in 1590. Surviving stonework, reservoirs and earthworks reveal a substantial mountain fortress. This site is distinct from the unrelated Kanayama Castle in Aki, despite their shared English name and similar role as defensible regional strongholds.",
         "founded": "1469 CE",
         "size": 2,
-        "node_type_id": 3,
+        "node_type_id": 6,
         "image_url": null,
         "image_caption": null
     }

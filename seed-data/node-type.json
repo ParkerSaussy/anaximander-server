@@ -33,5 +33,13 @@
         "slug": "palace",
         "description": "A palace or residence serving as the seat of a ruler or government.",
         "icon_name": "landmark"
+    },
+    {
+        "id": 6,
+        "name": "Japanese Castle",
+        "slug": "japanese-castle",
+        "description": "A Japanese castle or fortified stronghold.",
+        "icon_name": "https://anaximander-images.s3.us-west-1.amazonaws.com/icons/japanese-castle.svg",
+        "parent_node_type_id": 3
     }
 ]

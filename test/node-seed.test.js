@@ -10,13 +10,26 @@ const layerInstances = require('../seed-data/layer-instance.json');
 const layerNodes = require('../seed-data/layer-instance-node-instance.json');
 const viewNodes = require('../seed-data/view-node-instance.json');
 
-test('node types reference distinct icons in the installed Lucide set', () => {
+test('node types reference distinct Lucide icons or HTTPS image URLs', () => {
     const iconDirectory = path.join(path.dirname(require.resolve('lucide-static/package.json')), 'icons');
     assert.equal(new Set(types.map((type) => type.icon_name)).size, types.length);
     for (const type of types) {
+        if (type.icon_name.startsWith('https://')) {
+            assert.equal(new URL(type.icon_name).protocol, 'https:', type.slug);
+            continue;
+        }
         assert.match(type.icon_name, /^[a-z0-9]+(?:-[a-z0-9]+)*$/, type.slug);
         assert.ok(fs.existsSync(path.join(iconDirectory, `${type.icon_name}.svg`)), type.slug);
     }
+});
+
+test('Japanese castles inherit Fortification and replace its direct node assignments', () => {
+    const parent = types.find((type) => type.slug === 'fortification');
+    const castle = types.find((type) => type.slug === 'japanese-castle');
+    assert.ok(castle);
+    assert.equal(castle.parent_node_type_id, parent.id);
+    assert.ok(!nodes.some((node) => node.node_type_id === parent.id));
+    assert.ok(nodes.some((node) => node.node_type_id === castle.id));
 });
 
 test('node seeds have valid references, locations, and unique identifiers', () => {
@@ -44,7 +57,7 @@ test('node seeds have valid references, locations, and unique identifiers', () =
 });
 
 test('first Kantō castle phase distinguishes namesakes and uses supported 1575 associations', () => {
-    const fortification = types.find((type) => type.slug === 'fortification');
+    const castleType = types.find((type) => type.slug === 'japanese-castle');
     const expectedClans = {
         'oshi-castle-musashi': 'hojo-clan-1575',
         'hachigata-castle-musashi': 'hojo-clan-1575',
@@ -58,7 +71,7 @@ test('first Kantō castle phase distinguishes namesakes and uses supported 1575 
     for (const [slug, clan] of Object.entries(expectedClans)) {
         const node = nodes.find((item) => item.slug === slug);
         assert.ok(node, slug);
-        assert.equal(node.node_type_id, fortification.id, slug);
+        assert.equal(node.node_type_id, castleType.id, slug);
         const instance = instances.find((item) => item.node_id === node.id);
         assert.ok(instance, slug);
         assert.match(instance.description_long, /\b1575\b/, slug);
@@ -84,7 +97,7 @@ test('first Kantō castle phase distinguishes namesakes and uses supported 1575 
     for (const slug of ['hachioji-castle-musashi', 'nagurumi-castle-kozuke']) {
         const node = nodes.find((item) => item.slug === slug);
         assert.ok(node, slug);
-        assert.equal(node.node_type_id, fortification.id, slug);
+        assert.equal(node.node_type_id, castleType.id, slug);
         assert.ok(!instances.some((item) => item.node_id === node.id), slug);
     }
 });
@@ -95,7 +108,7 @@ test('settlements, castles, and palaces use appropriate node types', () => {
     for (const [slug, typeId] of [
         ['kyoto', typeBySlug.capital],
         ['sakai', typeBySlug['town-city-settlement']],
-        ['kurokawa-castle', typeBySlug.fortification],
+        ['kurokawa-castle', typeBySlug['japanese-castle']],
         ['hana-no-gosho', typeBySlug.palace],
         ['horikoshi-gosho', typeBySlug.palace],
     ]) {
@@ -297,8 +310,8 @@ test('data2 sites are represented, with distinct places and shared names resolve
     const typeBySlug = Object.fromEntries(types.map((type) => [type.slug, type.id]));
     for (const [slug, type] of [
         ['tosaminato', 'town-city-settlement'],
-        ['kumanosho-castle-higo', 'fortification'],
-        ['namioka-castle', 'fortification'],
+        ['kumanosho-castle-higo', 'japanese-castle'],
+        ['namioka-castle', 'japanese-castle'],
         ['imagawa-yakata-suruga', 'palace'],
         ['otomo-yakata-bungo', 'palace'],
     ]) {
@@ -343,7 +356,7 @@ test('data4 Namioka sites reuse existing records and qualify uncertain associati
     const namioka = layerInstances.find((layer) => layer.slug === 'namioka-clan');
     const typeBySlug = Object.fromEntries(types.map((type) => [type.slug, type.id]));
     for (const [slug, type] of [
-        ['namioka-castle', 'fortification'],
+        ['namioka-castle', 'japanese-castle'],
         ['namioka-mutsu', 'town-city-settlement'],
         ['aburakawa-mutsu', 'town-city-settlement'],
         ['ushirogata-mutsu', 'town-city-settlement'],

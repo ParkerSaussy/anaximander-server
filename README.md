@@ -276,10 +276,12 @@ first knowledge of gunpowder in Japan.
 No historical layers or nodes have yet been assigned to these three views.
 Palace residences are classified separately from settlements and fortifications.
 Node types can specify an `icon_name` from the installed
-[Lucide](https://lucide.dev/icons/) icon set; the seed data supplies one for
-each type. The field is nullable for existing records, and migration does not
-backfill them. The view-instances endpoint includes the node type and icon name
-so clients can render the associated Lucide icon.
+[Lucide](https://lucide.dev/icons/) icon set or an absolute HTTP(S) image URL.
+The field is nullable for existing records, and migration does not backfill it.
+The view-instances endpoint includes the node type and icon name for rendering.
+Japanese Castle (`japanese-castle`) is a child of Fortification and uses the
+S3 `icons/japanese-castle.svg` image. All previously assigned fortification
+nodes use this subtype; Fortification remains available as its parent.
 Tōjō, Orizu, Tateishi, and Taiheiji castles, Uchida in Sanuki, and the unnamed
 Hosokawa and Isshiki residences in Kyōto are omitted pending reliable site
 identification. Ayabe's identification is uncertain and noted in its record.

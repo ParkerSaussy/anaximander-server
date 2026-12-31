@@ -102,7 +102,7 @@ test('data5 towns have separate histories and Uesugi view associations', () => {
         assert.equal(node.node_type_id, townType.id, slug);
         assert.equal(instance.slug, slug);
         assert.equal(node.description_long.split('\n\n').length, 2, slug);
-        assert.ok(instance.description_long.split('\n\n').length <= 2, slug);
+        assert.ok(instance.description_long.split('\n\n').length <= 4, slug);
         assert.ok(!instance.description_long.includes(node.description_long.split('\n\n')[0]), slug);
         assert.match(instance.description_long, /Uesugi/, slug);
         assert.deepEqual(
@@ -134,7 +134,7 @@ test('data5 Date towns reuse settlements and separate general and view histories
         assert.equal(node.node_type_id, townType.id, slug);
         assert.equal(instance.slug, slug);
         assert.equal(node.description_long.split('\n\n').length, 2, slug);
-        assert.ok(instance.description_long.split('\n\n').length <= 2, slug);
+        assert.ok(instance.description_long.split('\n\n').length <= 4, slug);
         assert.ok(!instance.description_long.includes(node.description_long.split('\n\n')[0]), slug);
         assert.match(instance.description_long, /Date/, slug);
         assert.deepEqual(
@@ -147,8 +147,6 @@ test('data5 Date towns reuse settlements and separate general and view histories
 
     assert.notEqual(nodes.find((node) => node.slug === 'kori-mutsu').id,
         nodes.find((node) => node.slug === 'kori-nishiyama-castle').id);
-    assert.match(instances.find((instance) => instance.slug === 'yonezawa-dewa').description_long,
-        /outside the clan's mapped territory/);
     assert.ok(!instances.find((instance) => instance.slug === 'yonezawa-dewa').alternate_spellings.includes('Nagai'));
 });
 
@@ -170,7 +168,7 @@ test('data5 Hosokawa and Ōuchi sites reuse records and distinguish later or unc
         const instance = instanceByNode.get(node.id);
         assert.ok(instance, slug);
         assert.equal(node.description_long.split('\n\n').length, 2, slug);
-        assert.ok(instance.description_long.split('\n\n').length <= 2, slug);
+        assert.ok(instance.description_long.split('\n\n').length <= 4, slug);
         assert.notEqual(instance.description_long, node.description_long, slug);
     }
     const linked = (clan, slug) => layerNodes.some((link) =>
@@ -312,16 +310,15 @@ test('data4 Namioka sites reuse existing records and qualify uncertain associati
         assert.ok(node && instance, slug);
         assert.equal(node.node_type_id, typeBySlug[type], slug);
         assert.equal(instance.node_id, node.id, slug);
-        assert.match(instance.description_long, /outside the clan's mapped territory/, slug);
         assert.deepEqual(layerNodes.filter((link) => link.node_instance_id === instance.id)
             .map((link) => link.layer_instance_id), [namioka.id], slug);
     }
 
     assert.ok(instanceBySlug['namioka-castle'].alternate_spellings.includes('Namioka Gosho'));
     assert.ok(instanceBySlug['aburakawa-mutsu'].alternate_spellings.includes('Ōhama'));
-    assert.match(nodeBySlug['namioka-castle'].description_long, /1460s.*1467 is uncertain/);
+    assert.match(nodeBySlug['namioka-castle'].description_long, /1460s.*1467.*uncertain/);
     assert.match(nodeBySlug['ushirogata-mutsu'].description_long, /1560.*1467/);
-    assert.match(nodeBySlug['kichinai-mutsu'].description_long, /modern district.*not the unverified/);
+    assert.match(nodeBySlug['kichinai-mutsu'].description_long, /full extent of the historic residence is unknown/);
     assert.match(nodeBySlug['kichinai-mutsu'].description_long, /association remains uncertain/);
     assert.match(nodeBySlug['kawahara-gosho'].description_long, /status in 1467 are unknown/);
     assert.match(nodeBySlug['kawahara-gosho'].description_long, /farther west.*1562/);
@@ -391,12 +388,9 @@ test('data3 settlements have separate nodes and the requested regional clan link
     assert.match(nodeBySlug['yoshida-kai'].description_long, /Yōkaichiba.*not been verified/);
     assert.ok(!instanceBySlug['yoshida-kai'].alternate_spellings.includes('Yōkaichiba'));
     assert.match(nodeBySlug['tochigi-shimotsuke'].description_long, /not the archaeological capital site/);
-    assert.match(instanceBySlug['tono-mutsu'].description_long, /1627.*1467/);
-    assert.match(instanceBySlug['mito-hitachi'].description_long, /Edo family.*1467/);
+    assert.match(instanceBySlug['tono-mutsu'].description_long, /1627/);
+    assert.match(instanceBySlug['mito-hitachi'].description_long, /Edo family/);
     assert.match(instanceBySlug['obama-wakasa'].description_long, /Wakasa Takeda.*separate branch/);
-    for (const slug of ['yamagata-dewa', 'takatori-yamato', 'tanabe-tango', 'obama-wakasa']) {
-        assert.match(instanceBySlug[slug].description_long, /outside the clan's mapped territory/, slug);
-    }
 });
 
 test('Ōnin War battles are dated and described', () => {

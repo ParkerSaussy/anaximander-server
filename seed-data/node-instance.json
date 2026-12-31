@@ -1145,7 +1145,9 @@
         "name": "Battle of Goryō (1467)",
         "slug": "battle-of-goryo-1467",
         "startDate": "1467-02-22T12:00:00Z",
+        "startDatePrecision": "day",
         "endDate": "1467-02-23T12:00:00Z",
+        "endDatePrecision": "day",
         "alternate_spellings": [
             "Goryo gassen",
             "Battle of Kami-Goryō Shrine"
@@ -1158,7 +1160,9 @@
         "name": "Battle of Kamigyō (1467)",
         "slug": "battle-of-kamigyo-1467",
         "startDate": "1467-06-27T12:00:00Z",
+        "startDatePrecision": "day",
         "endDate": "1467-06-28T12:00:00Z",
+        "endDatePrecision": "day",
         "alternate_spellings": [
             "Battle of Kamigyo",
             "Battle of Upper Kyōto"
@@ -1171,7 +1175,9 @@
         "name": "Battle of Higashi-Iwakura (1467)",
         "slug": "battle-of-higashi-iwakura-1467",
         "startDate": "1467-10-16T12:00:00Z",
+        "startDatePrecision": "day",
         "endDate": "1467-10-29T12:00:00Z",
+        "endDatePrecision": "day",
         "alternate_spellings": [
             "Battle of Higashi Iwakura",
             "Fighting near Nanzen-ji"
@@ -1184,7 +1190,9 @@
         "name": "Battle of Shōkoku-ji (1467)",
         "slug": "battle-of-shokokuji-1467",
         "startDate": "1467-10-30T12:00:00Z",
+        "startDatePrecision": "day",
         "endDate": "1467-10-31T12:00:00Z",
+        "endDatePrecision": "day",
         "alternate_spellings": [
             "Battle of Shokokuji",
             "Battle of Shōkokuji"
@@ -1197,6 +1205,7 @@
         "name": "First Siege of Kannonji Castle (1468)",
         "slug": "first-siege-of-kannonji-castle-1468",
         "startDate": "1468-04-23T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "First Battle of Kannonji Castle"
         ],
@@ -1207,7 +1216,8 @@
         "node_id": 121,
         "name": "Capture of Funaokayama Castle (1468)",
         "slug": "capture-of-funaokayama-castle-1468",
-        "startDate": "1468-09-17T12:00:00Z",
+        "startDate": "1468-09-01T12:00:00Z",
+        "startDatePrecision": "month",
         "alternate_spellings": [
             "Capture of Funaoka-yama Castle",
             "Capture of Funaokayama"
@@ -1219,7 +1229,8 @@
         "node_id": 122,
         "name": "Hōrin-ji Bridge Campaign (1468)",
         "slug": "horinji-bridge-campaign-1468",
-        "startDate": "1468-09-17T12:00:00Z",
+        "startDate": "1468-09-01T12:00:00Z",
+        "startDatePrecision": "month",
         "alternate_spellings": [
             "Hōrinji bridgehead",
             "Horinji Bridge"
@@ -1232,6 +1243,7 @@
         "name": "Second Siege of Kannonji Castle (1468)",
         "slug": "second-siege-of-kannonji-castle-1468",
         "startDate": "1468-12-21T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "Second Battle of Kannonji Castle"
         ],
@@ -1242,7 +1254,8 @@
         "node_id": 124,
         "name": "Attack on Shiba Yakushidō (1469)",
         "slug": "attack-on-shiba-yakushido-1469",
-        "startDate": "1469-04-12T12:00:00Z",
+        "startDate": "1469-04-01T12:00:00Z",
+        "startDatePrecision": "month",
         "alternate_spellings": [
             "Shiba Yakushido",
             "Daikō-ji"
@@ -1255,6 +1268,7 @@
         "name": "Battle of Nishioka (1469)",
         "slug": "battle-of-nishioka-1469",
         "startDate": "1469-06-02T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "Battle of Nishinooka",
             "Battle of Nishi-no-oka"
@@ -1267,6 +1281,7 @@
         "name": "Siege of Wakae Castle (1470)",
         "slug": "siege-of-wakae-castle-1470",
         "startDate": "1470-08-30T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "Siege of Wakae Castle"
         ],
@@ -1277,7 +1292,8 @@
         "node_id": 127,
         "name": "Fighting around Kizu (1470)",
         "slug": "fighting-around-kizu-1470",
-        "startDate": "1470-07-28T12:00:00Z",
+        "startDate": "1470-08-01T12:00:00Z",
+        "startDatePrecision": "month",
         "alternate_spellings": [
             "Kizu campaign of 1470"
         ],
@@ -1289,6 +1305,7 @@
         "name": "Capture of Dakeyama Castle (1477)",
         "slug": "capture-of-dakeyama-castle-1477",
         "startDate": "1477-11-14T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "Capture of Dakeyama Castle",
             "Dakeyama Castle campaign"
@@ -1301,6 +1318,7 @@
         "name": "Battle of Wakae Castle (1477)",
         "slug": "battle-of-wakae-castle-1477",
         "startDate": "1477-11-14T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "Capture of Wakae Castle",
             "Battle of Wakae-jō"
@@ -1313,6 +1331,7 @@
         "name": "Attack on Kizu Castle (1477)",
         "slug": "attack-on-kizu-castle-1477",
         "startDate": "1477-11-18T12:00:00Z",
+        "startDatePrecision": "day",
         "alternate_spellings": [
             "Kizu Castle campaign of 1477"
         ],
@@ -1324,6 +1343,7 @@
         "name": "Capture of Dakeyama Castle (1471)",
         "slug": "capture-of-dakeyama-castle-1471",
         "startDate": "1471-01-01T12:00:00Z",
+        "startDatePrecision": "year",
         "alternate_spellings": [
             "Dakeyama Castle campaign of 1471"
         ],

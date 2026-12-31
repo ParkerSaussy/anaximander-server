@@ -303,11 +303,17 @@ hidden.
 Battle `startDate`/`endDate` values use the Julian calendar, as historians cite
 pre-1582 dates, converted from Japanese lunisolar dates with
 [HuTime](https://www.hutime.jp/basicdata/calendar/form.html) and stored at 12:00
-UTC. `endDate` is empty when sources give one date. The model has no precision
-field: Funaokayama, Hōrin-ji, Shiba Yakushidō and the 1470 Kizu fighting are
-known only to the month (the first day of the lunar month is stored), and the
-1471 Dakeyama capture only to the year (1 January is a placeholder). The first
-Kannonji siege date is the surrender.
+UTC. `endDate` is empty when sources give one date.
+
+`startDatePrecision` and `endDatePrecision` (`year`, `month` or `day`) say how
+much of each date is known; a date and its precision are set together. Unknown
+parts are stored as `01` and must not be displayed. Funaokayama, Hōrin-ji
+(September 1468), Shiba Yakushidō (April 1469) and the Kizu fighting (August
+1470) are known to the month, and the first Dakeyama capture only to the year
+(1471). A lunar month spans two Julian months, so these use the month containing
+the cited part of it, or most of it; Hōrin-ji's lunar month is split almost
+evenly and uses the month in which it began. The first Kannonji siege date is
+the surrender.
 Several locations use a temple, castle, or wider district as an approximation;
 separate events at the same castle share coordinates and may overlap on a map.
 The 1467 view is not date-filtered, so it also returns these later battles.

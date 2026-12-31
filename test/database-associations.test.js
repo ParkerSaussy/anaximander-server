@@ -27,6 +27,22 @@ test('table registry defines models on the supplied Sequelize instance', async (
   }
 });
 
+test('dates require a matching precision of year, month or day', async () => {
+  const sequelize = new Sequelize('postgres://localhost/test', { logging: false });
+  try {
+    const { NodeInstance } = defineTables(sequelize);
+    const validate = (dates) => NodeInstance.build({ slug: 'a', name: 'A', ...dates }).validate();
+    const startDate = '1471-01-01T12:00:00Z';
+    await validate({});
+    await validate({ startDate, startDatePrecision: 'year' });
+    await assert.rejects(validate({ startDate }), /must be set together/);
+    await assert.rejects(validate({ endDatePrecision: 'day' }), /must be set together/);
+    await assert.rejects(validate({ startDate, startDatePrecision: 'decade' }), /isIn/);
+  } finally {
+    await sequelize.close();
+  }
+});
+
 test('registers model associations before database initialization', async (t) => {
   t.mock.method(Database.prototype, 'initialize', async () => {});
   const db = new Database('postgres://localhost/test');

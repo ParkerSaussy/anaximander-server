@@ -432,7 +432,16 @@ test('Ōnin War battles are dated and described', () => {
         assert.match(node.description_long, /\n\n/, slug);
         assert.ok(node.startDate?.startsWith(String(year)), slug);
         assert.ok(!node.endDate || node.endDate > node.startDate, slug);
-        assert.deepEqual([instance.startDate, instance.endDate], [node.startDate, node.endDate], slug);
+        for (const field of ['startDate', 'startDatePrecision', 'endDate', 'endDatePrecision']) {
+            assert.equal(instance[field], node[field], `${slug} ${field}`);
+        }
+        for (const field of ['startDate', 'endDate']) {
+            const precision = node[`${field}Precision`];
+            assert.equal(Boolean(precision), Boolean(node[field]), `${slug} ${field}`);
+            // Unknown parts must be 01 rather than a plausible-looking month or day.
+            if (precision === 'month') assert.match(node[field], /-01T/, slug);
+            if (precision === 'year') assert.match(node[field], /-01-01T/, slug);
+        }
         assert.doesNotMatch(instance.description_long ?? '', /\b(?:the|their) (?:\w+ )?link\b|\b1467 view\b/i, slug);
     }
 

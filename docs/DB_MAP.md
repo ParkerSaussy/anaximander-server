@@ -82,6 +82,8 @@ A geographic node's base record. **Links to:** optionally `NodeType`; parent of
 | `detail_url` | varchar | No | Detail URL. |
 | `startDate` | timestamptz | No | Start date for the node. |
 | `endDate` | timestamptz | No | End date for the node. |
+| `startDatePrecision` | varchar | No | `year`, `month` or `day`; set with `startDate`. |
+| `endDatePrecision` | varchar | No | `year`, `month` or `day`; set with `endDate`. |
 | `node_type_id` | uuid FK → `NodeType.id` | No | Node classification. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
@@ -117,6 +119,8 @@ optionally `Node`; many-to-many with `LayerInstance` via
 | `alternate_spellings` | varchar[] | No | Alternative spellings of the name. |
 | `startDate` | timestamptz | No | Start date for this instance. |
 | `endDate` | timestamptz | No | End date for this instance. |
+| `startDatePrecision` | varchar | No | `year`, `month` or `day`; set with `startDate`. |
+| `endDatePrecision` | varchar | No | `year`, `month` or `day`; set with `endDate`. |
 | `node_id` | uuid FK → `Node.id` | No | Base node. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |

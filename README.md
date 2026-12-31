@@ -240,14 +240,18 @@ cause an error and rollback rather than overwriting data. Records not mentioned
 in the seeds are left untouched. The seed command reads `.env` directly, not
 AWS Secrets Manager or conflicting process environment values.
 
-The layer-instance seeds cover the 1467, 1477, 1600, and 1614–1615 views. Their
+The layer-instance seeds cover the 1467, 1477, 1487, 1493, 1543, 1560, 1575,
+1600, and 1614–1615 views. Their
 boundaries are approximate reconstructions; the 1467 and 1477 sets differ from
 the client repository's earlier clan maps. The source and license of the
 underlying base map are unidentified; review rights before redistribution.
 Coastlines were realigned to Natural Earth 10m (public domain); inland borders
 follow the source tracing and remain approximate.
 A seed may name its parent with `parent_layer_instance_id`, using the parent's
-numeric seed ID. Clans without uploaded artwork have null image fields.
+numeric seed ID. Branches are grouped under a family anchor in the same view;
+this grouping does not imply political subordination. Existing seeded records
+with different parent links must be reconciled before the importer can verify
+or reuse them. Clans without uploaded artwork have null image fields.
 
 Node coordinates marked approximate identify an area rather than a surveyed
 site. Some nodes are later than 1467 or have uncertain dates; descriptions

@@ -199,7 +199,10 @@ test('clan descriptions distinguish historical overviews from the 1467 view', ()
 test('later Sengoku instances stop at their view date and nest within one view', () => {
     const instances = require('../seed-data/layer-instance.json');
     const byId = new Map(instances.map((instance) => [instance.id, instance]));
-    const lastYear = { 'onin-war-aftermath': 1477, 'battle-of-sekigahara': 1600, 'siege-of-osaka': 1615 };
+    const lastYear = {
+        'onin-war-aftermath': 1477, 'kaga-rebellion': 1488, 'meio-incident': 1493, 'arrival-of-firearms': 1543,
+        'battle-of-okehazama': 1560, 'battle-of-nagashino': 1575, 'battle-of-sekigahara': 1600, 'siege-of-osaka': 1615,
+    };
     for (const view of require('../seed-data/view.json').filter((item) => lastYear[item.slug])) {
         const own = instances.filter((instance) => instance.view_id === view.id);
         assert.ok(own.length, view.slug);
@@ -210,6 +213,93 @@ test('later Sengoku instances stop at their view date and nest within one view',
     }
     for (const instance of instances.filter((item) => item.parent_layer_instance_id)) {
         assert.equal(byId.get(instance.parent_layer_instance_id)?.view_id, instance.view_id, instance.slug);
+    }
+});
+
+test('clan branches refer to their family anchor in the same view', () => {
+    const instances = require('../seed-data/layer-instance.json');
+    const bySlug = new Map(instances.map((instance) => [instance.slug, instance]));
+    const parents = {
+        'horigoe-kubo': 'ashikaga-clan',
+        'horigoe-kubo-1477': 'ashikaga-clan-1477',
+        'takeda-clan-kazusa': 'takeda-clan',
+        'takeda-clan-wakasa': 'takeda-clan',
+        'takeda-clan-aki': 'takeda-clan-wakasa',
+        'takeda-clan-kazusa-1477': 'takeda-clan-kai-1477',
+        'takeda-clan-wakasa-1477': 'takeda-clan-kai-1477',
+        'takeda-clan-aki-1477': 'takeda-clan-wakasa-1477',
+        'uesugi-clan': 'uesugi-clan-yamanouchi',
+        'uesugi-clan-echigo': 'uesugi-clan-yamanouchi',
+        'uesugi-clan-ogigayatsu-1477': 'uesugi-clan-yamanouchi-1477',
+        'uesugi-clan-echigo-1477': 'uesugi-clan-yamanouchi-1477',
+        'hatakeyama-clan-noto': 'hatakeyama-clan',
+        'hatakeyama-clan-yoshinari': 'hatakeyama-clan',
+        'hatakeyama-clan-noto-1477': 'hatakeyama-clan-masanaga-1477',
+        'hatakeyama-clan-yoshinari-1477': 'hatakeyama-clan-masanaga-1477',
+        'hosokawa-clan-awa': 'hosokawa-clan',
+        'hosokawa-clan-awa-1477': 'hosokawa-clan-1477',
+        'tokugawa-clan-sunpu-1614': 'tokugawa-shogunate-1614',
+        'tokugawa-clan-owari-1614': 'tokugawa-shogunate-1614',
+        'tokugawa-clan-mito-1614': 'tokugawa-shogunate-1614',
+        'matsudaira-clan-echizen-1614': 'tokugawa-shogunate-1614',
+        'matsudaira-clan-takada-1614': 'tokugawa-shogunate-1614',
+        'date-clan-uwajima-1614': 'date-clan-1614',
+        'uesugi-clan-ogigayatsu-1487': 'uesugi-clan-yamanouchi-1487',
+        'uesugi-clan-echigo-1487': 'uesugi-clan-yamanouchi-1487',
+        'hatakeyama-clan-noto-1487': 'hatakeyama-clan-masanaga-1487',
+        'hatakeyama-clan-yoshinari-1487': 'hatakeyama-clan-masanaga-1487',
+        'ogasawara-clan-matsuo-1487': 'ogasawara-clan-fuchu-1487',
+        'koga-kubo-1487': 'ashikaga-clan-1487',
+        'uesugi-clan-ogigayatsu-1493': 'uesugi-clan-yamanouchi-1493',
+        'uesugi-clan-echigo-1493': 'uesugi-clan-yamanouchi-1493',
+        'hatakeyama-clan-noto-1493': 'hatakeyama-clan-masanaga-1493',
+        'hatakeyama-clan-yoshinari-1493': 'hatakeyama-clan-masanaga-1493',
+        'ogasawara-clan-matsuo-1493': 'ogasawara-clan-fuchu-1493',
+        'uesugi-clan-ogigayatsu-1543': 'uesugi-clan-yamanouchi-1543',
+        'hatakeyama-clan-noto-1543': 'hatakeyama-clan-masanaga-1543',
+        'oda-clan-iwakura-1543': 'oda-clan-danjo-1543',
+        'koga-kubo-1543': 'ashikaga-clan-1543',
+        'hatakeyama-clan-noto-1560': 'hatakeyama-clan-masanaga-1560',
+        'miyoshi-clan-sogo-1575': 'miyoshi-clan-awa-1575',
+        'miyoshi-clan-atagi-1575': 'miyoshi-clan-awa-1575',
+    };
+    for (const [childSlug, parentSlug] of Object.entries(parents)) {
+        const child = bySlug.get(childSlug);
+        const parent = bySlug.get(parentSlug);
+        assert.ok(child && parent, `${childSlug} -> ${parentSlug}`);
+        assert.equal(child.parent_layer_instance_id, parent.id, childSlug);
+        assert.equal(child.view_id, parent.view_id, childSlug);
+        assert.equal(child.layer_id, parent.layer_id, childSlug);
+    }
+});
+
+test('multiple instances of a clan form a single family tree within each view', () => {
+    const instances = require('../seed-data/layer-instance.json');
+    const excluded = new Set(require('../seed-data/layer.json')
+        .filter((layer) => ['minor-daimyo', 'ikko-ikki'].includes(layer.slug))
+        .map((layer) => layer.id));
+    const groups = new Map();
+    for (const instance of instances) {
+        if (excluded.has(instance.layer_id)) continue;
+        const key = `${instance.view_id}/${instance.layer_id}`;
+        if (!groups.has(key)) groups.set(key, []);
+        groups.get(key).push(instance);
+    }
+    for (const [key, group] of groups) {
+        if (group.length < 2) continue;
+        const byId = new Map(group.map((instance) => [instance.id, instance]));
+        assert.equal(group.filter((instance) => instance.parent_layer_instance_id == null).length, 1, key);
+        for (const instance of group) {
+            const seen = new Set();
+            let current = instance;
+            while (current.parent_layer_instance_id != null) {
+                assert.ok(!seen.has(current.id), `Cycle in ${key} at ${current.slug}`);
+                seen.add(current.id);
+                const parentId = current.parent_layer_instance_id;
+                current = byId.get(parentId);
+                assert.ok(current, `Missing parent ${parentId} in ${key}`);
+            }
+        }
     }
 });
 

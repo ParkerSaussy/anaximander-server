@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-31T04:22:15.095Z",
+  "exportedAt": "2026-12-31T04:29:27.888Z",
   "tables": {
     "Context": [
       {
@@ -8,9 +8,9 @@
         "name": "Sengoku Era Japan",
         "slug": "sengoku-era-japan",
         "time_range": "1467-1615 CE",
-        "description_long": "The Sengoku, or Warring States, period was an era of political fragmentation, warfare, and social change in Japan. It is often traced from the Ōnin War of 1467–1477 to the consolidation of power in the late 16th and early 17th centuries, culminating in the beginning of the Tokugowa Shogunate and the Seige of Osaka in 1615.\n\nAs the authority of the Ashikaga shogunate waned, regional lords known as daimyō built territories through alliances, administration, and warfare. Power shifted through challenges from retainers, local warriors, religious communities, and village leagues. Conflict devastated parts of Kyōto and the provinces, while castle towns, trade, and regional cultures continued to develop.\n\nContact with East Asia remained important, and European traders and missionaries brought new influences, including firearms and Christianity, during the 16th century. Oda Nobunaga expanded his power from the 1560s, and Toyotomi Hideyoshi brought most of Japan under his authority by 1590. Hideyoshi also launched invasions of Korea in the 1590s.\n\nAfter victory at Sekigahara in 1600, Tokugawa Ieyasu became shogun in 1603. The destruction of the rival Toyotomi house at Osaka in 1615 marked a final stage in the consolidation of Tokugawa rule, which continued into the 19th century.",
+        "description_long": "The Sengoku, or Warring States, period was an era of political fragmentation, warfare, and social change in Japan. It is often traced from the Ōnin War of 1467–1477 to the consolidation of power in the late 16th and early 17th centuries, culminating in the beginning of the Tokugawa Shogunate and the Siege of Osaka in 1615.\n\nAs the authority of the Ashikaga shogunate waned, regional lords known as daimyō built territories through alliances, administration, and warfare. Power shifted through challenges from retainers, local warriors, religious communities, and village leagues. Conflict devastated parts of Kyōto and the provinces, while castle towns, trade, and regional cultures continued to develop.\n\nContact with East Asia remained important, and European traders and missionaries brought new influences, including firearms and Christianity, during the 16th century. Oda Nobunaga expanded his power from the 1560s, and Toyotomi Hideyoshi brought most of Japan under his authority by 1590. Hideyoshi also launched invasions of Korea in the 1590s.\n\nAfter victory at Sekigahara in 1600, Tokugawa Ieyasu became shogun in 1603. The destruction of the rival Toyotomi house at Osaka in 1615 marked a final stage in the consolidation of Tokugawa rule, which continued into the 19th century.",
         "createdAt": "2026-12-21T19:42:42.460Z",
-        "updatedAt": "2026-12-31T04:21:36.696Z",
+        "updatedAt": "2026-12-31T04:29:19.107Z",
         "context_type_id": "430b9aab-a711-4177-b8fe-a55b007e0ee8",
         "center_lat": 37.5,
         "center_lng": 130,
@@ -65798,12 +65798,12 @@
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-31T04:22:15.095Z"
+      "snapshot_exported_at": "2026-12-31T04:29:27.888Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-31T04:22:15.095Z",
+      "snapshot_exported_at": "2026-12-31T04:29:27.888Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -65813,13 +65813,13 @@
           "name": "Sengoku Era Japan",
           "slug": "sengoku-era-japan",
           "time_range": "1467-1615 CE",
-          "description_long": "The Sengoku, or Warring States, period was an era of political fragmentation, warfare, and social change in Japan. It is often traced from the Ōnin War of 1467–1477 to the consolidation of power in the late 16th and early 17th centuries, culminating in the beginning of the Tokugowa Shogunate and the Seige of Osaka in 1615.\n\nAs the authority of the Ashikaga shogunate waned, regional lords known as daimyō built territories through alliances, administration, and warfare. Power shifted through challenges from retainers, local warriors, religious communities, and village leagues. Conflict devastated parts of Kyōto and the provinces, while castle towns, trade, and regional cultures continued to develop.\n\nContact with East Asia remained important, and European traders and missionaries brought new influences, including firearms and Christianity, during the 16th century. Oda Nobunaga expanded his power from the 1560s, and Toyotomi Hideyoshi brought most of Japan under his authority by 1590. Hideyoshi also launched invasions of Korea in the 1590s.\n\nAfter victory at Sekigahara in 1600, Tokugawa Ieyasu became shogun in 1603. The destruction of the rival Toyotomi house at Osaka in 1615 marked a final stage in the consolidation of Tokugawa rule, which continued into the 19th century.",
+          "description_long": "The Sengoku, or Warring States, period was an era of political fragmentation, warfare, and social change in Japan. It is often traced from the Ōnin War of 1467–1477 to the consolidation of power in the late 16th and early 17th centuries, culminating in the beginning of the Tokugawa Shogunate and the Siege of Osaka in 1615.\n\nAs the authority of the Ashikaga shogunate waned, regional lords known as daimyō built territories through alliances, administration, and warfare. Power shifted through challenges from retainers, local warriors, religious communities, and village leagues. Conflict devastated parts of Kyōto and the provinces, while castle towns, trade, and regional cultures continued to develop.\n\nContact with East Asia remained important, and European traders and missionaries brought new influences, including firearms and Christianity, during the 16th century. Oda Nobunaga expanded his power from the 1560s, and Toyotomi Hideyoshi brought most of Japan under his authority by 1590. Hideyoshi also launched invasions of Korea in the 1590s.\n\nAfter victory at Sekigahara in 1600, Tokugawa Ieyasu became shogun in 1603. The destruction of the rival Toyotomi house at Osaka in 1615 marked a final stage in the consolidation of Tokugawa rule, which continued into the 19th century.",
           "detail_url": "https://en.wikipedia.org/wiki/Sengoku_period",
           "center_lat": 37.5,
           "center_lng": 130,
           "zoom": 4.4,
           "createdAt": "2026-12-21T19:42:42.460Z",
-          "updatedAt": "2026-12-31T04:21:36.696Z",
+          "updatedAt": "2026-12-31T04:29:19.107Z",
           "views": [
             {
               "id": "d70239db-8491-4487-b690-cf4bb9c4ae55",

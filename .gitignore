@@ -7,3 +7,5 @@ node_modules/
 secrets/
 
 data*.txt
+docs/sengoku-node-instances.csv
+docs/sengoku-node-instances.json

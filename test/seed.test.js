@@ -175,6 +175,28 @@ test('Sengoku layer seeds and instances use the no-background image variant for 
     }
 });
 
+test('layer image captions describe each image in one sentence and follow instance artwork', () => {
+    const layers = require('../seed-data/layer.json');
+    const instances = require('../seed-data/layer-instance.json');
+    const byImage = new Map();
+    for (const record of [...layers, ...instances]) {
+        if (!record.image_url) {
+            assert.equal(record.image_caption, null, record.slug);
+            continue;
+        }
+        assert.match(record.image_caption, /^[^.!?\n]+\.$/, record.slug);
+        if (byImage.has(record.image_url)) {
+            assert.equal(record.image_caption, byImage.get(record.image_url), record.slug);
+        } else {
+            byImage.set(record.image_url, record.image_caption);
+        }
+    }
+    const akita = instances.find((record) => record.slug === 'akita-clan-1600');
+    const ando = layers.find((record) => record.slug === 'ando-clan');
+    assert.notEqual(akita.image_url, ando.image_url);
+    assert.notEqual(akita.image_caption, ando.image_caption);
+});
+
 test('clan descriptions distinguish historical overviews from the 1467 view', () => {
     const layers = require('../seed-data/layer.json');
     const instances = require('../seed-data/layer-instance.json');

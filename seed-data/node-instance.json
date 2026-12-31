@@ -2420,5 +2420,442 @@
         "detail_url": "https://en.wikipedia.org/wiki/Kanayama_Castle",
         "image_url": null,
         "image_caption": null
+    },
+    {
+        "id": 233,
+        "node_id": 235,
+        "name": "Kōnodai Castle",
+        "slug": "konodai-castle-shimosa-1560",
+        "alternate_spellings": [
+            "国府台城"
+        ],
+        "description_long": "In 1560 Kōnodai occupied an important position on the Shimōsa side of the river approaches to Edo. Its significance arose from crossings and routes linking the Musashi plain with Bōsō, rather than from command over an entire province. Local Chiba and Takagi interests formed part of a contested setting in which the Hōjō and Satomi also sought influence.\n\nThe defeat of the Oyumi kubō Ashikaga Yoshiaki in 1538 had removed an important rival from that landscape, but had not ended competition across the peninsula's northern approaches. Armed movement through the district affected communications, trade and the cooperation of local warriors. Kōnodai's fortified ground remained relevant to those pressures in 1560, without making the former Oyumi leadership a surviving castle-holder.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%9B%BD%E5%BA%9C%E5%8F%B0%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 234,
+        "node_id": 236,
+        "name": "Kururi Castle",
+        "slug": "kururi-castle-kazusa-1560",
+        "alternate_spellings": [
+            "久留里城"
+        ],
+        "description_long": "Kururi was a Satomi base in Kazusa in 1560, connecting the family's Awa heartland with contested districts farther north. Its earlier Mariyatsu Takeda associations belonged to a local political order that Satomi expansion had altered. The hilltop defenses gave the family an inland position alongside its coastal resources and maritime connections.\n\nPressure from the Hōjō made the maintenance of such strongholds important to Satomi independence. Retainers had to secure approaches, preserve supplies and retain the cooperation of nearby warriors, rather than rely entirely on ships or assistance from distant allies. Kururi's importance at this date lay in supporting that regional network. The Hōjō occupation and Satomi recovery associated with later fighting had not yet occurred.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kururi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 235,
+        "node_id": 236,
+        "name": "Kururi Castle",
+        "slug": "kururi-castle-kazusa-1575",
+        "alternate_spellings": [
+            "久留里城"
+        ],
+        "description_long": "In 1575 Kururi again belonged to the Satomi after their recovery of the castle in 1567. The intervening Hōjō occupation had demonstrated how exposed Kazusa strongholds could become during major campaigns. Possession of the hilltop position helped Satomi Yoshihiro sustain an inland military network alongside the family's coastal bases.\n\nIts significance extended to the cooperation of local warriors and the security of routes through the peninsula. Those resources supported continued resistance to Odawara without guaranteeing unrestricted movement across every neighboring district. Kururi therefore represented a recovered regional foothold, not a castle that had remained continuously beyond Hōjō reach. The later Toyotomi settlement and Tokugawa-connected rebuilding belonged to a different political order.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kururi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 236,
+        "node_id": 237,
+        "name": "Tateyama Castle (Awa)",
+        "slug": "tateyama-castle-awa-1600",
+        "alternate_spellings": [
+            "館山城",
+            "Tateyama Castle"
+        ],
+        "description_long": "Tateyama was the principal Satomi seat in Awa in 1600, after the family had lost its Kazusa holdings in the settlement following the Odawara campaign. Satomi Yoshiyasu's position rested on the remaining peninsula estates, fortified centers and maritime connections. The hill above the bay supplied a recognizable center for a domain narrower than the family's earlier sphere of influence.\n\nThe struggle following Hideyoshi's death placed the Satomi within a changing national balance, while local resources still determined the security of their Awa base. Tateyama's significance lay in sustaining that household and its coastal domain during the Sekigahara crisis. The castle had not existed as the same established Satomi seat in the earlier Sengoku settings, and the later Tokugawa confiscation had not yet occurred.",
+        "detail_url": "https://en.wikipedia.org/wiki/Tateyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 237,
+        "node_id": 238,
+        "name": "Karasawayama Castle",
+        "slug": "karasawayama-castle-shimotsuke-1560",
+        "alternate_spellings": [
+            "唐沢山城"
+        ],
+        "description_long": "The Sano held Karasawayama in 1560 as a substantial local stronghold in Shimotsuke. Sano Masatsune's authority depended on a warrior following and on the defenses of the ridge above the plain. Its position near routes across northern Kantō made it valuable to powers seeking communications with allies farther east.\n\nThe expanding reach of Nagao Kagetora and the established strength of the Hōjō created pressure around the Sano domain. A local lord had to preserve room for negotiation as well as prepare his castle for attack. Karasawayama's importance lay in giving that household a defensible center rather than making it simply an outpost of Echigo or Odawara. The repeated sieges and submissions of the later 1560s had not yet established their familiar pattern.",
+        "detail_url": "https://en.wikipedia.org/wiki/Karasawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 238,
+        "node_id": 238,
+        "name": "Karasawayama Castle",
+        "slug": "karasawayama-castle-shimotsuke-1575",
+        "alternate_spellings": [
+            "唐沢山城"
+        ],
+        "description_long": "Karasawayama remained a Sano stronghold in 1575 after repeated confrontations with Uesugi Kenshin during the previous decade. Submission during a campaign had not always brought lasting obedience once the invading army withdrew. The castle's difficult approaches helped the family preserve a local following despite pressure from much stronger neighbors.\n\nHōjō influence added another constraint to the Sano's choices, and the precise balance of allegiance was less straightforward than possession of the ridge itself. The household had to maintain estates and communications while responding to demands from competing regional powers. Its importance at this date lay in the persistence of a defensible local center. The Sano should not be confused with a permanent Uesugi garrison merely because Kenshin had repeatedly sought their submission.",
+        "detail_url": "https://en.wikipedia.org/wiki/Karasawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 239,
+        "node_id": 239,
+        "name": "Oda Castle (Hitachi)",
+        "slug": "oda-castle-hitachi-1560",
+        "alternate_spellings": [
+            "小田城",
+            "Oda Castle"
+        ],
+        "description_long": "Oda Castle was associated with the local Oda household of Hitachi in 1560, not with Nobunaga's family in Owari. Oda Ujiharu faced pressure from the stronger Satake and sought support within the wider Hōjō-connected struggle in the Kantō. The castle's marshy approaches and expanded enclosures helped sustain a regional following around the Tsukuba district.\n\nThe family had already suffered defeat against the Satake in the preceding year, making its position less secure than the fortress alone suggested. Maintaining neighboring estates and access to other strongholds mattered as much as the principal defenses. Oda's significance at this date lay in the survival of a distinct local house between greater powers. Its repeated later losses to Uesugi and Satake forces had not yet determined the full course of that resistance.",
+        "detail_url": "https://en.wikipedia.org/wiki/Oda_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 240,
+        "node_id": 239,
+        "name": "Oda Castle (Hitachi)",
+        "slug": "oda-castle-hitachi-1575",
+        "alternate_spellings": [
+            "小田城",
+            "Oda Castle"
+        ],
+        "description_long": "By 1575 Oda Castle was in Satake hands after its capture from Oda Ujiharu in 1569. The former lord's continued resistance, including the struggle around Tsuchiura, meant that taking the principal stronghold had not immediately erased the older household's local support. The castle was therefore important to the consolidation of Satake authority in southwestern Hitachi.\n\nIts lowland defenses and connections with the Sakura River district provided resources for securing the surrounding country. Satake commanders had to maintain possession while preventing renewed attempts by Ujiharu and his followers to recover their ancestral base. The site's name did not indicate allegiance to Nobunaga, whose family belonged to a different lineage. In this setting Oda represented a contested conquest within the Satake's regional expansion.",
+        "detail_url": "https://en.wikipedia.org/wiki/Oda_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 241,
+        "node_id": 240,
+        "name": "Ueda Castle",
+        "slug": "ueda-castle-shinano-1600",
+        "alternate_spellings": [
+            "上田城"
+        ],
+        "description_long": "Ueda was Sanada Masayuki's stronghold in 1600, when he and his younger son Nobushige opposed the Tokugawa while his elder son Nobuyuki remained with the eastern coalition. The family division placed a regional castle within the national crisis after Hideyoshi's death. Masayuki's earlier success against Tokugawa forces in 1585 provided an important background to its reputation.\n\nHidetada's inland march brought his army against Ueda instead of directly to the main eastern concentration. Sanada resistance and the resulting delay contributed to his failure to reach Sekigahara in time. The castle's significance lay in its ability to disrupt movement along that route, not in command over the main battlefield. Its defenses and surrounding followers made a comparatively limited holding consequential to a much larger campaign.",
+        "detail_url": "https://en.wikipedia.org/wiki/Ueda_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 242,
+        "node_id": 241,
+        "name": "Kaizu Castle",
+        "slug": "kaizu-castle-shinano-1575",
+        "alternate_spellings": [
+            "松代城",
+            "Kaizu (Matsushiro) Castle",
+            "Matsushiro Castle",
+            "海津城"
+        ],
+        "description_long": "Kaizu was a Takeda base in northern Shinano in 1575, maintaining the position developed under Shingen for the struggle around Kawanakajima. Kōsaka Masanobu's association with the command connected the castle with the defense of the frontier facing Uesugi Kenshin. The surrounding plain and Chikuma routes supported movement between fortified positions and regional estates.\n\nKatsuyori's domain had to sustain this northern network while also campaigning in other directions. Kaizu's role was therefore different from that of castles close to the fighting in Mikawa, even though both relied on Takeda resources. Its garrison helped preserve communications and deter pressure from Echigo. The later Sanada domain center and the name Matsushiro belonged to subsequent arrangements rather than the castle's contemporary identity.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsushiro_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 243,
+        "node_id": 242,
+        "name": "Katsurao Castle",
+        "slug": "katsurao-castle-shinano-1543",
+        "alternate_spellings": [
+            "葛尾城"
+        ],
+        "description_long": "Katsurao was a principal Murakami stronghold in 1543, overlooking routes through the Chikuma valley in northern Shinano. Murakami Yoshikiyo's local authority rested on the cooperation of neighboring warriors as well as the mountain defenses. The castle supported a regional position distinct from the Ogasawara holdings farther south and the Takeda heartland in Kai.\n\nThe recent destruction of Suwa leadership had changed the balance within Shinano, but had not yet displaced Yoshikiyo from this base. Maintaining access to estates, valley settlements and other fortified sites remained essential to sustaining his following. Katsurao's importance lay in that established network rather than in an isolated summit refuge. The later victories against Takeda forces and eventual flight to Echigo belonged to subsequent stages of the family's resistance.",
+        "detail_url": "https://en.wikipedia.org/wiki/Katsurao_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 244,
+        "node_id": 243,
+        "name": "Toishi Castle",
+        "slug": "toishi-castle-shinano-1543",
+        "alternate_spellings": [
+            "戸石城",
+            "砥石城"
+        ],
+        "description_long": "Toishi belonged to the Murakami's eastern Shinano network in 1543, after the fighting around Unno-daira had altered local holdings. Its ridge positions connected the Ueda plain with routes toward the Sanada district and passes into Kōzuke. Those connections made the complex useful to a lord maintaining influence beyond his principal base at Katsurao.\n\nThe castle's strength depended on defended approaches and cooperation from warriors familiar with the neighboring valleys. It was not simply a detached summit occupied without access to local resources. Murakami authority there reflected the changing distribution of estates and followers in eastern Shinano. The famous Takeda defeat at Toishi and the subsequent Sanada capture had not yet occurred, so the position still belonged to the earlier Murakami order.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%9F%B3%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 245,
+        "node_id": 243,
+        "name": "Toishi Castle",
+        "slug": "toishi-castle-shinano-1560",
+        "alternate_spellings": [
+            "戸石城",
+            "砥石城"
+        ],
+        "description_long": "Toishi stood within the Takeda-controlled eastern Shinano network in 1560, following Sanada Yukitaka's success in taking it in 1551. That capture had reversed the result of Harunobu's unsuccessful assault in the previous year and strengthened the Sanada's recovery of local influence. Rebuilding helped integrate the position with the wider conquest of the province.\n\nThe ridge above the Ueda plain supported connections toward the Sanada district and the passes into Kōzuke. Those routes mattered to the movement of retainers and supplies as well as to frontier defense. Toishi's importance at this date lay in preserving a recovered regional foothold under Takeda authority. It had not yet acquired the later role of a supporting castle for an independent Sanada regime centered on Ueda.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%9F%B3%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 246,
+        "node_id": 243,
+        "name": "Toishi Castle",
+        "slug": "toishi-castle-shinano-1575",
+        "alternate_spellings": [
+            "戸石城",
+            "砥石城"
+        ],
+        "description_long": "In 1575 Toishi remained part of the Takeda-connected fortified landscape in eastern Shinano, with a history closely tied to the Sanada's recovered local holdings. The earlier capture by Yukitaka had helped connect a formerly hostile position with the domain's regional network. The surrounding ridges and valleys continued to support communications beyond the Ueda plain.\n\nThe Sanada were still Takeda retainers, rather than an independent household confronting the Tokugawa from a newly built Ueda Castle. Their local following contributed to the maintenance of approaches toward Kōzuke and neighboring districts. Toishi's significance lay in that inherited military geography and regional connection. It should not be understood through the later division between Sanada brothers during the Sekigahara campaign, which belonged to a different political setting.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E6%88%B8%E7%9F%B3%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 247,
+        "node_id": 244,
+        "name": "Fukashi Castle",
+        "slug": "fukashi-castle-shinano-1543",
+        "alternate_spellings": [
+            "松本城",
+            "Fukashi (Matsumoto) Castle",
+            "Matsumoto Castle"
+        ],
+        "description_long": "Fukashi was an Ogasawara-connected fortification in the basin in 1543, before the Takeda conquest. Its earlier development under Shimadachi retainers supplied a lowland position within a wider network of estates and stronger mountain seats. The castle contributed to control of approaches through central Shinano without replacing every other center of Ogasawara authority.\n\nThe recent Takeda advance around Suwa affected the political balance to the south and east. Local defenses, access to supplies and the cooperation of retainers remained important to preserving the basin position. Fukashi's significance lay in that pre-conquest network. The great keep associated with later Matsumoto Castle had not yet been built, and the site should not be imagined with the full appearance of its surviving late-sixteenth-century complex.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsumoto_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 248,
+        "node_id": 244,
+        "name": "Fukashi Castle",
+        "slug": "fukashi-castle-shinano-1560",
+        "alternate_spellings": [
+            "松本城",
+            "Fukashi (Matsumoto) Castle",
+            "Matsumoto Castle"
+        ],
+        "description_long": "Fukashi belonged to the Takeda in 1560 after their capture of the stronghold in 1550. The loss had displaced the earlier Ogasawara-connected order in the basin and supplied Harunobu with a regional base in central Shinano. Its lowland position supported communications with surrounding settlements and routes toward the northern frontier.\n\nMaintaining the castle required more than possession of its main enclosure. Retainers had to secure nearby estates and connect the basin with other parts of the growing domain. Fukashi's importance lay in the consolidation of that conquered district and its use within the wider struggle against Echigo. The surviving keep of Matsumoto belonged to later construction, not to the Takeda defenses that occupied this site in 1560.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsumoto_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 249,
+        "node_id": 244,
+        "name": "Fukashi Castle",
+        "slug": "fukashi-castle-shinano-1575",
+        "alternate_spellings": [
+            "松本城",
+            "Fukashi (Matsumoto) Castle",
+            "Matsumoto Castle"
+        ],
+        "description_long": "Fukashi remained a Takeda base in central Shinano in 1575, linking the basin with the domain's northern and southern holdings. Its capture from the Ogasawara had become part of an established regional order, rather than a recent victory requiring an entirely new position. The castle supported access to nearby estates, supplies and movement through the province.\n\nKatsuyori inherited this network while directing campaigns beyond Shinano, including operations toward Mikawa. Maintaining a dependable basin base helped preserve the resources behind those wider commitments. Fukashi's significance lay in that supporting role and in connections with frontier positions farther north. It was still the earlier stronghold, not the later Ishikawa-built complex whose great keep came to define the appearance of Matsumoto Castle.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsumoto_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 250,
+        "node_id": 245,
+        "name": "Takatō Castle",
+        "slug": "takato-castle-shinano-1543",
+        "alternate_spellings": [
+            "高遠城"
+        ],
+        "description_long": "Takatō Castle was associated with Yoritsugu's local house in 1543, after the defeat of Suwa Yorishige had changed the balance around the neighboring basin. Yoritsugu's earlier cooperation with Takeda Harunobu did not provide a lasting settlement over the conquered district. His position remained distinct from the Takeda's own command in Kai.\n\nThe hill and surrounding river approaches supported a regional base in the Ina country. Routes toward Suwa and Mino gave the stronghold importance beyond its immediate estates, while ties with neighboring warrior houses affected the resources available for resistance. Takatō's significance in this setting lay in a local authority under increasing pressure. The subsequent Takeda capture and rebuilding had not yet transformed it into a stronghold of the expanding domain.",
+        "detail_url": "https://en.wikipedia.org/wiki/Takat%C5%8D_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 251,
+        "node_id": 245,
+        "name": "Takatō Castle",
+        "slug": "takato-castle-shinano-1560",
+        "alternate_spellings": [
+            "高遠城"
+        ],
+        "description_long": "Takatō was a Takeda stronghold in southern Shinano in 1560, following the conquest of the local house in 1545. The position connected routes through the Ina region with the Suwa basin, Kai and approaches toward Mino. Rebuilt defenses helped make the hill a useful base within Harunobu's expanding provincial network.\n\nThe castle's role depended on the surrounding estates and the retainers charged with preserving communications through the valleys. Possession of Takatō supported movement beyond the immediate district and helped secure territory taken from earlier local rulers. Its contemporary importance was therefore regional, not simply residential. The later command of Nishina Morinobu and the famous final resistance against Oda forces belonged to subsequent stages of the Takeda household's history.",
+        "detail_url": "https://en.wikipedia.org/wiki/Takat%C5%8D_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 252,
+        "node_id": 245,
+        "name": "Takatō Castle",
+        "slug": "takato-castle-shinano-1575",
+        "alternate_spellings": [
+            "高遠城"
+        ],
+        "description_long": "Takatō was held within Katsuyori's domain in 1575 and was associated with his brother Nishina Morinobu. The castle had already served the Takeda's campaigns through southern Shinano and toward neighboring provinces. Its hill above the river junction supported a fortified center at an important meeting of routes through the Ina region.\n\nKatsuyori's succession changed the leadership of the wider house without removing the need to maintain these inherited southern positions. Takatō's local following and communications contributed to the resources available beyond the principal seat in Kai. Its significance lay in that established military network and in Morinobu's connection with the ruling family. The later Oda assault had not occurred, and the garrison's position should not be reduced to the circumstances of its final defeat.",
+        "detail_url": "https://en.wikipedia.org/wiki/Takat%C5%8D_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 253,
+        "node_id": 246,
+        "name": "Uehara Castle",
+        "slug": "uehara-castle-shinano-1543",
+        "alternate_spellings": [
+            "上原城"
+        ],
+        "description_long": "Uehara was under Takeda authority in 1543 following the destruction of Suwa Yorishige's position in the previous year. The former Suwa seat offered an established center from which the conquerors could manage the basin and its surrounding routes. Itagaki Nobukata's regional role linked the occupation with Harunobu's trusted retainers rather than with a restored independent Suwa regime.\n\nThe transition involved local estates, warrior obligations and the institutions connected with the Suwa shrine as well as the castle defenses. Control of the basin supported further movement through Shinano and access back toward Kai. Uehara's importance at this date lay in consolidating a recent conquest. The later transfer of the administrative center had not yet reduced its role as a principal position in the occupied district.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E4%B8%8A%E5%8E%9F%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 254,
+        "node_id": 248,
+        "name": "Iwadono Castle",
+        "slug": "iwadono-castle-kai-1560",
+        "alternate_spellings": [
+            "岩殿山城"
+        ],
+        "description_long": "Iwadono was an Oyamada-connected outpost within the Takeda's eastern Kai defenses in 1560. The family served Harunobu while maintaining an established local following in the district around the mountain routes. The steep position helped secure approaches toward Musashi and the communications linking eastern holdings with the wider domain.\n\nIts importance differed from that of newly conquered bases in Shinano. Here the ruling house depended on the continued cooperation of regional retainers whose resources and knowledge supported frontier defense. The castle supplied a defensible point in that network, not a separate provincial government. Iwadono's later association with Katsuyori's search for refuge belonged to a different crisis and should not overshadow the functioning retainer relationship that characterized this earlier setting.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iwadono_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 255,
+        "node_id": 248,
+        "name": "Iwadono Castle",
+        "slug": "iwadono-castle-kai-1575",
+        "alternate_spellings": [
+            "岩殿山城"
+        ],
+        "description_long": "Iwadono remained connected with the Oyamada family's service to the Takeda in 1575, protecting a steep position in eastern Kai. Katsuyori's domain relied on such local retainers to preserve routes and estates beyond the principal basin center. The mountain stronghold contributed to the security of approaches toward Musashi and neighboring Hōjō interests.\n\nThe family's own following was an important part of that defense, alongside the authority exercised by the wider Takeda house. Maintaining cooperation and communications mattered even when major campaigns drew attention elsewhere. Iwadono's significance lay in supporting the inherited eastern network rather than in anticipating a breakdown of allegiance. The refusal of refuge associated with the Takeda's final collapse belonged to later circumstances, not to the household's contemporary position.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iwadono_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 256,
+        "node_id": 249,
+        "name": "Samegao Castle",
+        "slug": "samegao-castle-echigo-1575",
+        "alternate_spellings": [
+            "鮫ヶ尾城"
+        ],
+        "description_long": "Samegao belonged to the Uesugi's southern Echigo defensive setting in 1575, guarding approaches from Shinano toward the Takada plain. Kenshin's principal center at Kasugayama depended on fortified positions along those routes to reduce the danger of a sudden incursion. The castle's hilltop terraces and defended ridges supported that frontier role.\n\nTakeda power beyond the border made the maintenance of communications and local followers important even when Kenshin campaigned elsewhere. Samegao's contemporary significance lay in protecting movement through a vulnerable approach, rather than in rivalry between members of the ruling household. Kenshin was still alive, and the later struggle between Kagekatsu and Kagetora had not divided his domain. The castle should therefore be understood first as a border stronghold in this setting.",
+        "detail_url": "https://en.wikipedia.org/wiki/Samegao_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 257,
+        "node_id": 250,
+        "name": "Uozu Castle",
+        "slug": "uozu-castle-etchu-1560",
+        "alternate_spellings": [
+            "魚津城"
+        ],
+        "description_long": "Uozu formed part of the Shiina-connected defenses of eastern Etchū in 1560, supporting the larger mountain position at Matsukura. Its coastal location linked fortified ground with nearby settlements and access to Toyama Bay. The local household's rivalry with the Jinbō made such connections important to retaining followers and resources.\n\nNagao Kagetora's intervention offered the Shiina support against their western opponents, but also introduced a stronger neighboring power into the provincial struggle. Uozu's significance lay in the local network that existed alongside those changing alliances. The castle was not yet chiefly defined by a confrontation with Nobunaga's armies. Its later famous siege belonged to a different military balance, after outside powers had extended their reach much farther into Hokuriku.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B4%A5%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 258,
+        "node_id": 250,
+        "name": "Uozu Castle",
+        "slug": "uozu-castle-etchu-1575",
+        "alternate_spellings": [
+            "魚津城"
+        ],
+        "description_long": "Uozu was a Uesugi position in eastern Etchū in 1575, after conflict with the Shiina had brought important regional strongholds under Kenshin's authority. The coastal castle supported communications through the district and connections with the mountain defenses around Matsukura. Its value depended on nearby communities and routes as well as the protected enclosures.\n\nKenshin's expanding involvement in Hokuriku required reliable positions behind his operations farther west. Uozu contributed to that network and to the maintenance of access toward Echigo. Local service under the Uesugi did not mean that every surrounding warrior household had lost its separate identity. The castle's importance in this setting was the support of an established regional command, before the later Oda offensive made it a celebrated defensive battlefield.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E9%AD%9A%E6%B4%A5%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 259,
+        "node_id": 251,
+        "name": "Toyama Castle",
+        "slug": "toyama-castle-etchu-1560",
+        "alternate_spellings": [
+            "富山城"
+        ],
+        "description_long": "Toyama's Jinbō position was disrupted in 1560 by Nagao Kagetora's intervention in support of the Shiina. Jinbō Nagamoto withdrew from the castle, bringing a major central Etchū stronghold within the immediate reach of the Echigo lord. This was a stage in a continuing contest, rather than the creation of an uncontested provincial administration.\n\nThe river-plain position mattered because it supported local resources and approaches between the western Jinbō districts and the eastern Shiina sphere. Kagetora's success altered the balance available to the rival houses while increasing their dependence on outside power. At this date he was still associated with the Nagao name, before his later adoption of Uesugi leadership. Toyama's significance lay in that intervention and its consequences for the local rivalry.",
+        "detail_url": "https://en.wikipedia.org/wiki/Toyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 260,
+        "node_id": 251,
+        "name": "Toyama Castle",
+        "slug": "toyama-castle-etchu-1575",
+        "alternate_spellings": [
+            "富山城"
+        ],
+        "description_long": "Toyama was under Uesugi authority in 1575 after repeated struggles had displaced the earlier Jinbō position. Kenshin's regional command incorporated local followers, including men with earlier connections to the provincial houses. The castle's lowland setting and access to river routes made it a useful center within central Etchū.\n\nMaintaining the position required the suppression of local opposition and dependable communications with other strongholds. Its significance extended beyond a single victory over the Jinbō, because the surrounding province contained competing warriors and religiously connected forces. Toyama supported Kenshin's wider involvement in Hokuriku while preserving a base behind movement farther west. The later return of Oda-backed Jinbō leadership and Sassa Narimasa's rebuilding had not yet changed the castle's political order.",
+        "detail_url": "https://en.wikipedia.org/wiki/Toyama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 261,
+        "node_id": 252,
+        "name": "Matsukura Castle (Etchū)",
+        "slug": "matsukura-castle-etchu-1560",
+        "alternate_spellings": [
+            "松倉城"
+        ],
+        "description_long": "Matsukura was the Shiina's principal mountain position in eastern Etchū in 1560. Its ridge defenses overlooked approaches toward the Uozu coast and supported a local following independent of the Jinbō's western bases. The castle formed an important part of the household's capacity to withstand pressure in the provincial rivalry.\n\nThe Shiina's connection with Nagao Kagetora brought outside military support against the Jinbō, whose Toyama position was challenged during this setting. That alliance strengthened immediate prospects without making Matsukura simply an Echigo garrison. Local estates, retainers and routes still sustained its regional authority. The later Shiina break with Kenshin and Uesugi occupation belonged to subsequent developments, before which the castle remained identifiable with the local family.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsukura_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 262,
+        "node_id": 252,
+        "name": "Matsukura Castle (Etchū)",
+        "slug": "matsukura-castle-etchu-1575",
+        "alternate_spellings": [
+            "松倉城"
+        ],
+        "description_long": "Matsukura was part of the Uesugi's Etchū network in 1575, following the defeat of the former Shiina position in the early 1570s. Kenshin's command had transformed a local ally's principal stronghold into a base within his wider regional order. The mountain defenses remained closely connected with the coastal district around Uozu.\n\nControl of the castle helped support communications and resources behind campaigns farther west, while the memory of Shiina resistance reflected the limits of earlier alliances. The position did not require treating the local family as continuously in possession after its defeat. Matsukura's contemporary significance lay in an established Uesugi foothold above eastern Etchū. The later Oda offensive and renewed Sassa occupation had not yet produced another change of political authority.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsukura_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 263,
+        "node_id": 253,
+        "name": "Oyama Gobō",
+        "slug": "kanazawa-castle-kaga-1560",
+        "alternate_spellings": [
+            "金沢城",
+            "Kanazawa Castle (Oyama Gobō)",
+            "Kanazawa Gobō",
+            "金沢御坊"
+        ],
+        "description_long": "Oyama Gobō was a fortified Hongan-ji-connected center in Kaga in 1560, following its establishment in 1546. The position on the ridge supported religious institutions and a surrounding settlement within the province's Ikkō-ikki order. Its authority depended on temple leadership, local warriors and community resources rather than on a Maeda daimyō household.\n\nThe stronghold helped connect the provincial network with the wider Hongan-ji movement while retaining the complications of local interests and internal disputes. Defended ground and access to supplies mattered to that system, but did not make it identical to the great castle subsequently built there. Its significance at this date lay in sustaining a religiously linked regional center. Oda conquest and Maeda reconstruction belonged to later political arrangements.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanazawa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 264,
+        "node_id": 253,
+        "name": "Oyama Gobō",
+        "slug": "kanazawa-castle-kaga-1575",
+        "alternate_spellings": [
+            "金沢城",
+            "Kanazawa Castle (Oyama Gobō)",
+            "Kanazawa Gobō",
+            "金沢御坊"
+        ],
+        "description_long": "In 1575 Oyama Gobō remained an important fortified center of Hongan-ji-connected authority in Kaga. Its institutions and surrounding communities sustained resources within a province shaped by Ikkō-ikki politics and earlier disputes among local leaders. The ridge position provided defended ground for a regional order distinct from the neighboring great warrior domains.\n\nThe conflict involving Ishiyama Hongan-ji and the upheaval in Echizen connected Kaga with a wider struggle against Oda expansion. The stronghold's significance lay in its ability to support local resistance and provincial organization under those pressures. Its contemporary identity was still that of the Gobō and its associated settlement. The Maeda seat, great keep and later domain buildings had not yet replaced the religious center occupying this ground.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanazawa_Castle",
+        "image_url": null,
+        "image_caption": null
     }
 ]

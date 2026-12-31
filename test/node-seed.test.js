@@ -116,6 +116,75 @@ test('settlements, castles, and palaces use appropriate node types', () => {
     }
 });
 
+test('later castle phases preserve changes of ownership across separate view instances', () => {
+    for (const [slug, year, clan] of [
+        ['fukashi-castle-shinano', 1543, 'ogasawara-clan-fuchu-1543'],
+        ['fukashi-castle-shinano', 1575, 'takeda-clan-kai-1575'],
+        ['matsukura-castle-etchu', 1560, 'shiina-clan-1560'],
+        ['matsukura-castle-etchu', 1575, 'uesugi-clan-1575'],
+        ['ueda-castle-shinano', 1600, 'sanada-clan-1600'],
+        ['tateyama-castle-awa', 1600, 'satomi-clan-1600'],
+    ]) {
+        const node = nodes.find((item) => item.slug === slug);
+        const instance = instances.find((item) => item.slug === `${slug}-${year}`);
+        const layer = layerInstances.find((item) => item.slug === clan);
+        assert.ok(node && instance && layer, `${slug}-${year}`);
+        assert.equal(instance.node_id, node.id, slug);
+        assert.deepEqual(layerNodes.filter((link) => link.node_instance_id === instance.id),
+            [{ layer_instance_id: layer.id, node_instance_id: instance.id }], slug);
+        assert.ok(!viewNodes.some((link) => link.node_instance_id === instance.id), slug);
+        assert.match(instance.description_long, new RegExp(`\\b${year}\\b`), slug);
+        assert.notEqual(instance.description_long, node.description_long, slug);
+    }
+    for (const year of [1560, 1575]) {
+        const instance = instances.find((item) => item.slug === `kanazawa-castle-kaga-${year}`);
+        assert.ok(instance);
+        assert.equal(instance.name, 'Oyama Gobō');
+        assert.ok(instance.description_long.includes('Hongan-ji'));
+    }
+});
+
+test('later castle phases distinguish namesakes, local houses, and late foundations', () => {
+    const awa = nodes.find((node) => node.slug === 'tateyama-castle-awa');
+    const yonezawa = nodes.find((node) => node.slug === 'tateyama-castle-yonezawa');
+    assert.ok(awa && yonezawa);
+    assert.notEqual(awa.id, yonezawa.id);
+    assert.ok(Math.abs(awa.lat - yonezawa.lat) > 1);
+    const castle = nodes.find((node) => node.slug === 'fukashi-castle-shinano');
+    const settlement = nodes.find((node) => node.slug === 'fukashi-shinano');
+    assert.ok(castle && settlement);
+    assert.notEqual(castle.id, settlement.id);
+    assert.notEqual(castle.node_type_id, settlement.node_type_id);
+    for (const [slug, allowedYears] of [
+        ['ueda-castle-shinano', [1600]],
+        ['tateyama-castle-awa', [1600]],
+        ['shinpu-castle-kai', []],
+        ['katsurao-castle-shinano', [1543]],
+        ['uehara-castle-shinano', [1543]],
+    ]) {
+        const node = nodes.find((item) => item.slug === slug);
+        assert.ok(node, slug);
+        assert.deepEqual(instances.filter((item) => item.node_id === node.id)
+            .map((item) => Number(item.slug.slice(-4))).sort(), allowedYears, slug);
+    }
+    for (const slug of [
+        'oda-castle-hitachi-1560',
+        'karasawayama-castle-shimotsuke-1560',
+        'karasawayama-castle-shimotsuke-1575',
+        'konodai-castle-shimosa-1560',
+    ]) {
+        const instance = instances.find((item) => item.slug === slug);
+        assert.ok(instance, slug);
+        assert.ok(!layerNodes.some((link) => link.node_instance_id === instance.id), slug);
+        assert.equal(viewNodes.filter((link) => link.node_instance_id === instance.id).length, 1, slug);
+    }
+    const oda = instances.find((item) => item.slug === 'oda-castle-hitachi-1575');
+    const satake = layerInstances.find((item) => item.slug === 'satake-clan-1575');
+    assert.ok(oda && satake);
+    assert.deepEqual(layerNodes.filter((link) => link.node_instance_id === oda.id),
+        [{ layer_instance_id: satake.id, node_instance_id: oda.id }]);
+});
+
 test('sites built after 1467 are not described as contemporary seats', () => {
     for (const slug of [
         'akutagawa-castle',

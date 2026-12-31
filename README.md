@@ -312,6 +312,26 @@ suitable view-specific evidence. A node need not have an instance until a
 supported view association is available. This phase changes seed data only;
 publication and offline snapshot refresh remain separate operations.
 
+Two subsequent batches add nineteen sites: fourteen in Kantō, Shinano and Kai,
+and five in Echigo, Etchū and Kaga. These include Kōnodai, Kururi, Tateyama in
+Awa, Karasawayama, Oda in Hitachi, Ueda, Kaizu, Katsurao, Toishi, Fukashi,
+Takatō, Uehara, Shinpu, Iwadono, Samegao, Uozu, Toyama, Matsukura in Etchū,
+and Kanazawa. All use the Japanese Castle subtype. Source points retain their
+original precision, including approximate coordinates; English detail links
+are preferred, with Japanese castle articles used where no English one exists.
+
+The batches add thirty-two distinct instances across 1543, 1560, 1575 and
+1600, preserving ownership changes instead of reusing one description in every
+view. Fukashi changes from Ogasawara to Takeda, while Matsukura and Uozu change
+from Shiina to Uesugi. Tateyama in Awa and Ueda appear only in 1600; Shinpu has
+a base history but no contemporary instance in the available views. Katsurao
+and Uehara appear in 1543, not as unchanged seats in later views. Karasawayama's
+Sano house and the local Oda of Hitachi are identified in prose; direct view
+links avoid inventing a Sano layer or confusing the Hitachi family with
+Nobunaga's Oda. The 1560 and 1575 Kanazawa instances describe Oyama Gobō, the
+fortified Hongan-ji center, rather than the later Maeda castle. These batches
+also remain seed-only pending a separate publication.
+
 For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
 modern town-center coordinates are approximate. Later or insufficiently
 verified 1467 associations are left unassigned; in particular, Sanuki's

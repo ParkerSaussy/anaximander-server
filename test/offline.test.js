@@ -44,6 +44,8 @@ test('offline endpoints serve every exported route without touching the live dat
   const outbreakData = await (await fetch(`${base}${outbreakRoute}`)).json();
   assert.ok(outbreakData.layer_instances.length);
   for (const layer of outbreakData.layer_instances) {
+    // Clans without uploaded artwork have no icons at all.
+    if (!layer.image_url && !layer.label_icon_url) continue;
     assert.ok(layer.label_icon_url, layer.name);
     assert.equal(layer.label_icon_url, layer.image_url.replace('/layers/', '/layers/no-background/'));
     assert.equal(layer.layer.label_icon_url, layer.layer.image_url.replace('/layers/', '/layers/no-background/'));

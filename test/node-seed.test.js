@@ -8,6 +8,7 @@ const instances = require('../seed-data/node-instance.json');
 const types = require('../seed-data/node-type.json');
 const layerInstances = require('../seed-data/layer-instance.json');
 const layerNodes = require('../seed-data/layer-instance-node-instance.json');
+const viewNodes = require('../seed-data/view-node-instance.json');
 
 test('node types reference distinct icons in the installed Lucide set', () => {
     const iconDirectory = path.join(path.dirname(require.resolve('lucide-static/package.json')), 'icons');
@@ -26,8 +27,6 @@ test('node seeds have valid references, locations, and unique identifiers', () =
     assert.equal(new Set(nodes.map((node) => node.slug)).size, nodes.length);
     assert.equal(new Set(instances.map((instance) => instance.id)).size, instances.length);
     assert.equal(new Set(instances.map((instance) => instance.slug)).size, instances.length);
-    assert.equal(instances.length, nodes.length);
-    assert.equal(new Set(instances.map((instance) => instance.node_id)).size, nodes.length);
 
     for (const node of nodes) {
         assert.ok(Number.isFinite(node.lat) && Math.abs(node.lat) <= 90, node.slug);
@@ -41,6 +40,52 @@ test('node seeds have valid references, locations, and unique identifiers', () =
         assert.ok(nodeIds.has(instance.node_id), instance.slug);
         assert.ok(instance.name && instance.description_long !== '', instance.slug);
         assert.ok(Array.isArray(instance.alternate_spellings), instance.slug);
+    }
+});
+
+test('first Kantō castle phase distinguishes namesakes and uses supported 1575 associations', () => {
+    const fortification = types.find((type) => type.slug === 'fortification');
+    const expectedClans = {
+        'oshi-castle-musashi': 'hojo-clan-1575',
+        'hachigata-castle-musashi': 'hojo-clan-1575',
+        'iwatsuki-castle-musashi': 'hojo-clan-1575',
+        'matsuyama-castle-musashi': 'hojo-clan-1575',
+        'minowa-castle-kozuke': 'takeda-clan-kai-1575',
+        'kanayama-castle-kozuke': 'hojo-clan-1575',
+        'numata-castle-kozuke': null,
+        'umayabashi-castle-kozuke': null,
+    };
+    for (const [slug, clan] of Object.entries(expectedClans)) {
+        const node = nodes.find((item) => item.slug === slug);
+        assert.ok(node, slug);
+        assert.equal(node.node_type_id, fortification.id, slug);
+        const instance = instances.find((item) => item.node_id === node.id);
+        assert.ok(instance, slug);
+        assert.match(instance.description_long, /\b1575\b/, slug);
+        assert.notEqual(instance.description_long, node.description_long, slug);
+        const years = instance.description_long.match(/\b1[4-9]\d{2}\b/g) || [];
+        assert.ok(years.every((year) => Number(year) <= 1575), slug);
+        const clanLinks = layerNodes.filter((link) => link.node_instance_id === instance.id);
+        const directLinks = viewNodes.filter((link) => link.node_instance_id === instance.id);
+        if (clan) {
+            const layer = layerInstances.find((item) => item.slug === clan);
+            assert.equal(layer.view_id, 4, slug);
+            assert.deepEqual(clanLinks, [{ layer_instance_id: layer.id, node_instance_id: instance.id }], slug);
+            assert.deepEqual(directLinks, [], slug);
+        } else {
+            assert.deepEqual(clanLinks, [], slug);
+            assert.deepEqual(directLinks, [{ view_id: 4, node_instance_id: instance.id }], slug);
+        }
+    }
+    const kanayama = nodes.find((node) => node.slug === 'kanayama-castle-kozuke');
+    const akiKanayama = nodes.find((node) => node.slug === 'kanayama-castle-aki');
+    assert.notEqual(kanayama.id, akiKanayama.id);
+    assert.ok(Math.abs(kanayama.long - akiKanayama.long) > 1);
+    for (const slug of ['hachioji-castle-musashi', 'nagurumi-castle-kozuke']) {
+        const node = nodes.find((item) => item.slug === slug);
+        assert.ok(node, slug);
+        assert.equal(node.node_type_id, fortification.id, slug);
+        assert.ok(!instances.some((item) => item.node_id === node.id), slug);
     }
 });
 

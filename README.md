@@ -294,6 +294,22 @@ The [view–node join seeds](./seed-data/view-node-instance.json) use entries su
 as `{ "view_id": 1, "node_instance_id": 116 }` with numeric seed IDs. Battle
 nodes are currently linked this way, not through clan layers.
 
+The first phased import from `sengoku_castles` adds ten Kantō castle records:
+Hachiōji, Oshi, Hachigata, Iwatsuki, Musashi-Matsuyama, Minowa, Numata,
+Nagurumi, Umayabashi (Maebashi), and Kanayama in Kōzuke. Source point
+coordinates and English detail links are retained; event-year bounds are not
+treated as founding dates. Kanayama in Kōzuke remains separate from the existing
+Aki castle of the same name.
+
+Eight of these castles have distinct, past-tense histories for the 1575 view.
+Five are associated with the Hōjō and Minowa with the Takeda; descriptions
+identify local Narita, Ōta and Yura connections where appropriate. Numata and
+Umayabashi use direct view associations because precise allegiance in 1575
+remains uncertain. Hachiōji and Nagurumi have base histories only, pending
+suitable view-specific evidence. A node need not have an instance until a
+supported view association is available. This phase changes seed data only;
+publication and offline snapshot refresh remain separate operations.
+
 For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
 modern town-center coordinates are approximate. Later or insufficiently
 verified 1467 associations are left unassigned; in particular, Sanuki's

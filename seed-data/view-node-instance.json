@@ -62,5 +62,13 @@
     {
         "view_id": 1,
         "node_instance_id": 131
+    },
+    {
+        "view_id": 4,
+        "node_instance_id": 230
+    },
+    {
+        "view_id": 4,
+        "node_instance_id": 231
     }
 ]

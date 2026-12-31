@@ -2300,5 +2300,125 @@
         "slug": "onomichi-bingo",
         "alternate_spellings": [],
         "description_long": "Onomichi was one of the Inland Sea's leading ports, shipping goods from the estates and markets of Bingo toward the capital and welcoming vessels in the overseas trade.\n\nBingo's military governors were the Yamana, leaders of the Western Army, but some local families sided with the East, so the province saw its own fighting. The port's position between the Ōuchi lands and the Kinai gave it strategic as well as commercial importance during the war."
+    },
+    {
+        "id": 225,
+        "node_id": 226,
+        "name": "Oshi Castle",
+        "slug": "oshi-castle-musashi-1575",
+        "alternate_spellings": [
+            "Oshi-jō",
+            "忍城",
+            "Kama-jō"
+        ],
+        "description_long": "In 1575 Oshi was a Narita stronghold within the Hōjō-connected order in northern Musashi. Its surrounding wetlands and defended approaches gave the household a substantial local base, while its position tied it to the larger struggle for control of the Kantō. Narita authority remained a distinct local following, even though Odawara supplied the wider political alignment.\n\nThe immediate background included Uesugi Kenshin's attack on the castle town in 1574. That pressure demonstrated the exposure of local communities as armies moved between northern provinces and the Musashi plain. The Narita had to preserve retainers, estates and communications as well as the principal defenses. Their importance in 1575 lay in sustaining a fortified regional position after that disruption, not in the much later siege against Toyotomi forces.",
+        "detail_url": "https://en.wikipedia.org/wiki/Oshi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 226,
+        "node_id": 227,
+        "name": "Hachigata Castle",
+        "slug": "hachigata-castle-musashi-1575",
+        "alternate_spellings": [
+            "Hachigata-jō",
+            "鉢形城"
+        ],
+        "description_long": "Hōjō Ujikuni held Hachigata in 1575 as an important base on the northern side of the Hōjō domain. Its position near the Arakawa and routes toward Kōzuke connected the castle with campaigns beyond the Musashi plain. Ujikuni's local command formed part of the wider family network directed from Odawara, but required its own followers and reliable communications.\n\nThe defenses had already faced Takeda pressure in the late 1560s, and Uesugi activity remained significant farther north. Enclosures and difficult approaches helped preserve a base from which troops and supplies could be organized. Hachigata's importance at this date lay in supporting Hōjō frontier operations while protecting surrounding estates. The later Toyotomi siege had not yet occurred, and its outcome should not define the garrison's contemporary position.",
+        "detail_url": "https://en.wikipedia.org/wiki/Hachigata_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 227,
+        "node_id": 228,
+        "name": "Iwatsuki Castle",
+        "slug": "iwatsuki-castle-musashi-1575",
+        "alternate_spellings": [
+            "Iwatsuki-jō",
+            "岩槻城",
+            "Hakutsuru-jō"
+        ],
+        "description_long": "By 1575 Iwatsuki was under Hōjō control after the divisions within its earlier Ōta leadership. Ōta Sukemasa's changing alliances and his son's submission had brought the castle into the struggle between Odawara and its eastern opponents. Hōjō intervention subsequently made the stronghold part of the family's Musashi defensive network.\n\nIts wetland setting and extensive enclosures supported a garrison close to important routes across the plain. The castle's position mattered to communications between southern bases and northern Kantō operations, while local retainers still had to be incorporated into the changed order. Iwatsuki's significance in 1575 therefore arose from both its military resources and the transition from an established local household to stronger external direction. Later Edo-period rebuilding had not yet shaped the defenses.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iwatsuki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 228,
+        "node_id": 229,
+        "name": "Musashi-Matsuyama Castle",
+        "slug": "matsuyama-castle-musashi-1575",
+        "alternate_spellings": [
+            "Musashi Matsuyama Castle",
+            "Matsuyama-jō",
+            "松山城"
+        ],
+        "description_long": "Musashi-Matsuyama was a Hōjō stronghold in 1575, following earlier contests with Uesugi forces and the joint Hōjō-Takeda effort to secure it. The fighting had made the castle important beyond its immediate estates. Its hill and river setting supported a defended position on routes through the central Musashi plain.\n\nPossession of the castle contributed to the northern security of the Odawara house and to connections with other Musashi strongholds. Local commanders still had to maintain followers and supplies in country exposed to renewed campaigns. The association with Takeda participation in an earlier siege did not make it a Takeda-held castle at this date. Its contemporary importance lay in sustaining the Hōjō's regional network, rather than in the later surrender to Toyotomi armies.",
+        "detail_url": "https://en.wikipedia.org/wiki/Matsuyama_Castle_%28Ranzan%29",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 229,
+        "node_id": 230,
+        "name": "Minowa Castle",
+        "slug": "minowa-castle-kozuke-1575",
+        "alternate_spellings": [
+            "Minowa-jō",
+            "箕輪城"
+        ],
+        "description_long": "In 1575 Minowa belonged to the Takeda domain after the destruction of Nagano resistance in 1566. Katsuyori had inherited the western Kōzuke position built under Shingen, including castles needed to maintain communications beyond the Shinano mountains. Minowa supplied a substantial regional base rather than simply marking the former seat of a defeated family.\n\nThe surrounding approaches linked the stronghold with competing Uesugi and Hōjō interests in the Kantō. Maintaining the position required garrison resources and cooperation from local warriors incorporated into Takeda authority. Its importance at this date was distinct from the fighting around Nagashino in Mikawa, even though both fronts drew on the same wider domain. The later Oda conquest of the Takeda and subsequent changes of castellan had not yet occurred.",
+        "detail_url": "https://en.wikipedia.org/wiki/Minowa_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 230,
+        "node_id": 231,
+        "name": "Numata Castle",
+        "slug": "numata-castle-kozuke-1575",
+        "alternate_spellings": [
+            "Numata-jō",
+            "Kurauchi-jō",
+            "沼田城"
+        ],
+        "description_long": "Numata was an important fortified position in northern Kōzuke in 1575. The local Numata household had established a castle there, while larger powers contested the approaches linking the Kantō with Echigo. The site's strategic value arose from that location and from the followers and supplies that could be gathered in the surrounding district.\n\nEarlier Nagao and Uesugi intervention had drawn northern Kōzuke into a wider struggle, while Hōjō pressure affected its southern approaches. The circumstances of command at Numata in this particular year were less clearly documented than its subsequent Sanada occupation. Its importance nevertheless lay in the resources of the local district and its links through the mountain country. The castle had not yet acquired the position under Sanada Masayuki for which it later became especially well known.",
+        "detail_url": "https://en.wikipedia.org/wiki/Numata_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 231,
+        "node_id": 233,
+        "name": "Umayabashi (Maebashi) Castle",
+        "slug": "umayabashi-castle-kozuke-1575",
+        "alternate_spellings": [
+            "Maebashi Castle",
+            "Mayabashi Castle",
+            "Umayabashi-jō",
+            "前橋城",
+            "厩橋城"
+        ],
+        "description_long": "The Umayabashi stronghold was associated with Kitajō Takahiro in 1575, within a central Kōzuke setting repeatedly contested by Uesugi and Hōjō forces. Its defenses occupied ground near the Tone River and routes used to connect northern campaigns with the broader Kantō. The castle could support troops, stores and communications beyond the local estates.\n\nKitajō's earlier changes of allegiance complicated his position between larger powers. His household retained an important local command, but its relationship with neighboring rulers depended on the changing regional struggle. The precise alignment in this year was less clear than the castle's strategic role. Takigawa Kazumasu's later Oda command belonged to subsequent developments. In 1575 the site's significance lay in its riverside position, regional following and capacity to support movement through central Kōzuke.",
+        "detail_url": "https://en.wikipedia.org/wiki/Maebashi_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 232,
+        "node_id": 234,
+        "name": "Kanayama Castle",
+        "slug": "kanayama-castle-kozuke-1575",
+        "alternate_spellings": [
+            "Nitta Kanayama Castle",
+            "Ōta Kanayama Castle",
+            "新田金山城"
+        ],
+        "description_long": "The Yura family held Kanayama in 1575 after shifting from Uesugi allegiance to the Hōjō in the 1560s. The household's local following and hilltop defenses gave it a significant position in eastern Kōzuke. Its connection with Odawara did not erase the separate authority of the Yura over their own estates and warriors.\n\nUesugi and Satake pressure had tested the castle in 1574, providing an immediate background to its position the following year. Defensive works and access to neighboring routes helped sustain a regional base between stronger powers. The later Takeda attacks and the episode involving Akai Teruko had not yet occurred. Kanayama's importance in 1575 lay in preserving this Hōjō-connected local stronghold after renewed northern pressure, rather than in events from its later siege history.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanayama_Castle",
+        "image_url": null,
+        "image_caption": null
     }
 ]

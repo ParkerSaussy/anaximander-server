@@ -2857,5 +2857,216 @@
         "detail_url": "https://en.wikipedia.org/wiki/Kanazawa_Castle",
         "image_url": null,
         "image_caption": null
+    },
+    {
+        "id": 265,
+        "node_id": 254,
+        "name": "Kanegasaki Castle",
+        "slug": "kanegasaki-castle-echizen-1543",
+        "alternate_spellings": [
+            "金ヶ崎城"
+        ],
+        "description_long": "Kanegasaki was part of the Asakura-connected military landscape around Tsuruga in 1543. The district linked a valuable port with routes toward Ōmi and the southern approaches to Echizen. Its defended hill supplied a position from which regional followers could protect movement and support the wider provincial order centered at Ichijōdani.\n\nThe castle's earlier medieval history did not remove the need to sustain local resources and cooperation in this setting. Port activity and overland communications gave the surrounding country importance beyond the enclosures themselves. The Asakura's position there reflected established regional authority rather than a response to Nobunaga's later invasion. Kanegasaki's significance in 1543 lay in maintaining access and security on a southern edge of the domain.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanagasaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 266,
+        "node_id": 254,
+        "name": "Kanegasaki Castle",
+        "slug": "kanegasaki-castle-echizen-1560",
+        "alternate_spellings": [
+            "金ヶ崎城"
+        ],
+        "description_long": "In 1560 Kanegasaki supported the Asakura position in the Tsuruga district, where routes from Ōmi entered southern Echizen. The port and surrounding approaches connected provincial resources with wider trade and military movement. A defended hill near those communications contributed to the security of Yoshikage's domain without replacing its principal center at Ichijōdani.\n\nRelations with the Azai and other powers beyond Echizen affected the conditions under which the southern frontier could be maintained. Local followers and access to supplies remained important to keeping the position useful. Kanegasaki had not yet become the scene of Nobunaga's celebrated retreat. Its contemporary importance lay in an established Asakura network and in the protection of a district exposed to developments across the provincial boundary.",
+        "detail_url": "https://en.wikipedia.org/wiki/Kanagasaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 267,
+        "node_id": 255,
+        "name": "Kitanoshō Castle",
+        "slug": "kitanosho-castle-echizen-1600",
+        "alternate_spellings": [
+            "福井城",
+            "Kitanoshō Castle (site of later Fukui Castle)",
+            "Kitanosho Castle",
+            "北ノ庄城"
+        ],
+        "description_long": "Kitanoshō was associated with the Aoki household in the political setting of 1600, following the assignment of the district to Aoki Kazunori in 1599. This was a later occupation of the castle district, not the survival of Shibata Katsuie's command. The destruction after Shizugatake had already separated the site from its best-known Sengoku household.\n\nThe regional holding formed part of the order established under Hideyoshi and was affected by the struggle between eastern and western forces. Its position on the Echizen plain remained valuable to administration and movement through Hokuriku. The subsequent Tokugawa award to Yūki Hideyasu brought another change of authority, but his great rebuilding had not yet produced the later Fukui complex. Kitanoshō's significance lay in that transition between regional regimes.",
+        "detail_url": "https://en.wikipedia.org/wiki/Fukui_Castle#As_Kitanosh%C5%8D_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 268,
+        "node_id": 257,
+        "name": "Odani Castle",
+        "slug": "odani-castle-omi-1543",
+        "alternate_spellings": [
+            "小谷城"
+        ],
+        "description_long": "Odani was the Azai's principal mountain stronghold in northern Ōmi in 1543. Hisamasa's household inherited the position established during Sukemasa's expansion, but still had to preserve the cooperation of local warriors. The castle's ridges and defended enclosures supplied a substantial center without removing pressure from stronger neighboring powers.\n\nRokkaku influence to the south and the family's relationship with the Asakura in Echizen shaped the conditions under which northern Ōmi could be held. Maintaining estates and routes below the mountain mattered as much as the summit defenses. Odani's significance lay in supporting an established regional house between those pressures. The later alliance with Nobunaga, its breakdown and the final siege had not yet determined the course of Azai rule.",
+        "detail_url": "https://en.wikipedia.org/wiki/Odani_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 269,
+        "node_id": 257,
+        "name": "Odani Castle",
+        "slug": "odani-castle-omi-1560",
+        "alternate_spellings": [
+            "小谷城"
+        ],
+        "description_long": "Odani supplied the Azai's northern Ōmi base in 1560 as dissatisfied retainers challenged Hisamasa's accommodation with the Rokkaku and authority shifted toward his son. The mountain stronghold supported an established following, but the family's position remained constrained by neighboring claims and the need to retain local cooperation. Its defenses did not by themselves resolve those political divisions.\n\nThe immediate struggle concerned the independence of the northern domain and its relations with powers beyond the castle district. Routes toward Echizen made Asakura connections important, while Rokkaku pressure affected the southern approaches. Odani's contemporary significance lay in sustaining the household during this transition. The young leader's subsequent campaigns and alliance with Nobunaga belonged to a later stage, before which Odani remained the household's established center.",
+        "detail_url": "https://en.wikipedia.org/wiki/Odani_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 270,
+        "node_id": 259,
+        "name": "Sakamoto Castle",
+        "slug": "sakamoto-castle-omi-1575",
+        "alternate_spellings": [
+            "坂本城"
+        ],
+        "description_long": "Sakamoto was Akechi Mitsuhide's lakeside stronghold within Nobunaga's domain in 1575. The grant following the attack on Mount Hiei had connected his regional authority with an important western Lake Biwa position. Its location supported movement toward Kyōto and access to districts that required the cooperation of local warriors and communities.\n\nThe castle's significance extended beyond a residence for an Oda commander. Lakeside communications and the nearby approaches to the capital helped sustain a strategic base within the expanding political order. Mitsuhide's following remained part of that order rather than a separate Akechi domain opposing Nobunaga. The later Honnō-ji crisis, flight from Yamazaki and burning of Sakamoto belonged to subsequent events, before which the stronghold supported his established service.",
+        "detail_url": "https://en.wikipedia.org/wiki/Sakamoto_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 271,
+        "node_id": 260,
+        "name": "Nagahama Castle",
+        "slug": "nagahama-castle-omi-1575",
+        "alternate_spellings": [
+            "長浜城"
+        ],
+        "description_long": "Nagahama was developing as Hashiba Hideyoshi's lakeside center in 1575 after Nobunaga's grant of former Azai holdings in 1573. The shift from Odani's mountain position toward Lake Biwa supported a different relationship with transport, supplies and the surrounding settlement. The castle and town were taking shape during the mid-1570s rather than representing a long-established center of independent rule.\n\nHideyoshi's authority there remained part of his service to the Oda house. Securing local followers and organizing the acquired district mattered alongside the construction of defenses. Nagahama's significance lay in the formation of a regional base from which a rising commander could manage his holdings. Development extended across several years rather than reaching completion in one clearly documented stage.",
+        "detail_url": "https://en.wikipedia.org/wiki/Nagahama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 272,
+        "node_id": 261,
+        "name": "Sawayama Castle",
+        "slug": "sawayama-castle-omi-1575",
+        "alternate_spellings": [
+            "佐和山城"
+        ],
+        "description_long": "Sawayama belonged to Nobunaga's Ōmi network in 1575 and was associated with Niwa Nagahide's command. Its earlier Azai occupation had ended as the Oda secured important positions around Lake Biwa. The mountain stronghold supported movement through the eastern lakeside districts and helped connect acquired territory with the wider domain.\n\nMaintaining the position required reliable local followers and access to supplies beyond the castle's upper enclosures. Nagahide's service linked those regional resources with Nobunaga's expanding military and political order. Sawayama's importance at this date lay in consolidating conquest and protecting communications, rather than in serving Ishida Mitsunari. The later Ishida residence and the assault following Sekigahara belonged to subsequent occupations of the same defended hill.",
+        "detail_url": "https://en.wikipedia.org/wiki/Sawayama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 273,
+        "node_id": 261,
+        "name": "Sawayama Castle",
+        "slug": "sawayama-castle-omi-1600",
+        "alternate_spellings": [
+            "佐和山城"
+        ],
+        "description_long": "Sawayama was Ishida Mitsunari's principal stronghold in 1600, supporting his household and regional resources during the crisis after Hideyoshi's death. Its position near the eastern Lake Biwa routes connected the castle district with movement through Ōmi. Mitsunari's participation in the western coalition gave the site a political role beyond a local fortified residence.\n\nWhile he took part in the campaign leading to Sekigahara, relatives and retainers remained responsible for the castle. Eastern forces attacked after the western defeat, and the surviving defenders could not preserve the family's base. Sawayama's significance lay in the connection between a commander's regional holding and the collapse of his wider coalition. The later development of Hikone had not yet replaced this stronghold as the area's principal fortified center.",
+        "detail_url": "https://en.wikipedia.org/wiki/Sawayama_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 274,
+        "node_id": 262,
+        "name": "Ōtsu Castle",
+        "slug": "otsu-castle-omi-1600",
+        "alternate_spellings": [
+            "大津城"
+        ],
+        "description_long": "Ōtsu was Kyōgoku Takatsugu's stronghold in 1600 when his support for the eastern coalition brought a siege by western forces. The port and castle occupied an important position on the southwestern shore of Lake Biwa, close to routes toward Kyōto. Its value included communications and the handling of supplies, not simply the defenses of the principal enclosure.\n\nMōri and Tachibana forces invested the position while the wider armies moved toward the decisive confrontation in Mino. Takatsugu's resistance ended in surrender, but the siege tied down western troops during the crucial campaign. Ōtsu's significance therefore extended beyond the survival of its own garrison. The later abandonment and replacement by Zeze belonged to the settlement after this struggle rather than to its initial military setting.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%B4%A5%E5%9F%8E",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 275,
+        "node_id": 263,
+        "name": "Ōgaki Castle",
+        "slug": "ogaki-castle-mino-1560",
+        "alternate_spellings": [
+            "大垣城"
+        ],
+        "description_long": "Ōgaki formed part of the Saitō-connected landscape of western Mino in 1560, where regional warriors sustained authority near the river plain and the routes toward Ōmi. The district's value lay in movement through the Sekigahara approaches as well as the resources of local estates. Defended ground and waterways supported a useful position within that provincial order.\n\nThe castle's surrounding country was not isolated from the ambitions of neighboring Oda power. Maintaining followers and access to crossing points mattered to the security of western Mino, while the cooperation of local houses remained important to larger rulers. Ōgaki's significance at this date lay in that regional network. Its later role as a western coalition headquarters belonged to a very different political crisis.",
+        "detail_url": "https://en.wikipedia.org/wiki/%C5%8Cgaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 276,
+        "node_id": 263,
+        "name": "Ōgaki Castle",
+        "slug": "ogaki-castle-mino-1575",
+        "alternate_spellings": [
+            "大垣城"
+        ],
+        "description_long": "Ōgaki stood within Nobunaga's Mino domain in 1575 after the replacement of the earlier Saitō order. Local authority was associated with the Ujiie household, whose service connected the western district with the Oda's regional network. The river-plain position helped secure communications toward Ōmi and access through the Sekigahara approaches.\n\nThose connections mattered to the movement of troops and supplies between provinces as Nobunaga's campaigns extended in several directions. The castle's resources depended on neighboring estates and followers as well as the moat defenses. Its importance lay in supporting an established conquered province, not in organizing the western army of a later generation. This Oda-connected position was distinct from the castle's subsequent association with Mitsunari and the western coalition.",
+        "detail_url": "https://en.wikipedia.org/wiki/%C5%8Cgaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 277,
+        "node_id": 263,
+        "name": "Ōgaki Castle",
+        "slug": "ogaki-castle-mino-1600",
+        "alternate_spellings": [
+            "大垣城"
+        ],
+        "description_long": "Ōgaki was held by Itō Morimasa in 1600 and served as an important western headquarters as Ishida Mitsunari organized resistance to the Tokugawa advance. Its river defenses and position near the passage into Ōmi made it useful to the coalition's plans. The local holder's support did not make the castle simply a hereditary possession of the Ishida family.\n\nThe eastern capture of Gifu changed the immediate military balance in Mino and reduced the security of the western positions. Mitsunari's forces moved toward Sekigahara rather than resolving the campaign entirely around Ōgaki. The castle subsequently fell after the western defeat. Its significance lay in the relationship between a local supporting household, a defensible communications center and the movement of larger armies through the province.",
+        "detail_url": "https://en.wikipedia.org/wiki/%C5%8Cgaki_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 278,
+        "node_id": 264,
+        "name": "Iwamura Castle",
+        "slug": "iwamura-castle-mino-1560",
+        "alternate_spellings": [
+            "岩村城"
+        ],
+        "description_long": "Iwamura was a Tōyama stronghold in eastern Mino in 1560, above routes linking the basin with Shinano and Mikawa. The local household's position depended on relationships with greater powers as well as the strength of its mountain defenses. Its authority remained distinct from the principal Saitō center in Mino and the Takeda heartland beyond the provincial boundary.\n\nConnections with neighboring rulers offered support but also limited the room available for an independent policy. The castle's access to local followers and supplies helped sustain a regional base in that pressured setting. Iwamura's contemporary significance lay in the survival of the Tōyama position between competing domains. The later Akiyama occupation and the final Oda recovery had not yet transformed the castle's command.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iwamura_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 279,
+        "node_id": 264,
+        "name": "Iwamura Castle",
+        "slug": "iwamura-castle-mino-1575",
+        "alternate_spellings": [
+            "岩村城"
+        ],
+        "description_long": "Iwamura was a Takeda-held stronghold in the early-summer setting of 1575, following the agreement that had brought Akiyama Nobutomo and Otsuya into command in the early 1570s. The position extended Katsuyori's military network into eastern Mino and preserved a base near important routes toward Shinano and Mikawa. Its defenders occupied terrain capable of sustaining prolonged resistance.\n\nOda hostility made the castle an exposed foothold beyond the Takeda's central provinces. The garrison's survival depended on supplies, local support and the wider balance of campaigning between the two houses. Its significance at this date lay in maintaining that forward position. The Oda recapture came later in the year and had not yet changed ownership during this early-summer setting.",
+        "detail_url": "https://en.wikipedia.org/wiki/Iwamura_Castle",
+        "image_url": null,
+        "image_caption": null
+    },
+    {
+        "id": 280,
+        "node_id": 265,
+        "name": "Iwakura Castle",
+        "slug": "iwakura-castle-owari-1543",
+        "alternate_spellings": [
+            "岩倉城"
+        ],
+        "description_long": "Iwakura was the seat of the Oda Ise-no-kami branch in northern Owari in 1543. Its authority extended through the upper districts of the province, while the Kiyosu-connected Oda house held a different regional position. The shared family name did not remove rivalry among branches or make every castle subordinate to the same commander.\n\nThe lowland defenses and surrounding settlement supported a household with its own followers and local resources. Cooperation and competition among Owari's warrior houses shaped the political order under the remaining provincial institutions. Iwakura's significance lay in that separate northern base, rather than in service to the later conquering Nobunaga. The branch conflict and destruction associated with the end of the 1550s had not yet brought this castle's regime to an end.",
+        "detail_url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%80%89%E5%9F%8E_%28%E5%B0%BE%E5%BC%B5%E5%9B%BD%29",
+        "image_url": null,
+        "image_caption": null
     }
 ]

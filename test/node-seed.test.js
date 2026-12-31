@@ -201,6 +201,55 @@ test('sites built after 1467 are not described as contemporary seats', () => {
     }
 });
 
+test('central castle phase respects late foundations and the early-summer 1575 cutoff', () => {
+    for (const slug of ['azuchi-castle-omi', 'matsukura-castle-hida']) {
+        const node = nodes.find((item) => item.slug === slug);
+        assert.ok(node, slug);
+        assert.ok(!instances.some((item) => item.node_id === node.id), slug);
+    }
+    const kitanosho = nodes.find((node) => node.slug === 'kitanosho-castle-echizen');
+    assert.ok(kitanosho);
+    assert.deepEqual(instances.filter((item) => item.node_id === kitanosho.id)
+        .map((item) => item.slug), ['kitanosho-castle-echizen-1600']);
+    for (const [slug, clan] of [
+        ['iwamura-castle-mino-1575', 'takeda-clan-kai-1575'],
+        ['iwakura-castle-owari-1543', 'oda-clan-iwakura-1543'],
+        ['sawayama-castle-omi-1575', 'oda-clan-1575'],
+        ['sawayama-castle-omi-1600', 'ishida-clan-1600'],
+        ['otsu-castle-omi-1600', 'kyogoku-clan-1600'],
+    ]) {
+        const instance = instances.find((item) => item.slug === slug);
+        const layer = layerInstances.find((item) => item.slug === clan);
+        assert.ok(instance && layer, slug);
+        assert.deepEqual(layerNodes.filter((link) => link.node_instance_id === instance.id),
+            [{ layer_instance_id: layer.id, node_instance_id: instance.id }], slug);
+    }
+    const iwamura = instances.find((item) => item.slug === 'iwamura-castle-mino-1575');
+    assert.match(iwamura.description_long, /early-summer/);
+    assert.match(iwamura.description_long, /recapture came later/);
+});
+
+test('central castle phase keeps unmodeled holders and namesakes distinct', () => {
+    for (const slug of ['kitanosho-castle-echizen-1600', 'ogaki-castle-mino-1600']) {
+        const instance = instances.find((item) => item.slug === slug);
+        assert.ok(instance, slug);
+        assert.ok(!layerNodes.some((link) => link.node_instance_id === instance.id), slug);
+        assert.deepEqual(viewNodes.filter((link) => link.node_instance_id === instance.id),
+            [{ view_id: 5, node_instance_id: instance.id }], slug);
+    }
+    const hida = nodes.find((node) => node.slug === 'matsukura-castle-hida');
+    const etchu = nodes.find((node) => node.slug === 'matsukura-castle-etchu');
+    assert.ok(hida && etchu);
+    assert.notEqual(hida.id, etchu.id);
+    assert.ok(Math.abs(hida.lat - etchu.lat) > 0.5);
+    assert.match(hida.description_long, /Anegakōji Yoritsuna/);
+    const castle = nodes.find((node) => node.slug === 'ogaki-castle-mino');
+    const settlement = nodes.find((node) => node.slug === 'ogaki-mino');
+    assert.ok(castle && settlement);
+    assert.notEqual(castle.id, settlement.id);
+    assert.notEqual(castle.node_type_id, settlement.node_type_id);
+});
+
 test('layer-node seeds reference existing instances without duplicate pairs', () => {
     const layerIds = new Set(layerInstances.map((layer) => layer.id));
     const nodeIds = new Set(instances.map((instance) => instance.id));

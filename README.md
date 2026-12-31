@@ -332,6 +332,26 @@ Nobunaga's Oda. The 1560 and 1575 Kanazawa instances describe Oyama Gobō, the
 fortified Hongan-ji center, rather than the later Maeda castle. These batches
 also remain seed-only pending a separate publication.
 
+The next central-Japan phase adds twelve castles: Kanegasaki, Kitanoshō,
+Matsukura in Hida, Odani, Azuchi, Sakamoto, Nagahama, Sawayama, Ōtsu, Ōgaki,
+Iwamura, and Iwakura. Existing Kannonji and Inabayama/Gifu records are reused
+rather than duplicated. The new records retain the supplied point coordinates,
+including the approximate Kitanoshō location, and use the Japanese Castle type.
+Kitanoshō's history distinguishes Shibata's stronghold from the later Yūki/Fukui
+complex. The [Japanese Matsukura article](https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%80%89%E5%9F%8E_%28%E9%A3%9B%E9%A8%A8%E5%9B%BD%29)
+is used because the English Hida stub confuses its builder with the Shiina.
+The [Japanese Nagahama history](https://ja.wikipedia.org/wiki/%E9%95%B7%E6%B5%9C%E5%9F%8E_%28%E8%BF%91%E6%B1%9F%E5%9B%BD%29)
+supports construction after the grant of 1573 and completion in the mid-1570s.
+
+Sixteen instances cover 1543, 1560, 1575 and 1600, with fourteen clan links
+and two direct view links for the Aoki holding at Kitanoshō and Itō Morimasa's
+Ōgaki. Iwamura remains Takeda-held in early summer 1575; its Oda recapture
+later that year is not projected backward. Sawayama changes from Oda service
+under Niwa Nagahide in 1575 to the Ishida base in 1600. Azuchi and Matsukura
+in Hida have base histories only, and Kitanoshō has no early-summer 1575
+instance. Nagahama describes a developing Hashiba base rather than asserting
+all later features were already complete. This phase remains seed-only.
+
 For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
 modern town-center coordinates are approximate. Later or insufficiently
 verified 1467 associations are left unassigned; in particular, Sanuki's

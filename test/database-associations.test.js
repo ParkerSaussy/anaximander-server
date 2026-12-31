@@ -74,6 +74,19 @@ test('registers model associations before database initialization', async (t) =>
     await db.ready;
     assert.equal(db.models.NodeInstance.associations.Node.target, db.models.Node);
     assert.equal(db.models.Node.associations.NodeType.target, db.models.NodeType);
+    const { ParentNodeType, ChildNodeTypes } = db.models.NodeType.associations;
+    assert.equal(ParentNodeType.target, db.models.NodeType);
+    assert.equal(ParentNodeType.foreignKey, 'parent_node_type_id');
+    assert.equal(ChildNodeTypes.foreignKey, 'parent_node_type_id');
+    const typeParent = db.models.NodeType.getAttributes().parent_node_type_id;
+    assert.equal(typeParent.allowNull, true);
+    assert.equal(typeParent.type.key, 'UUID');
+    assert.equal(typeParent.onDelete, 'SET NULL');
+    const typeId = '00000000-0000-4000-8000-000000000002';
+    await assert.rejects(
+      db.models.NodeType.build({ id: typeId, slug: 'type', name: 'Type', parent_node_type_id: typeId }).validate(),
+      /own parent/,
+    );
     assert.equal(db.models.Context.associations.Views.target, db.models.View);
     assert.equal(db.models.Context.associations.Views.foreignKey, 'context_id');
     assert.equal(db.models.View.associations.LayerInstances.target, db.models.LayerInstance);

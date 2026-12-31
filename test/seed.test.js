@@ -29,7 +29,7 @@ function fakeDatabase() {
         'slug', 'name', 'context_type_id', 'center_lat', 'view_type_id', 'context_id',
         'layer_type_id', 'description_long', 'layer_id', 'view_id', 'geojson', 'color', 'label_icon_url',
         'icon_name', 'lat', 'long', 'size', 'node_type_id', 'node_id', 'alternate_spellings',
-        'parent_layer_instance_id',
+        'parent_layer_instance_id', 'parent_node_type_id',
     ].map((key) => [key, { type: { key: key === 'center_lat' ? 'FLOAT' : 'STRING' } }]));
     attributes.startDate = { type: { key: 'DATE' } };
     const models = {};
@@ -81,6 +81,27 @@ function fakeDatabase() {
         },
     };
 }
+
+test('node type parents resolve seed IDs and reject invalid or conflicting links', async () => {
+    const db = fakeDatabase();
+    const data = fixture();
+    data['node-type'].push({ id: 2, slug: 'place', name: 'Place' });
+    data['node-type'][0].parent_node_type_id = 2;
+    await seedDatabase(db, data);
+    const child = db.models.NodeType.rows.find((row) => row.slug === 'castle');
+    const parent = db.models.NodeType.rows.find((row) => row.slug === 'place');
+    assert.equal(child.parent_node_type_id, parent.id);
+    await seedDatabase(db, data, { verifyOnly: true });
+    child.parent_node_type_id = 'wrong-parent';
+    await assert.rejects(seedDatabase(db, data, { verifyOnly: true }), /differs in parent_node_type_id/);
+
+    for (const invalid of [1, 99]) {
+        const empty = fakeDatabase();
+        data['node-type'][0].parent_node_type_id = invalid;
+        await assert.rejects(seedDatabase(empty, data), /Invalid parent reference/);
+        assert.equal(empty.models.NodeType.rows.length, 0);
+    }
+});
 
 test('seeding maps references, preserves metadata and can be verified or repeated', async () => {
     const db = fakeDatabase();

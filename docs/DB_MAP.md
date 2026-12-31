@@ -40,6 +40,7 @@ Each ordinary foreign key is optional; the parent side can have many children.
 ```mermaid
 erDiagram
   NodeType o|--o{ Node : classifies
+  NodeType o|--o{ NodeType : parent_of
   Node o|--o{ NodeInstance : has
   LayerType o|--o{ Layer : classifies
   Layer o|--o{ LayerInstance : has
@@ -92,7 +93,11 @@ A geographic node's base record. **Links to:** optionally `NodeType`; parent of
 
 ### `NodeType`
 
-A node classification. **Links to:** parent of `Node`.
+A node classification. **Links to:** parent of `Node`; optionally another
+`NodeType` as its parent, with child classifications of its own.
+The parent is optional and cannot be the record itself. Node-type seed records
+may use `parent_node_type_id` with another node type's numeric seed ID; the
+importer resolves it to the live UUID after creating the types.
 
 | Field | Type | Req | Description |
 |---|---|---|---|
@@ -101,6 +106,7 @@ A node classification. **Links to:** parent of `Node`.
 | `name` | varchar | Yes | Type name. |
 | `description` | varchar | No | Type description. |
 | `icon_name` | varchar | No | Lucide icon name, such as `castle`; existing rows may be null. |
+| `parent_node_type_id` | uuid FK → `NodeType.id` | No | Parent classification; deleting the parent clears this link. |
 | `createdAt` | timestamptz | Yes | Creation timestamp. |
 | `updatedAt` | timestamptz | Yes | Last update timestamp. |
 

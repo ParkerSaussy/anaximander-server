@@ -273,7 +273,7 @@ The Arrival of Firearms view draws on the [Tanegashima matchlock](https://en.wik
 and [Tanegashima Tokitaka](https://en.wikipedia.org/wiki/Tanegashima_Tokitaka) histories;
 1543 marks the conventional arrival of European-style matchlocks, not the
 first knowledge of gunpowder in Japan.
-No historical layers or nodes have yet been assigned to these three views.
+These three views include historical clan layers and dated site instances.
 Palace residences are classified separately from settlements and fortifications.
 Node types can specify an `icon_name` from the installed
 [Lucide](https://lucide.dev/icons/) icon set or an absolute HTTP(S) image URL.
@@ -309,8 +309,8 @@ identify local Narita, Ōta and Yura connections where appropriate. Numata and
 Umayabashi use direct view associations because precise allegiance in 1575
 remains uncertain. Hachiōji and Nagurumi have base histories only, pending
 suitable view-specific evidence. A node need not have an instance until a
-supported view association is available. This phase changes seed data only;
-publication and offline snapshot refresh remain separate operations.
+supported view association is available. These records are included in the
+completed live import described below.
 
 Two subsequent batches add nineteen sites: fourteen in Kantō, Shinano and Kai,
 and five in Echigo, Etchū and Kaga. These include Kōnodai, Kururi, Tateyama in
@@ -329,8 +329,7 @@ and Uehara appear in 1543, not as unchanged seats in later views. Karasawayama's
 Sano house and the local Oda of Hitachi are identified in prose; direct view
 links avoid inventing a Sano layer or confusing the Hitachi family with
 Nobunaga's Oda. The 1560 and 1575 Kanazawa instances describe Oyama Gobō, the
-fortified Hongan-ji center, rather than the later Maeda castle. These batches
-also remain seed-only pending a separate publication.
+fortified Hongan-ji center, rather than the later Maeda castle.
 
 The next central-Japan phase adds twelve castles: Kanegasaki, Kitanoshō,
 Matsukura in Hida, Odani, Azuchi, Sakamoto, Nagahama, Sawayama, Ōtsu, Ōgaki,
@@ -350,7 +349,7 @@ later that year is not projected backward. Sawayama changes from Oda service
 under Niwa Nagahide in 1575 to the Ishida base in 1600. Azuchi and Matsukura
 in Hida have base histories only, and Kitanoshō has no early-summer 1575
 instance. Nagahama describes a developing Hashiba base rather than asserting
-all later features were already complete. This phase remains seed-only.
+all later features were already complete.
 
 The completion batch adds eighty more sites across Tōkai, Ise and Iga, the
 Kinai, western Honshū, Shikoku, Kyūshū and northern Japan. Across all batches,
@@ -379,8 +378,16 @@ year of each castle's best-known siege. Their clan links reflect contemporary
 control; unmodeled houses are named in prose and use direct view placement.
 Later transfers are not projected backward into the early-summer 1575 setting
 or the Sekigahara crisis. Short-lived sites without a defensible contemporary
-association retain base histories only. This completion changes seeds only:
-the live database and both offline snapshots remain unchanged.
+association retain base histories only.
+
+The completed castle import was published non-destructively on 2026-12-31:
+121 new sites, 159 instances, 132 clan links and 27 direct view links. This
+brought the live totals to 345 nodes and 383 node instances. All pre-existing
+rows, IDs, timestamps and relationships were preserved. Seed verification
+passed, and both offline snapshots were refreshed from one consistent live
+export covering all 12 public tables and 14 route responses. The server and
+client snapshots agree, and all 11 live data endpoints match the exported
+responses. Refresh both snapshots after subsequent seed imports.
 
 For the Hosokawa and Ōuchi sites in `data5.txt`, existing sites are reused and
 modern town-center coordinates are approximate. Later or insufficiently

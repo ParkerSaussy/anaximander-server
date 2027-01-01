@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-31T23:53:24.265Z",
+  "exportedAt": "2027-01-01T01:32:11.810Z",
   "tables": {
     "Context": [
       {
@@ -184,15 +184,15 @@
         "slug": "north-ise-houses",
         "name": "North Ise Houses",
         "description_long": "Northern Ise contained numerous small warrior lordships rather than a single stable territorial state. The Kanbe and Seki were among families whose castles and kinship networks controlled districts along the approaches to Ise Bay and the roads toward Ōmi. Contemporary and later accounts grouped many such families among the province's numerous local houses, but their interests and allegiances were not identical.\n\nTheir relationships involved both cooperation and local warfare. The Kitabatake of southern Ise and the Rokkaku across the mountains also sought influence among them, while the Nagano held a substantial position in central Ise. In the late 1560s Oda Nobunaga imposed a wider settlement, using military pressure and the placement of relatives in leading houses to draw the region under his authority.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
         "detail_url": "https://en.wikipedia.org/wiki/Ise_Province",
         "geojson": null,
         "createdAt": "2026-12-31T07:09:09.009Z",
-        "updatedAt": "2026-12-31T19:48:44.343Z",
+        "updatedAt": "2027-01-01T01:32:05.631Z",
         "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704",
         "color": "#e5ac5b",
-        "label_icon_url": null,
-        "image_caption": null
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
+        "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses."
       },
       {
         "id": "a257097b-9b43-4b0c-9a30-15b51edc8974",
@@ -1114,15 +1114,15 @@
         "slug": "minor-daimyo",
         "name": "Minor Daimyō",
         "description_long": "Alongside the great houses, much of Japan was held by daimyo with small domains. Some descended from old provincial families that had survived by submitting to stronger neighbors, while many others were recent creations: retainers rewarded by Nobunaga, Hideyoshi or Ieyasu with a castle and its surrounding villages.\n\nIndividually few could decide a war, but together they commanded many thousands of men and held roads, passes, ports and fortresses. Their choices in 1600 and their service afterwards determined whether they were enlarged, moved or dispossessed, and the Tokugawa used such transfers to shape the political order of the Edo period.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
         "detail_url": "https://en.wikipedia.org/wiki/Daimyo",
         "geojson": null,
         "createdAt": "2026-12-31T06:10:03.346Z",
-        "updatedAt": "2026-12-31T06:10:03.346Z",
+        "updatedAt": "2027-01-01T01:32:05.602Z",
         "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704",
         "color": "#b8c7e0",
-        "label_icon_url": null,
-        "image_caption": null
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
+        "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō."
       },
       {
         "id": "bbad70eb-a253-4a46-8e36-fb83a3c0bd01",
@@ -1264,15 +1264,15 @@
         "slug": "south-hitachi-houses",
         "name": "South Hitachi Houses",
         "description_long": "Southern Hitachi contained a number of competing warrior houses around the lowlands, lakes and routes near Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō were distinct local lineages; the Hitachi Oda were not the Oda family of Owari. Their castles and connections with neighboring families gave each a separate base within a politically divided province.\n\nTheir rivalries unfolded alongside intervention by the Satake to the north and the Koga kubō and later Hōjō to the south. These larger powers sought allies among local lords as well as territory. The balance changed as the Satake expanded. By the time of Hideyoshi's settlement around 1590, much of the province had been brought under their authority.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
         "detail_url": "https://en.wikipedia.org/wiki/Hitachi_Province",
         "geojson": null,
         "createdAt": "2026-12-31T07:09:09.311Z",
-        "updatedAt": "2026-12-31T19:48:44.633Z",
+        "updatedAt": "2027-01-01T01:32:05.660Z",
         "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704",
         "color": "#6fcc94",
-        "label_icon_url": null,
-        "image_caption": null
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
+        "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses."
       },
       {
         "id": "f29b31c7-a92f-4ae0-ae22-96c6245d8853",
@@ -60562,7 +60562,7 @@
         "slug": "north-ise-houses-1487",
         "name": "North Ise Houses",
         "description_long": "Northern Ise contained numerous local warrior houses, including the Kanbe and Seki, rather than a single unchallenged territorial lord. Their castles stood among routes linking the Ise plain with Ōmi and the capital region.\n\nThe Kitabatake held a stronger position in southern Ise, but northern families preserved distinct interests and alliances. Their collective description as many houses did not mean that they acted as one organization or always chose the same patrons.\n\nDuring the Ōnin years, Kitabatake Masasato pressed his family's claims northward against Isshiki interests. The resulting balance left individual castles and local alliances important along the approaches from the Ise plain into the mountains.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -61321,13 +61321,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:11.792Z",
-        "updatedAt": "2026-12-31T19:48:46.929Z",
+        "updatedAt": "2027-01-01T01:32:05.799Z",
         "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
         "view_id": "b86054f9-99f8-411f-a62f-2690a39b84e6",
         "color": "#e5ac5b",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses."
       },
       {
         "id": "f30c28c3-1933-456e-acc4-e4767a3a9f0b",
@@ -73654,7 +73654,7 @@
         "slug": "south-hitachi-houses-1487",
         "name": "South Hitachi Houses",
         "description_long": "Southern Hitachi was divided among established houses including the Oda of Hitachi, Daijō, Edo and others. Their districts lay around Mount Tsukuba, the lakes and the routes connecting the interior with the coast.\n\nThe Satake held a separate base in northern Hitachi, but the southern families retained their own interests. They did not form a single united house, and the Oda of Hitachi were distinct from the Oda deputy lines in Owari.\n\nWaterways connected these communities with Shimōsa and other parts of the eastern Kantō. The 1482 settlement between Koga and the shogunate ended one regional conflict, but the houses around Tsukuba still faced local rivalries.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -74057,13 +74057,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:12.699Z",
-        "updatedAt": "2026-12-31T19:48:47.777Z",
+        "updatedAt": "2027-01-01T01:32:05.828Z",
         "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
         "view_id": "b86054f9-99f8-411f-a62f-2690a39b84e6",
         "color": "#6fcc94",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses."
       },
       {
         "id": "ab42295a-c3ef-4f95-b482-3992281e77f8",
@@ -124890,7 +124890,7 @@
         "slug": "north-ise-houses-1493",
         "name": "North Ise Houses",
         "description_long": "The Kanbe, Seki and other warrior families held separate positions in northern Ise. Their strongholds stood near routes between the Ise plain, Ōmi and the capital region.\n\nThe Kitabatake were prominent farther south, but no single northern house represented all of its neighbors. The Meiō coup changed the government in Kyōto; its consequences for individual Ise families depended on their different patrons and local interests.\n\nKitabatake Masasato had earlier pressed northward against Isshiki interests during the Ōnin years. Even after that expansion, the many local households retained separate castles and reasons to seek their own alliances across the northern plain.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -125648,13 +125648,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:14.418Z",
-        "updatedAt": "2026-12-31T19:48:49.303Z",
+        "updatedAt": "2027-01-01T01:32:05.858Z",
         "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
         "view_id": "45042f9e-5c33-47a7-9fa5-e0fb84635290",
         "color": "#e5ac5b",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses."
       },
       {
         "id": "ebe9e2e9-715d-479f-9d23-1b0f1d9d319a",
@@ -158077,7 +158077,7 @@
         "slug": "south-hitachi-houses-1493",
         "name": "South Hitachi Houses",
         "description_long": "Southern Hitachi remained divided among families including the Oda of Hitachi, Daijō and Edo. Their castles and districts lay around Mount Tsukuba and the interconnected lakes and rivers of the province.\n\nThe Satake of northern Hitachi were engaged in a family conflict with the Yamairi. That struggle formed part of the regional setting, but the southern houses retained separate rivalries and did not constitute a single Satake branch.\n\nWater routes connected the southern districts with Shimōsa and other Kantō communities. The Oda of Hitachi were a different family from the Oda deputies in Owari, whose position belonged to another provincial contest.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -158479,13 +158479,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:15.191Z",
-        "updatedAt": "2026-12-31T19:48:49.981Z",
+        "updatedAt": "2027-01-01T01:32:05.887Z",
         "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
         "view_id": "45042f9e-5c33-47a7-9fa5-e0fb84635290",
         "color": "#6fcc94",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses."
       },
       {
         "id": "b7447795-40a5-42db-833f-39678604fddd",
@@ -209898,7 +209898,7 @@
         "slug": "minor-daimyo-east-1600",
         "name": "Minor Daimyō (Eastern)",
         "description_long": "Across the eastern and central provinces, many holders of small domains followed Ieyasu north against the Uesugi and then back west. Mori Tadamasa in Shinano and Kyōgoku Takatomo were among those aligned with his cause.\n\nTheir contingents were modest individually but helped fill out the Eastern army, guard roads and hold down hostile neighbors. Service in this campaign was the basis on which their futures would be judged.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -212113,20 +212113,20 @@
           ]
         },
         "createdAt": "2026-12-31T06:10:08.020Z",
-        "updatedAt": "2026-12-31T06:33:33.868Z",
+        "updatedAt": "2027-01-01T01:32:05.687Z",
         "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
         "view_id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
         "color": "#b8c7e0",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō."
       },
       {
         "id": "7d5b5f9e-8284-4ae8-861a-ffb1d80b0637",
         "slug": "minor-daimyo-west-1600",
         "name": "Minor Daimyō (Western)",
         "description_long": "Numerous smaller lords answered the Western summons, some from conviction and some because their lands lay within reach of its armies. The best known was Ōtani Yoshitsugu of Tsuruga, a close friend of Mitsunari.\n\nYoshitsugu fought at Sekigahara despite severe illness and died there after Kobayakawa turned on him. Other minor Western lords in Echizen, Tanba and Hōki faced loss of their domains.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
         "detail_url": "https://en.wikipedia.org/wiki/Ōtani_Yoshitsugu",
         "geojson": {
           "type": "FeatureCollection",
@@ -214447,20 +214447,20 @@
           ]
         },
         "createdAt": "2026-12-31T06:10:08.050Z",
-        "updatedAt": "2026-12-31T06:33:33.897Z",
+        "updatedAt": "2027-01-01T01:32:05.716Z",
         "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
         "view_id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
         "color": "#b8c7e0",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō."
       },
       {
         "id": "53bcd980-6c33-4eef-a5dd-b027abd87746",
         "slug": "minor-daimyo-mixed-1600",
         "name": "Minor Daimyō (Divided)",
         "description_long": "In Ise, Harima, Tajima, Inaba, Awaji, Kii, Bungo, Hyūga and western Hizen, small neighboring domains often stood on opposite sides. The campaign there was made up of local sieges and hasty changes of allegiance.\n\nSome lords fought at Sekigahara while their castles were attacked at home, and others waited for the outcome before declaring themselves. The result brought a sweeping reassignment of these lands.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -221137,13 +221137,13 @@
           ]
         },
         "createdAt": "2026-12-31T06:10:08.082Z",
-        "updatedAt": "2026-12-31T06:33:33.927Z",
+        "updatedAt": "2027-01-01T01:32:05.744Z",
         "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
         "view_id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
         "color": "#b8c7e0",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō."
       },
       {
         "id": "dad5d6b9-ed0b-4b9d-9507-b79fabd591e3",
@@ -236996,7 +236996,7 @@
         "slug": "minor-daimyo-tokugawa-1614",
         "name": "Minor Daimyō (Tokugawa)",
         "description_long": "The small domains of Shinano, Yamato, Tanba, Tajima, Hōki, Bungo, Hyūga, western Hizen, northern Echigo and southern Ise all answered to the shogunate in 1614.\n\nHereditary vassals of the Tokugawa and outside lords alike supplied troops in proportion to their income and guarded routes and castles. Their participation left the Toyotomi without territorial allies.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -244635,13 +244635,13 @@
           ]
         },
         "createdAt": "2026-12-31T06:10:09.378Z",
-        "updatedAt": "2026-12-31T06:33:35.216Z",
+        "updatedAt": "2027-01-01T01:32:05.771Z",
         "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
         "view_id": "56e10b9e-7816-472d-903f-dbdc219a0da2",
         "color": "#b8c7e0",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō."
       },
       {
         "id": "6a6a3743-52b6-4d21-b1e7-bde092ea7635",
@@ -316411,7 +316411,7 @@
         "slug": "north-ise-houses-1543",
         "name": "North Ise Houses",
         "description_long": "Northern Ise in 1543 contained a patchwork of small warrior domains. The Kanbe and Seki held positions along routes between Ise Bay and the interior, while neighboring families maintained their own castles and followers. Their districts lay near roads connecting the bay to Ōmi and the capital region.\n\nThe Kitabatake of southern Ise and the Rokkaku of Ōmi were relevant outside powers, while the Kudō Nagano held a separate position in central Ise. Kitabatake Harutomo's main base lay at Taige in the south; Rokkaku Sadayori governed from Kannonji beyond the mountains. Local alliances and rivalries had to be negotiated among families whose strongholds were close together.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -317177,13 +317177,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:17.045Z",
-        "updatedAt": "2026-12-31T19:48:51.515Z",
+        "updatedAt": "2027-01-01T01:32:05.915Z",
         "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
         "view_id": "177251f7-ce30-4a01-a4c4-00abd882f32c",
         "color": "#e5ac5b",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses."
       },
       {
         "id": "81531f87-8591-4e1d-8658-aa0fe8c0f5bc",
@@ -333249,7 +333249,7 @@
         "slug": "south-hitachi-houses-1543",
         "name": "South Hitachi Houses",
         "description_long": "Southern Hitachi contained several warrior houses around the lake country and the approaches to Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō held distinct local positions; the Hitachi Oda were unrelated to the ruling Oda branches of Owari. Their lands lay south of the Satake base at Ōta.\n\nThe Satake of northern Hitachi and powers linked to the Koga kubō and the Later Hōjō influenced the region's politics. Ashikaga Haruuji's Koga office carried prestige, even though its holder had limited military resources of his own. Local rivalries nevertheless had their own histories, and no single southern house controlled the entire district.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -333651,13 +333651,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:17.974Z",
-        "updatedAt": "2026-12-31T19:48:52.345Z",
+        "updatedAt": "2027-01-01T01:32:05.943Z",
         "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
         "view_id": "177251f7-ce30-4a01-a4c4-00abd882f32c",
         "color": "#6fcc94",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses."
       },
       {
         "id": "f658ee70-86db-4b88-ab43-6dbe09fe3a5a",
@@ -385408,7 +385408,7 @@
         "slug": "north-ise-houses-1560",
         "name": "North Ise Houses",
         "description_long": "Northern Ise remained divided among numerous local warrior houses in 1560. Families associated with the Kanbe, Seki and other districts held castles, estates and routes through separate valleys. Their collective description as many houses did not indicate a unified government or a single commander speaking for all of them.\n\nRokkaku influence from neighboring Ōmi affected some of these groups, while the Kitabatake were stronger farther south. Local disputes over roads, agricultural lands and succession could cut across broader alignments. The area's importance arose from its position between central Ise, the approaches to Ōmi and the routes toward Owari. Maintaining an independent castle required negotiation with both neighboring families and larger powers whose ambitions could change the regional balance.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -386158,13 +386158,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:19.658Z",
-        "updatedAt": "2026-12-31T19:48:53.705Z",
+        "updatedAt": "2027-01-01T01:32:05.971Z",
         "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
         "view_id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
         "color": "#e5ac5b",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses."
       },
       {
         "id": "72ca593b-0271-47ee-9170-18b3e02e9c19",
@@ -532356,7 +532356,7 @@
         "slug": "south-hitachi-houses-1560",
         "name": "South Hitachi Houses",
         "description_long": "Southern Hitachi contained several independent warrior houses in 1560, including the Oda of Hitachi and families associated with the Daijō, Edo and Tsuchiura districts. Their castles and estates formed separate centers of authority. Shared opposition to an expanding neighbor did not necessarily produce a permanent common command.\n\nSatake pressure from the north encouraged some leaders to seek Hōjō support. Oda Ujiharu was an important participant in that regional struggle, which should not be confused with the unrelated Oda house of Owari. Local rivalries and competing patronage limited collective action among the southern families. Their importance lay in maintaining contested corridors and productive districts between larger coalitions, where decisions by individual castle holders could alter the balance across Hitachi.",
-        "image_url": null,
+        "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
         "detail_url": null,
         "geojson": {
           "type": "FeatureCollection",
@@ -532758,13 +532758,13 @@
           ]
         },
         "createdAt": "2026-12-31T07:09:20.454Z",
-        "updatedAt": "2026-12-31T19:48:54.376Z",
+        "updatedAt": "2027-01-01T01:32:06.002Z",
         "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
         "view_id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
         "color": "#6fcc94",
-        "label_icon_url": null,
+        "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
         "parent_layer_instance_id": null,
-        "image_caption": null
+        "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses."
       },
       {
         "id": "ddb803cc-2343-4bee-b120-59db5669a0e6",
@@ -610456,12 +610456,12 @@
     "/health": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-31T23:53:24.265Z"
+      "snapshot_exported_at": "2027-01-01T01:32:11.810Z"
     },
     "/api/test": {
       "status": "ok",
       "data_source": "snapshot",
-      "snapshot_exported_at": "2026-12-31T23:53:24.265Z",
+      "snapshot_exported_at": "2027-01-01T01:32:11.810Z",
       "message": "Hello from Anaximander server"
     },
     "/api/contexts": {
@@ -755855,9 +755855,9 @@
           "name": "North Ise Houses",
           "color": "#e5ac5b",
           "description_long": "Northern Ise remained divided among numerous local warrior houses in 1560. Families associated with the Kanbe, Seki and other districts held castles, estates and routes through separate valleys. Their collective description as many houses did not indicate a unified government or a single commander speaking for all of them.\n\nRokkaku influence from neighboring Ōmi affected some of these groups, while the Kitabatake were stronger farther south. Local disputes over roads, agricultural lands and succession could cut across broader alignments. The area's importance arose from its position between central Ise, the approaches to Ōmi and the routes toward Owari. Maintaining an independent castle required negotiation with both neighboring families and larger powers whose ambitions could change the regional balance.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+          "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -756608,7 +756608,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:19.658Z",
-          "updatedAt": "2026-12-31T19:48:53.705Z",
+          "updatedAt": "2027-01-01T01:32:05.971Z",
           "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
           "view_id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
           "layer": {
@@ -756617,13 +756617,13 @@
             "name": "North Ise Houses",
             "color": "#e5ac5b",
             "description_long": "Northern Ise contained numerous small warrior lordships rather than a single stable territorial state. The Kanbe and Seki were among families whose castles and kinship networks controlled districts along the approaches to Ise Bay and the roads toward Ōmi. Contemporary and later accounts grouped many such families among the province's numerous local houses, but their interests and allegiances were not identical.\n\nTheir relationships involved both cooperation and local warfare. The Kitabatake of southern Ise and the Rokkaku across the mountains also sought influence among them, while the Nagano held a substantial position in central Ise. In the late 1560s Oda Nobunaga imposed a wider settlement, using military pressure and the placement of relatives in leading houses to draw the region under his authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+            "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Ise_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.009Z",
-            "updatedAt": "2026-12-31T19:48:44.343Z",
+            "updatedAt": "2027-01-01T01:32:05.631Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": [
@@ -778761,9 +778761,9 @@
           "name": "South Hitachi Houses",
           "color": "#6fcc94",
           "description_long": "Southern Hitachi contained several independent warrior houses in 1560, including the Oda of Hitachi and families associated with the Daijō, Edo and Tsuchiura districts. Their castles and estates formed separate centers of authority. Shared opposition to an expanding neighbor did not necessarily produce a permanent common command.\n\nSatake pressure from the north encouraged some leaders to seek Hōjō support. Oda Ujiharu was an important participant in that regional struggle, which should not be confused with the unrelated Oda house of Owari. Local rivalries and competing patronage limited collective action among the southern families. Their importance lay in maintaining contested corridors and productive districts between larger coalitions, where decisions by individual castle holders could alter the balance across Hitachi.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+          "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -779166,7 +779166,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:20.454Z",
-          "updatedAt": "2026-12-31T19:48:54.376Z",
+          "updatedAt": "2027-01-01T01:32:06.002Z",
           "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
           "view_id": "32c4c5a5-9d7b-46af-a34f-e39048f7a124",
           "layer": {
@@ -779175,13 +779175,13 @@
             "name": "South Hitachi Houses",
             "color": "#6fcc94",
             "description_long": "Southern Hitachi contained a number of competing warrior houses around the lowlands, lakes and routes near Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō were distinct local lineages; the Hitachi Oda were not the Oda family of Owari. Their castles and connections with neighboring families gave each a separate base within a politically divided province.\n\nTheir rivalries unfolded alongside intervention by the Satake to the north and the Koga kubō and later Hōjō to the south. These larger powers sought allies among local lords as well as territory. The balance changed as the Satake expanded. By the time of Hideyoshi's settlement around 1590, much of the province had been brought under their authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+            "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Hitachi_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.311Z",
-            "updatedAt": "2026-12-31T19:48:44.633Z",
+            "updatedAt": "2027-01-01T01:32:05.660Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -891329,9 +891329,9 @@
           "name": "Minor Daimyō (Tokugawa)",
           "color": "#b8c7e0",
           "description_long": "The small domains of Shinano, Yamato, Tanba, Tajima, Hōki, Bungo, Hyūga, western Hizen, northern Echigo and southern Ise all answered to the shogunate in 1614.\n\nHereditary vassals of the Tokugawa and outside lords alike supplied troops in proportion to their income and guarded routes and castles. Their participation left the Toyotomi without territorial allies.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+          "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -898971,7 +898971,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T06:10:09.378Z",
-          "updatedAt": "2026-12-31T06:33:35.216Z",
+          "updatedAt": "2027-01-01T01:32:05.771Z",
           "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
           "view_id": "56e10b9e-7816-472d-903f-dbdc219a0da2",
           "layer": {
@@ -898980,13 +898980,13 @@
             "name": "Minor Daimyō",
             "color": "#b8c7e0",
             "description_long": "Alongside the great houses, much of Japan was held by daimyo with small domains. Some descended from old provincial families that had survived by submitting to stronger neighbors, while many others were recent creations: retainers rewarded by Nobunaga, Hideyoshi or Ieyasu with a castle and its surrounding villages.\n\nIndividually few could decide a war, but together they commanded many thousands of men and held roads, passes, ports and fortresses. Their choices in 1600 and their service afterwards determined whether they were enlarged, moved or dispossessed, and the Tokugawa used such transfers to shape the political order of the Edo period.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+            "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Daimyo",
             "geojson": null,
             "createdAt": "2026-12-31T06:10:03.346Z",
-            "updatedAt": "2026-12-31T06:10:03.346Z",
+            "updatedAt": "2027-01-01T01:32:05.602Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": [
@@ -978030,9 +978030,9 @@
           "name": "North Ise Houses",
           "color": "#e5ac5b",
           "description_long": "Northern Ise contained numerous local warrior houses, including the Kanbe and Seki, rather than a single unchallenged territorial lord. Their castles stood among routes linking the Ise plain with Ōmi and the capital region.\n\nThe Kitabatake held a stronger position in southern Ise, but northern families preserved distinct interests and alliances. Their collective description as many houses did not mean that they acted as one organization or always chose the same patrons.\n\nDuring the Ōnin years, Kitabatake Masasato pressed his family's claims northward against Isshiki interests. The resulting balance left individual castles and local alliances important along the approaches from the Ise plain into the mountains.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+          "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -978792,7 +978792,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:11.792Z",
-          "updatedAt": "2026-12-31T19:48:46.929Z",
+          "updatedAt": "2027-01-01T01:32:05.799Z",
           "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
           "view_id": "b86054f9-99f8-411f-a62f-2690a39b84e6",
           "layer": {
@@ -978801,13 +978801,13 @@
             "name": "North Ise Houses",
             "color": "#e5ac5b",
             "description_long": "Northern Ise contained numerous small warrior lordships rather than a single stable territorial state. The Kanbe and Seki were among families whose castles and kinship networks controlled districts along the approaches to Ise Bay and the roads toward Ōmi. Contemporary and later accounts grouped many such families among the province's numerous local houses, but their interests and allegiances were not identical.\n\nTheir relationships involved both cooperation and local warfare. The Kitabatake of southern Ise and the Rokkaku across the mountains also sought influence among them, while the Nagano held a substantial position in central Ise. In the late 1560s Oda Nobunaga imposed a wider settlement, using military pressure and the placement of relatives in leading houses to draw the region under his authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+            "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Ise_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.009Z",
-            "updatedAt": "2026-12-31T19:48:44.343Z",
+            "updatedAt": "2027-01-01T01:32:05.631Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -994909,9 +994909,9 @@
           "name": "South Hitachi Houses",
           "color": "#6fcc94",
           "description_long": "Southern Hitachi was divided among established houses including the Oda of Hitachi, Daijō, Edo and others. Their districts lay around Mount Tsukuba, the lakes and the routes connecting the interior with the coast.\n\nThe Satake held a separate base in northern Hitachi, but the southern families retained their own interests. They did not form a single united house, and the Oda of Hitachi were distinct from the Oda deputy lines in Owari.\n\nWaterways connected these communities with Shimōsa and other parts of the eastern Kantō. The 1482 settlement between Koga and the shogunate ended one regional conflict, but the houses around Tsukuba still faced local rivalries.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+          "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -995315,7 +995315,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:12.699Z",
-          "updatedAt": "2026-12-31T19:48:47.777Z",
+          "updatedAt": "2027-01-01T01:32:05.828Z",
           "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
           "view_id": "b86054f9-99f8-411f-a62f-2690a39b84e6",
           "layer": {
@@ -995324,13 +995324,13 @@
             "name": "South Hitachi Houses",
             "color": "#6fcc94",
             "description_long": "Southern Hitachi contained a number of competing warrior houses around the lowlands, lakes and routes near Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō were distinct local lineages; the Hitachi Oda were not the Oda family of Owari. Their castles and connections with neighboring families gave each a separate base within a politically divided province.\n\nTheir rivalries unfolded alongside intervention by the Satake to the north and the Koga kubō and later Hōjō to the south. These larger powers sought allies among local lords as well as territory. The balance changed as the Satake expanded. By the time of Hideyoshi's settlement around 1590, much of the province had been brought under their authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+            "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Hitachi_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.311Z",
-            "updatedAt": "2026-12-31T19:48:44.633Z",
+            "updatedAt": "2027-01-01T01:32:05.660Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -1020827,9 +1020827,9 @@
           "name": "South Hitachi Houses",
           "color": "#6fcc94",
           "description_long": "Southern Hitachi remained divided among families including the Oda of Hitachi, Daijō and Edo. Their castles and districts lay around Mount Tsukuba and the interconnected lakes and rivers of the province.\n\nThe Satake of northern Hitachi were engaged in a family conflict with the Yamairi. That struggle formed part of the regional setting, but the southern houses retained separate rivalries and did not constitute a single Satake branch.\n\nWater routes connected the southern districts with Shimōsa and other Kantō communities. The Oda of Hitachi were a different family from the Oda deputies in Owari, whose position belonged to another provincial contest.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+          "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -1021232,7 +1021232,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:15.191Z",
-          "updatedAt": "2026-12-31T19:48:49.981Z",
+          "updatedAt": "2027-01-01T01:32:05.887Z",
           "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
           "view_id": "45042f9e-5c33-47a7-9fa5-e0fb84635290",
           "layer": {
@@ -1021241,13 +1021241,13 @@
             "name": "South Hitachi Houses",
             "color": "#6fcc94",
             "description_long": "Southern Hitachi contained a number of competing warrior houses around the lowlands, lakes and routes near Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō were distinct local lineages; the Hitachi Oda were not the Oda family of Owari. Their castles and connections with neighboring families gave each a separate base within a politically divided province.\n\nTheir rivalries unfolded alongside intervention by the Satake to the north and the Koga kubō and later Hōjō to the south. These larger powers sought allies among local lords as well as territory. The balance changed as the Satake expanded. By the time of Hideyoshi's settlement around 1590, much of the province had been brought under their authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+            "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Hitachi_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.311Z",
-            "updatedAt": "2026-12-31T19:48:44.633Z",
+            "updatedAt": "2027-01-01T01:32:05.660Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -1085863,9 +1085863,9 @@
           "name": "North Ise Houses",
           "color": "#e5ac5b",
           "description_long": "The Kanbe, Seki and other warrior families held separate positions in northern Ise. Their strongholds stood near routes between the Ise plain, Ōmi and the capital region.\n\nThe Kitabatake were prominent farther south, but no single northern house represented all of its neighbors. The Meiō coup changed the government in Kyōto; its consequences for individual Ise families depended on their different patrons and local interests.\n\nKitabatake Masasato had earlier pressed northward against Isshiki interests during the Ōnin years. Even after that expansion, the many local households retained separate castles and reasons to seek their own alliances across the northern plain.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+          "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -1086624,7 +1086624,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:14.418Z",
-          "updatedAt": "2026-12-31T19:48:49.303Z",
+          "updatedAt": "2027-01-01T01:32:05.858Z",
           "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
           "view_id": "45042f9e-5c33-47a7-9fa5-e0fb84635290",
           "layer": {
@@ -1086633,13 +1086633,13 @@
             "name": "North Ise Houses",
             "color": "#e5ac5b",
             "description_long": "Northern Ise contained numerous small warrior lordships rather than a single stable territorial state. The Kanbe and Seki were among families whose castles and kinship networks controlled districts along the approaches to Ise Bay and the roads toward Ōmi. Contemporary and later accounts grouped many such families among the province's numerous local houses, but their interests and allegiances were not identical.\n\nTheir relationships involved both cooperation and local warfare. The Kitabatake of southern Ise and the Rokkaku across the mountains also sought influence among them, while the Nagano held a substantial position in central Ise. In the late 1560s Oda Nobunaga imposed a wider settlement, using military pressure and the placement of relatives in leading houses to draw the region under his authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+            "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Ise_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.009Z",
-            "updatedAt": "2026-12-31T19:48:44.343Z",
+            "updatedAt": "2027-01-01T01:32:05.631Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -1110541,9 +1110541,9 @@
           "name": "North Ise Houses",
           "color": "#e5ac5b",
           "description_long": "Northern Ise in 1543 contained a patchwork of small warrior domains. The Kanbe and Seki held positions along routes between Ise Bay and the interior, while neighboring families maintained their own castles and followers. Their districts lay near roads connecting the bay to Ōmi and the capital region.\n\nThe Kitabatake of southern Ise and the Rokkaku of Ōmi were relevant outside powers, while the Kudō Nagano held a separate position in central Ise. Kitabatake Harutomo's main base lay at Taige in the south; Rokkaku Sadayori governed from Kannonji beyond the mountains. Local alliances and rivalries had to be negotiated among families whose strongholds were close together.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+          "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -1111310,7 +1111310,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:17.045Z",
-          "updatedAt": "2026-12-31T19:48:51.515Z",
+          "updatedAt": "2027-01-01T01:32:05.915Z",
           "layer_id": "6c2d4501-d68f-461e-88ac-071014d308b0",
           "view_id": "177251f7-ce30-4a01-a4c4-00abd882f32c",
           "layer": {
@@ -1111319,13 +1111319,13 @@
             "name": "North Ise Houses",
             "color": "#e5ac5b",
             "description_long": "Northern Ise contained numerous small warrior lordships rather than a single stable territorial state. The Kanbe and Seki were among families whose castles and kinship networks controlled districts along the approaches to Ise Bay and the roads toward Ōmi. Contemporary and later accounts grouped many such families among the province's numerous local houses, but their interests and allegiances were not identical.\n\nTheir relationships involved both cooperation and local warfare. The Kitabatake of southern Ise and the Rokkaku across the mountains also sought influence among them, while the Nagano held a substantial position in central Ise. In the late 1560s Oda Nobunaga imposed a wider settlement, using military pressure and the placement of relatives in leading houses to draw the region under his authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/north-ise-houses.svg",
+            "image_caption": "A bamboo-leaf gentian crest, used here to represent the North Ise houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/north-ise-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Ise_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.009Z",
-            "updatedAt": "2026-12-31T19:48:44.343Z",
+            "updatedAt": "2027-01-01T01:32:05.631Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -1126361,9 +1126361,9 @@
           "name": "South Hitachi Houses",
           "color": "#6fcc94",
           "description_long": "Southern Hitachi contained several warrior houses around the lake country and the approaches to Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō held distinct local positions; the Hitachi Oda were unrelated to the ruling Oda branches of Owari. Their lands lay south of the Satake base at Ōta.\n\nThe Satake of northern Hitachi and powers linked to the Koga kubō and the Later Hōjō influenced the region's politics. Ashikaga Haruuji's Koga office carried prestige, even though its holder had limited military resources of his own. Local rivalries nevertheless had their own histories, and no single southern house controlled the entire district.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+          "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -1126766,7 +1126766,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T07:09:17.974Z",
-          "updatedAt": "2026-12-31T19:48:52.345Z",
+          "updatedAt": "2027-01-01T01:32:05.943Z",
           "layer_id": "9b4435ee-cf4b-4ce9-a0a9-7bcc0c13db42",
           "view_id": "177251f7-ce30-4a01-a4c4-00abd882f32c",
           "layer": {
@@ -1126775,13 +1126775,13 @@
             "name": "South Hitachi Houses",
             "color": "#6fcc94",
             "description_long": "Southern Hitachi contained a number of competing warrior houses around the lowlands, lakes and routes near Mount Tsukuba. The Oda of Hitachi, the Edo and the Daijō were distinct local lineages; the Hitachi Oda were not the Oda family of Owari. Their castles and connections with neighboring families gave each a separate base within a politically divided province.\n\nTheir rivalries unfolded alongside intervention by the Satake to the north and the Koga kubō and later Hōjō to the south. These larger powers sought allies among local lords as well as territory. The balance changed as the Satake expanded. By the time of Hideyoshi's settlement around 1590, much of the province had been brought under their authority.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/south-hitachi-houses.svg",
+            "image_caption": "A pair of facing butterflies, used here to represent the South Hitachi houses.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/south-hitachi-houses.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Hitachi_Province",
             "geojson": null,
             "createdAt": "2026-12-31T07:09:09.311Z",
-            "updatedAt": "2026-12-31T19:48:44.633Z",
+            "updatedAt": "2027-01-01T01:32:05.660Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -1172076,9 +1172076,9 @@
           "name": "Minor Daimyō (Eastern)",
           "color": "#b8c7e0",
           "description_long": "Across the eastern and central provinces, many holders of small domains followed Ieyasu north against the Uesugi and then back west. Mori Tadamasa in Shinano and Kyōgoku Takatomo were among those aligned with his cause.\n\nTheir contingents were modest individually but helped fill out the Eastern army, guard roads and hold down hostile neighbors. Service in this campaign was the basis on which their futures would be judged.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+          "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -1174294,7 +1174294,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T06:10:08.020Z",
-          "updatedAt": "2026-12-31T06:33:33.868Z",
+          "updatedAt": "2027-01-01T01:32:05.687Z",
           "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
           "view_id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
           "layer": {
@@ -1174303,13 +1174303,13 @@
             "name": "Minor Daimyō",
             "color": "#b8c7e0",
             "description_long": "Alongside the great houses, much of Japan was held by daimyo with small domains. Some descended from old provincial families that had survived by submitting to stronger neighbors, while many others were recent creations: retainers rewarded by Nobunaga, Hideyoshi or Ieyasu with a castle and its surrounding villages.\n\nIndividually few could decide a war, but together they commanded many thousands of men and held roads, passes, ports and fortresses. Their choices in 1600 and their service afterwards determined whether they were enlarged, moved or dispossessed, and the Tokugawa used such transfers to shape the political order of the Edo period.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+            "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Daimyo",
             "geojson": null,
             "createdAt": "2026-12-31T06:10:03.346Z",
-            "updatedAt": "2026-12-31T06:10:03.346Z",
+            "updatedAt": "2027-01-01T01:32:05.602Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": [
@@ -1196402,9 +1196402,9 @@
           "name": "Minor Daimyō (Western)",
           "color": "#b8c7e0",
           "description_long": "Numerous smaller lords answered the Western summons, some from conviction and some because their lands lay within reach of its armies. The best known was Ōtani Yoshitsugu of Tsuruga, a close friend of Mitsunari.\n\nYoshitsugu fought at Sekigahara despite severe illness and died there after Kobayakawa turned on him. Other minor Western lords in Echizen, Tanba and Hōki faced loss of their domains.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+          "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
           "detail_url": "https://en.wikipedia.org/wiki/Ōtani_Yoshitsugu",
           "geojson": {
             "type": "FeatureCollection",
@@ -1198726,7 +1198726,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T06:10:08.050Z",
-          "updatedAt": "2026-12-31T06:33:33.897Z",
+          "updatedAt": "2027-01-01T01:32:05.716Z",
           "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
           "view_id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
           "layer": {
@@ -1198735,13 +1198735,13 @@
             "name": "Minor Daimyō",
             "color": "#b8c7e0",
             "description_long": "Alongside the great houses, much of Japan was held by daimyo with small domains. Some descended from old provincial families that had survived by submitting to stronger neighbors, while many others were recent creations: retainers rewarded by Nobunaga, Hideyoshi or Ieyasu with a castle and its surrounding villages.\n\nIndividually few could decide a war, but together they commanded many thousands of men and held roads, passes, ports and fortresses. Their choices in 1600 and their service afterwards determined whether they were enlarged, moved or dispossessed, and the Tokugawa used such transfers to shape the political order of the Edo period.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+            "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Daimyo",
             "geojson": null,
             "createdAt": "2026-12-31T06:10:03.346Z",
-            "updatedAt": "2026-12-31T06:10:03.346Z",
+            "updatedAt": "2027-01-01T01:32:05.602Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []
@@ -1217436,9 +1217436,9 @@
           "name": "Minor Daimyō (Divided)",
           "color": "#b8c7e0",
           "description_long": "In Ise, Harima, Tajima, Inaba, Awaji, Kii, Bungo, Hyūga and western Hizen, small neighboring domains often stood on opposite sides. The campaign there was made up of local sieges and hasty changes of allegiance.\n\nSome lords fought at Sekigahara while their castles were attacked at home, and others waited for the outcome before declaring themselves. The result brought a sweeping reassignment of these lands.",
-          "image_url": null,
-          "image_caption": null,
-          "label_icon_url": null,
+          "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+          "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+          "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
           "detail_url": null,
           "geojson": {
             "type": "FeatureCollection",
@@ -1224116,7 +1224116,7 @@
           },
           "parent_layer_instance_id": null,
           "createdAt": "2026-12-31T06:10:08.082Z",
-          "updatedAt": "2026-12-31T06:33:33.927Z",
+          "updatedAt": "2027-01-01T01:32:05.744Z",
           "layer_id": "ab2f459a-93c5-4b65-ab65-55450f7706ec",
           "view_id": "6cea2fd2-91a0-497f-89ac-940c401de7ae",
           "layer": {
@@ -1224125,13 +1224125,13 @@
             "name": "Minor Daimyō",
             "color": "#b8c7e0",
             "description_long": "Alongside the great houses, much of Japan was held by daimyo with small domains. Some descended from old provincial families that had survived by submitting to stronger neighbors, while many others were recent creations: retainers rewarded by Nobunaga, Hideyoshi or Ieyasu with a castle and its surrounding villages.\n\nIndividually few could decide a war, but together they commanded many thousands of men and held roads, passes, ports and fortresses. Their choices in 1600 and their service afterwards determined whether they were enlarged, moved or dispossessed, and the Tokugawa used such transfers to shape the political order of the Edo period.",
-            "image_url": null,
-            "image_caption": null,
-            "label_icon_url": null,
+            "image_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/minor-daimyo.svg",
+            "image_caption": "A samurai helmet, used here as a general symbol for minor daimyō.",
+            "label_icon_url": "https://anaximander-images.s3.us-west-1.amazonaws.com/layers/no-background/minor-daimyo.svg",
             "detail_url": "https://en.wikipedia.org/wiki/Daimyo",
             "geojson": null,
             "createdAt": "2026-12-31T06:10:03.346Z",
-            "updatedAt": "2026-12-31T06:10:03.346Z",
+            "updatedAt": "2027-01-01T01:32:05.602Z",
             "layer_type_id": "1baec9bc-11c4-4652-a986-970330af3704"
           },
           "node_instance_ids": []

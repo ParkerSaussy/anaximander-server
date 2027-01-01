@@ -221,6 +221,15 @@ JSONB and an optional six-digit hex `color`. Seeded layer instances use their
 parent layer's color; the separate GeoJSON feature properties are unchanged.
 Layers and layer instances can also provide a `label_icon_url` distinct from
 `image_url`; Sengoku seeds use the no-background variants of the clan images.
+The North Ise Houses emblem is adapted (traced and resized) from
+[Sasa Rindo inverted.svg](https://commons.wikimedia.org/wiki/File:Sasa_Rind%C5%8D_inverted.svg)
+by Gameposo, vectorised by Marnanel, licensed
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The South
+Hitachi Houses emblem is adapted (traced and resized) from
+[Japanese crest mukai Chou.svg](https://commons.wikimedia.org/wiki/File:Japanese_crest_mukai_Chou.svg)
+by Mukai, licensed [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/).
+These images represent the groups rather than crests shared by every house;
+the Minor Daimyō helmet is an original symbol, not a historical family crest.
 Views have optional `timeframe`, `convention`, and `index` fields.
 The `LayerInstance_NodeInstance` join table connects layer instances and node
 instances many-to-many; `View_NodeInstance` connects node instances directly to
